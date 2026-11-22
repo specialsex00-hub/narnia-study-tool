@@ -936,5 +936,145 @@
     "explain": "there is (no) point in -ing「〜することに意味がある（ない）」。in は前置詞なので動名詞。",
     "chapter": 6,
     "round": "第7回"
+  },
+  {
+    "point": "It is … that 〜（強調構文）",
+    "en": "It is all on my account ___ the poor Faun has got into this trouble.",
+    "choices": [
+      "that",
+      "which",
+      "what",
+      "why"
+    ],
+    "answer": "that",
+    "explain": "It is A that 〜「〜なのはAだ」。A＝all on my account（全部私のせい）を強調している。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "mean A by B（BでAを意味する）",
+    "en": "That's what it means ___ comforting the Queen's enemies and fraternizing with Humans.",
+    "choices": [
+      "by",
+      "for",
+      "with",
+      "to"
+    ],
+    "answer": "by",
+    "explain": "mean A by B「BでAを意味する」。what it means by 〜＝告示が〜で言っていること。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "I wish＋仮定法過去完了",
+    "en": "\"I don't want to go a step further and I wish we'd never ___.\"",
+    "choices": [
+      "come",
+      "came",
+      "coming",
+      "to come"
+    ],
+    "answer": "come",
+    "explain": "I wish S had＋過去分詞「〜しなければよかった（過去への後悔）」。we'd＝we had、come の過去分詞は come。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "vote for -ing（〜に賛成する）",
+    "en": "I'd vote for ___ back and getting something from the larder.",
+    "choices": [
+      "going",
+      "go",
+      "to go",
+      "gone"
+    ],
+    "answer": "going",
+    "explain": "前置詞 for の後なので動名詞。going back and getting と2つの動名詞が and で並ぶ。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "If only＋仮定法過去（〜ならなあ）",
+    "en": "\"If only we ___ where the poor chap was imprisoned!\" said Peter.",
+    "choices": [
+      "knew",
+      "know",
+      "will know",
+      "known"
+    ],
+    "answer": "knew",
+    "explain": "If only S＋過去形「〜でありさえすればなあ」（現在の事実と反対の願望）。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "as if＋仮定法（まるで〜のように）",
+    "en": "There it perched and looked at them very hard as if it ___ all they had been saying.",
+    "choices": [
+      "understood",
+      "understands",
+      "will understand",
+      "understanding"
+    ],
+    "answer": "understood",
+    "explain": "as if の後は仮定法過去（過去形）。「まるで全部分かっているかのように」。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "mean 人 to do（人に〜させるつもりだ）",
+    "en": "\"I really believe he means us ___ follow him.\"",
+    "choices": [
+      "to",
+      "for",
+      "that",
+      "of"
+    ],
+    "answer": "to",
+    "explain": "mean 人 to do「人に〜させるつもりだ」。he＝コマドリ。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "might as well do",
+    "en": "\"Well, we might as well ___ it,\" answered Peter.",
+    "choices": [
+      "try",
+      "to try",
+      "trying",
+      "tried"
+    ],
+    "answer": "try",
+    "explain": "might as well＋動詞の原形「〜してもいいだろう」。助動詞の後なので原形。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "so … that 〜（とても…なので〜）",
+    "en": "It kept going from tree to tree, always a few yards ahead of them, but always ___ near that they could easily follow it.",
+    "choices": [
+      "so",
+      "such",
+      "too",
+      "very"
+    ],
+    "answer": "so",
+    "explain": "so＋形容詞＋that 〜「とても…なので〜」。such は名詞を伴う（such a 〜 that）。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "point": "had better do",
+    "en": "I've something to say which you'd better ___ to.",
+    "choices": [
+      "listen",
+      "to listen",
+      "listening",
+      "listened"
+    ],
+    "answer": "listen",
+    "explain": "had better＋動詞の原形「〜したほうがいい」。you'd better＝you had better。",
+    "chapter": 6,
+    "round": "第8回"
   }
 ]

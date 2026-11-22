@@ -726,5 +726,109 @@
     "explain": "\"She has made an enchantment over the whole country so that it is always winter here and never Christmas.\"",
     "chapter": 6,
     "round": "第7回"
+  },
+  {
+    "q": "スーザンが「家に帰ったら？」と言ったときの理由に入っていないものは？",
+    "choices": [
+      "タムナスさんのことが嫌いだから",
+      "あまり安全そうではない",
+      "どんどん寒くなってくる",
+      "食べるものを持ってきていない"
+    ],
+    "answer": "タムナスさんのことが嫌いだから",
+    "explain": "スーザンの理由は、安全そうでない・楽しくなさそう・寒くなる・食べ物がない（\"we've brought nothing to eat\"）。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "ルーシーが「このまま帰れない」と言った理由は？",
+    "choices": [
+      "タムナスさんが困ったことになったのは自分のせいだから",
+      "帰り道が分からないから",
+      "魔女に会ってみたいから",
+      "コマドリについて行きたいから"
+    ],
+    "answer": "タムナスさんが困ったことになったのは自分のせいだから",
+    "explain": "\"It is all on my account that the poor Faun has got into this trouble. He hid me from the Witch and showed me the way back.\"",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "ルーシーの「助けなくちゃ」に対して、エドマンドはどう言ったか？",
+    "choices": [
+      "食べるものもないのに、僕たちに何ができるのかと皮肉を言った",
+      "すぐに賛成した",
+      "自分が先頭に立つと言った",
+      "魔女に頼もうと言った"
+    ],
+    "answer": "食べるものもないのに、僕たちに何ができるのかと皮肉を言った",
+    "explain": "\"A lot we could do! … when we haven't even got anything to eat!\" ピーターに \"Shut up - you!\" と言われる。",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "ピーターが食料を取りに戻るのをためらった理由は？",
+    "choices": [
+      "一度出たら、またこの国に入れる保証がないから",
+      "マクレディ夫人に見つかるから",
+      "食料庫に鍵がかかっているから",
+      "時間がかかりすぎるから"
+    ],
+    "answer": "一度出たら、またこの国に入れる保証がないから",
+    "explain": "\"only there doesn't seem to be any certainty of getting into this country again when once you've got out of it.\"",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "ルーシーがコマドリに頼んだことは？",
+    "choices": [
+      "タムナスさんがどこへ連れて行かれたか教えてほしい",
+      "家への帰り道を教えてほしい",
+      "食べ物を持ってきてほしい",
+      "魔女のところへ案内してほしい"
+    ],
+    "answer": "タムナスさんがどこへ連れて行かれたか教えてほしい",
+    "explain": "\"Please, can you tell us where Tumnus the Faun has been taken to?\"",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "コマドリはどのように子どもたちを導いたか？",
+    "choices": [
+      "いつも数ヤード先の木にとまり、簡単について行ける近さを保った",
+      "空高く飛んで、遠くから合図をした",
+      "地面を歩いて道を示した",
+      "歌を歌って方向を教えた"
+    ],
+    "answer": "いつも数ヤード先の木にとまり、簡単について行ける近さを保った",
+    "explain": "\"always a few yards ahead of them, but always so near that they could easily follow it.\"",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "エドマンドがピーターに小声で話した心配は？",
+    "choices": [
+      "何も知らない鳥について行くのは、わなかもしれない",
+      "女の子たちが疲れている",
+      "雪がまた降りそうだ",
+      "コマドリが速すぎる"
+    ],
+    "answer": "何も知らない鳥について行くのは、わなかもしれない",
+    "explain": "\"We're following a guide we know nothing about. How do we know which side that bird is on? Why shouldn't it be leading us into a trap?\"",
+    "chapter": 6,
+    "round": "第8回"
+  },
+  {
+    "q": "エドマンドが最後に持ち出した「もう一つのこと」は？",
+    "choices": [
+      "ここから家に帰る道を誰も知らないこと",
+      "フォーンが嘘つきであること",
+      "魔女が近くにいること",
+      "コマドリが話せないこと"
+    ],
+    "answer": "ここから家に帰る道を誰も知らないこと",
+    "explain": "\"Has anyone the least idea of the way home from here?\" ピーターは \"Great Scott! … I hadn't thought of that.\"",
+    "chapter": 6,
+    "round": "第8回"
   }
 ]

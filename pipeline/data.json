@@ -1535,6 +1535,246 @@
       "chapter": 6,
       "gloss": "〜しても無駄だ（any point in -ing＝〜することに意味がある）",
       "round": "第7回"
+    },
+    {
+      "term": "comfort",
+      "enHtml": "That's what it means by <mark>comforting</mark> the Queen's enemies and fraternizing with Humans.",
+      "jp": "「女王の敵に力を貸し」とか「人間と親しく交わった」とか書いてあるのは、そういう意味なのよ。",
+      "chapter": 6,
+      "gloss": "（ここでは）援助する、力を貸す（ふつうは「慰める」）",
+      "round": "第8回"
+    },
+    {
+      "term": "have a 〜 feeling that …",
+      "enHtml": "\"<mark>I've a horrid feeling that</mark> Lu is right,\" said Susan.",
+      "jp": "「いやな予感がするけど、ルーの言うとおりだと思うわ」とスーザンは言った。",
+      "chapter": 6,
+      "gloss": "…という〜な予感がする（I've a horrid feeling that 〜＝いやな予感がするけど〜）",
+      "round": "第8回"
+    },
+    {
+      "term": "Mr Whatever-his-name-is",
+      "enHtml": "But I think we must try to do something for <mark>Mr Whatever-his-name-is</mark> - I mean the Faun.\"",
+      "jp": "でも、なんとかさん――ええと、そのフォーンのために、何かしてあげなくちゃいけないと思うの」",
+      "chapter": 6,
+      "gloss": "なんとかさん（名前を思い出せないときの言い方）",
+      "round": "第8回"
+    },
+    {
+      "term": "only（接続詞）",
+      "enHtml": "I'd vote for going back and getting something from the larder, <mark>only</mark> there doesn't seem to be any certainty of getting into this country again when once you've got out of it.",
+      "jp": "戻って食料庫から何か取ってくるほうに賛成したいところだけど、ただ、一度この国から出てしまったら、また入ってこられるという保証はなさそうだからね。",
+      "chapter": 6,
+      "gloss": "ただし〜なのだが（前の内容に条件を付ける）",
+      "round": "第8回"
+    },
+    {
+      "term": "certainty",
+      "enHtml": "I'd vote for going back and getting something from the larder, only there doesn't seem to be any <mark>certainty</mark> of getting into this country again when once you've got out of it.",
+      "jp": "戻って食料庫から何か取ってくるほうに賛成したいところだけど、ただ、一度この国から出てしまったら、また入ってこられるという保証はなさそうだからね。",
+      "chapter": 6,
+      "gloss": "確実さ、確かな見込み（any certainty of -ing＝〜できるという保証）",
+      "round": "第8回"
+    },
+    {
+      "term": "chap",
+      "enHtml": "\"If only we knew where the poor <mark>chap</mark> was imprisoned!\" said Peter.",
+      "jp": "「かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ！」とピーターは言った。",
+      "chapter": 6,
+      "gloss": "（口語）やつ、男（the poor chap＝かわいそうなあいつ）",
+      "round": "第8回"
+    },
+    {
+      "term": "only as far as 〜",
+      "enHtml": "It at once flew away but <mark>only as far as</mark> to the next tree.",
+      "jp": "鳥はすぐに飛び立ったが、隣の木までしか行かなかった。",
+      "chapter": 6,
+      "gloss": "〜までしか（行かない）",
+      "round": "第8回"
+    },
+    {
+      "term": "have an idea (that) 〜",
+      "enHtml": "\"<mark>I've an idea</mark> he does,\" said Susan.",
+      "jp": "「私もそんな気がするわ」とスーザンは言った。",
+      "chapter": 6,
+      "gloss": "〜という気がする（I've an idea he does＝そんな気がする）",
+      "round": "第8回"
+    },
+    {
+      "term": "might as well do",
+      "enHtml": "\"Well, we <mark>might as well</mark> try it,\" answered Peter.",
+      "jp": "「そうだね、試してみてもいいんじゃないかな」とピーターは答えた。",
+      "chapter": 6,
+      "gloss": "〜してもいいだろう、〜したほうがましだ",
+      "round": "第8回"
+    },
+    {
+      "term": "high and mighty",
+      "enHtml": "They had been travelling in this way for about half an hour, with the two girls in front, when Edmund said to Peter, \"If you're not still too <mark>high and mighty</mark> to talk to me, I've something to say which you'd better listen to.\"",
+      "jp": "女の子二人を先にして、こうして三十分ほど進んだころ、エドマンドがピーターに言った。「まだお高くとまって僕と口もきけないっていうんじゃなければ、聞いておいたほうがいい話があるんだけど」",
+      "chapter": 6,
+      "gloss": "偉そうな、お高くとまった",
+      "round": "第8回"
+    },
+    {
+      "term": "on one's account",
+      "enHtml": "It is all <mark>on my account</mark> that the poor Faun has got into this trouble.",
+      "jp": "かわいそうなフォーンがこんな目にあったのは、全部私のせいなの。",
+      "chapter": 6,
+      "gloss": "〜のために、〜のせいで（It is all on my account that 〜＝〜なのは全部私のせい）",
+      "round": "第8回"
+    },
+    {
+      "term": "get into trouble",
+      "enHtml": "It is all on my account that the poor Faun has <mark>got into this trouble</mark>.",
+      "jp": "かわいそうなフォーンがこんな目にあったのは、全部私のせいなの。",
+      "chapter": 6,
+      "gloss": "困ったことになる、面倒に巻き込まれる",
+      "round": "第8回"
+    },
+    {
+      "term": "rescue",
+      "enHtml": "We simply must try to <mark>rescue</mark> him.\"",
+      "jp": "何としても、タムナスさんを助け出さなくちゃ」",
+      "chapter": 6,
+      "gloss": "救い出す、助け出す",
+      "round": "第8回"
+    },
+    {
+      "term": "shut up",
+      "enHtml": "\"<mark>Shut up</mark> - you!\" said Peter, who was still very angry with Edmund.",
+      "jp": "「黙れ――お前は！」とピーターは言った。まだエドマンドにひどく腹を立てていたのだ。",
+      "chapter": 6,
+      "gloss": "黙る（Shut up!＝黙れ）",
+      "round": "第8回"
+    },
+    {
+      "term": "vote for -ing",
+      "enHtml": "I'd <mark>vote for going</mark> back and getting something from the larder, only there doesn't seem to be any certainty of getting into this country again when once you've got out of it.",
+      "jp": "戻って食料庫から何か取ってくるほうに賛成したいところだけど、ただ、一度この国から出てしまったら、また入ってこられるという保証はなさそうだからね。",
+      "chapter": 6,
+      "gloss": "〜することに賛成する",
+      "round": "第8回"
+    },
+    {
+      "term": "larder",
+      "enHtml": "I'd vote for going back and getting something from the <mark>larder</mark>, only there doesn't seem to be any certainty of getting into this country again when once you've got out of it.",
+      "jp": "戻って食料庫から何か取ってくるほうに賛成したいところだけど、ただ、一度この国から出てしまったら、また入ってこられるという保証はなさそうだからね。",
+      "chapter": 6,
+      "gloss": "食料庫",
+      "round": "第8回"
+    },
+    {
+      "term": "If only 〜!",
+      "enHtml": "\"<mark>If only</mark> we knew where the poor chap was imprisoned!\" said Peter.",
+      "jp": "「かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ！」とピーターは言った。",
+      "chapter": 6,
+      "gloss": "〜でありさえすればなあ（仮定法過去で願望）",
+      "round": "第8回"
+    },
+    {
+      "term": "imprison",
+      "enHtml": "\"If only we knew where the poor chap was <mark>imprisoned</mark>!\" said Peter.",
+      "jp": "「かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ！」とピーターは言った。",
+      "chapter": 6,
+      "gloss": "閉じ込める、投獄する",
+      "round": "第8回"
+    },
+    {
+      "term": "perch",
+      "enHtml": "There it <mark>perched</mark> and looked at them very hard as if it understood all they had been saying.",
+      "jp": "そしてそこにとまると、みんなが話していたことを全部分かっているかのように、じっと四人を見つめた。",
+      "chapter": 6,
+      "gloss": "（鳥が）とまる",
+      "round": "第8回"
+    },
+    {
+      "term": "mean 人 to do",
+      "enHtml": "\"Do you know,\" said Lucy, \"I really believe he <mark>means us to follow</mark> him.\"",
+      "jp": "「ねえ」とルーシーは言った。「あの鳥、本当に私たちについて来てほしいんだと思うわ」",
+      "chapter": 6,
+      "gloss": "人に〜させるつもりだ",
+      "round": "第8回"
+    },
+    {
+      "term": "thoroughly",
+      "enHtml": "The Robin appeared to understand the matter <mark>thoroughly</mark>.",
+      "jp": "コマドリは事情をすっかり分かっているようだった。",
+      "chapter": 6,
+      "gloss": "すっかり、完全に",
+      "round": "第8回"
+    },
+    {
+      "term": "alight",
+      "enHtml": "Wherever the Robin <mark>alighted</mark> a little shower of snow would fall off the branch.",
+      "jp": "コマドリがとまるたびに、枝から雪がぱらぱらと少し落ちた。",
+      "chapter": 6,
+      "gloss": "（鳥が）舞い降りる、とまる",
+      "round": "第8回"
+    },
+    {
+      "term": "dazzlingly",
+      "enHtml": "Presently the clouds parted overhead and the winter sun came out and the snow all around them grew <mark>dazzlingly</mark> bright.",
+      "jp": "やがて頭上の雲が切れて冬の太陽が顔を出し、あたり一面の雪がまぶしいほどに輝いた。",
+      "chapter": 6,
+      "gloss": "まぶしいほどに",
+      "round": "第8回"
+    },
+    {
+      "term": "had better do",
+      "enHtml": "They had been travelling in this way for about half an hour, with the two girls in front, when Edmund said to Peter, \"If you're not still too high and mighty to talk to me, I've something to say which <mark>you'd better</mark> listen to.\"",
+      "jp": "女の子二人を先にして、こうして三十分ほど進んだころ、エドマンドがピーターに言った。「まだお高くとまって僕と口もきけないっていうんじゃなければ、聞いておいたほうがいい話があるんだけど」",
+      "chapter": 6,
+      "gloss": "〜したほうがいい（強い忠告）",
+      "round": "第8回"
+    },
+    {
+      "term": "lower one's voice",
+      "enHtml": "\"What?\" said Peter, <mark>lowering his voice to a whisper</mark>.",
+      "jp": "「何のことだ？」とピーターは声をひそめてささやいた。",
+      "chapter": 6,
+      "gloss": "声を低くする（to a whisper＝ささやき声に）",
+      "round": "第8回"
+    },
+    {
+      "term": "be on 〜's side",
+      "enHtml": "How do we know <mark>which side that bird is on</mark>?",
+      "jp": "あの鳥がどっちの味方かなんて、どうして分かる？",
+      "chapter": 6,
+      "gloss": "〜の味方だ（which side that bird is on＝あの鳥がどっちの味方か）",
+      "round": "第8回"
+    },
+    {
+      "term": "if it comes to that",
+      "enHtml": "\"<mark>If it comes to that</mark>, which is the right side?",
+      "jp": "「それを言うなら、どっちが正しい側なのさ？",
+      "chapter": 6,
+      "gloss": "それを言うなら、そういう話なら",
+      "round": "第8回"
+    },
+    {
+      "term": "be in the right / wrong",
+      "enHtml": "How do we know that the fauns are <mark>in the right</mark> and the Queen (yes, I know we've been told she's a witch) is <mark>in the wrong</mark>?",
+      "jp": "フォーンたちが正しくて、女王が（うん、魔女だって聞かされてるのは知ってるよ）間違ってるなんて、どうして分かる？",
+      "chapter": 6,
+      "gloss": "正しい / 間違っている",
+      "round": "第8回"
+    },
+    {
+      "term": "not have the least idea of 〜",
+      "enHtml": "Has anyone <mark>the least idea of</mark> the way home from here?\"",
+      "jp": "ここから家に帰る道を、誰か少しでも分かってるの？」",
+      "chapter": 6,
+      "gloss": "〜がまったく分からない（the least＝少しも）",
+      "round": "第8回"
+    },
+    {
+      "term": "Great Scott!",
+      "enHtml": "\"<mark>Great Scott!</mark>\" said Peter.",
+      "jp": "「しまった！」とピーターは言った。",
+      "chapter": 6,
+      "gloss": "しまった！、なんてこった！（驚き）",
+      "round": "第8回"
     }
   ],
   "underline": [
@@ -1946,6 +2186,107 @@
       "note": "wonder if 〜：「〜だろうかと思う」。 there is any point in -ing：「〜することに意味がある」。否定の there is no point in -ing（〜しても無駄だ）でよく使う。 go on：「先へ進む、続ける」。 スーザンの理由（直後）：ここはあまり安全そうではない、楽しくもなさそう、どんどん寒くなってくる。",
       "chapter": 6,
       "round": "第7回"
+    },
+    {
+      "underline": "this",
+      "enHtml": "'Oh, but we can't, we can't,' said Lucy suddenly; 'Don't you see? We can't just go home, not after <u>this</u>. It is all on my account that the poor Faun has got into this trouble.'",
+      "jp": "「ああ、でもだめよ、だめなの」とルーシーが急に言った。「分からない？ このまま家に帰るなんてできないわ。こんなことがあったあとで。かわいそうなフォーンがこんな目にあったのは、全部私のせいなの」",
+      "note": "下線部の内容：this＝タムナスさんのほら穴が荒らされていて、タムナスさんが逮捕されたと分かったこと（告示を読んだこと）。 not after this：We can't just go home after this. を短く言い足したもの。「こんなことがあったあとでは（帰れない）」。 It is … that 〜 の強調構文：It is all on my account that 〜「〜なのは全部私のせいだ」。 on one's account：「〜のために、〜のせいで」。get into trouble：「困ったことになる」。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "That / it",
+      "task": "下線部の内容を明らかにして訳しましょう",
+      "enHtml": "<u>That</u>'s what <u>it</u> means by comforting the Queen's enemies and fraternizing with Humans.",
+      "jp": "タムナスさんが私を魔女からかくまって帰り道を教えてくれたこと、それこそが、あの告示が「女王の敵に力を貸し、人間と親しく交わった」と言っている意味なのよ。",
+      "note": "下線部の内容：That＝直前の「タムナスさんが私（ルーシー）を魔女からかくまい、帰り道を教えてくれた」ということ（He hid me from the Witch and showed me the way back.）。 it＝ほら穴に打ちつけてあった告示（the notice）。 mean A by B：「BでAを意味する、BはAのことを言っている」。what it means by 〜 で「告示が〜で意味していること」。what は関係代名詞「〜こと」。 女王の敵＝ルーシー（人間）。タムナスさんはルーシーを助けたせいで逮捕された、とルーシーは理解している。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "task": "この言葉を発した時のエドマンドの様子はどんな感じ？また、なぜweが斜体になっているのか？",
+      "enHtml": "'A lot we could do!' said Edmund, 'when we haven't even got anything to eat!'",
+      "jp": "「僕たちなんかに何ができるっていうんだよ！」とエドマンドは言った。「食べるものさえ持ってないのに！」",
+      "note": "エドマンドの様子：ふてくされて、皮肉っぽく反対している。嘘がばれてみんなに責められた直後で不機嫌で、ルーシーの「タムナスさんを助けなくちゃ」という言葉をばかにしている。 we が斜体の理由：we を強く読ませるため。「（魔女や秘密警察が相手なのに）子どもの僕たちなんかに」と、自分たちの無力さを強調して、助けに行くのは無理だと言っている。 A lot we could do! は We could do a lot. の a lot を前に出した皮肉の言い方で、「大したことができるもんか（何もできない）」という意味。 when 〜：ここでは「〜なのに」（不満を表す）。not even 〜：「〜さえない」。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "But I think we must try to do something for Mr. Whatever-his-name-is—I mean the Faun.",
+      "jp": "でも、なんとかさん――ええと、そのフォーンのために、何かしてあげなくちゃいけないと思うの。",
+      "note": "Mr Whatever-his-name-is：名前を思い出せないときの言い方で「名前は何だったかしら、の何とかさん」。ハイフンでつないで1語の名前のように使っている（what's-his-name も同じ）。 I mean：「つまり、いや」と言い直すときのことば。 スーザンはタムナスさんの名前も覚えていない（会ったこともない）が、それでも助けなければならないと考えている。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "I'd vote for going back and getting something from the larder, only there doesn't seem to be any certainty of getting into this country again when once you've got out of it.",
+      "jp": "戻って食料庫から何か取ってくるほうに賛成したいところだけど、ただ、一度この国から出てしまったら、また入ってこられるという保証はなさそうだからね。",
+      "note": "I'd vote for -ing：「（できれば）〜するほうに賛成したい」。would で控えめな言い方になっている。 larder：「食料庫」。 only：接続詞で「ただし〜なのだが」（前の内容に条件を付ける）。 there doesn't seem to be any certainty of -ing：「〜できるという確かな見込みはなさそうだ」。 when once 〜：「いったん〜すると」。you は「人は誰でも」。前に洋服だんすに入っても何もなかったことがあるので、出たらもう戻れないかもしれない、ということ。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "It at once flew away but only as far as to the next tree.",
+      "jp": "コマドリはすぐに飛び立ったが、隣の木までしか行かなかった。",
+      "note": "It＝コマドリ（the Robin）。at once：「すぐに」。 only as far as (to) 〜：「〜までしか（行かない）」。 近づくと飛び立つが遠くへは行かない → 子どもたちについて来させようとしている、という伏線。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "so",
+      "enHtml": "Almost without noticing that they had done <u>so</u>, the four children went a step or two nearer to it.",
+      "jp": "四人の子どもたちは、自分たちでもほとんど気づかないうちに、コマドリのほうへ一、二歩近づいていた。",
+      "note": "下線部の内容：so＝had done so で、went a step or two nearer to it（コマドリのほうへ一、二歩近づいた）ことを指す。do so は前に出た動詞句の代わり。 without -ing：「〜せずに」。almost without noticing＝ほとんど気づかずに。 had done は過去完了で、「気づく」より前に近づいていたことを表す。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "task": "1. 訳しましょう　2. これに対する兄姉の反応はどういうもの？",
+      "enHtml": "'Do you know,' said Lucy, 'I really believe he means us to follow him.'",
+      "jp": "「ねえ」とルーシーは言った。「あの鳥、本当に私たちについて来てほしいんだと思うわ」",
+      "note": "2. 兄姉の反応：スーザン：\"I've an idea he does\"（私もそんな気がするわ）と賛成した。 ピーター：\"Well, we might as well try it\"（試してみてもいいんじゃないかな）と答え、ついて行くことにした。 mean 人 to do：「人に〜させるつもりだ」。he＝コマドリ。ルーシーは鳥を人のように he と呼んでいる。 Do you know：「ねえ、あのね」と話を切り出すことば。 might as well do：「〜してもいいだろう、〜したほうがましだ」。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "'If you're not still too high and mighty to talk to me, I've something to say which you'd better listen to.'",
+      "jp": "「まだお高くとまって僕と口もきけないっていうんじゃなければ、聞いておいたほうがいい話があるんだけど」",
+      "note": "high and mighty：「偉そうな、お高くとまった」。too 〜 to do：「〜すぎて…できない」。 still：ピーターが \"Shut up - you!\" と言ってまだ怒っていることへの皮肉。 I've something＝I have something（イギリス英語では have を短縮することがある）。which の先行詞は something で、listen to which の to が後ろに残っている。 you'd better＝you had better：「〜したほうがいい」（強い忠告で、やや上から目線）。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "（全文）",
+      "task": "1. 訳しましょう　2. これに対するピーターの答えは？",
+      "enHtml": "How do we know which side the bird is on? Why shouldn't it be leading us into a trap?",
+      "jp": "あの鳥がどっちの味方かなんて、どうして分かる？ 僕たちをわなに誘い込んでいないとは言い切れないだろう？（＝わなに誘い込んでいるかもしれないじゃないか）",
+      "note": "2. ピーターの答え：\"That's a nasty idea. Still - a robin, you know. They're good birds in all the stories I've ever read. I'm sure a robin wouldn't be on the wrong side.\"（いやなことを考えるなあ。でも、コマドリだよ。今まで読んだどの物語でもコマドリはいい鳥だ。コマドリが悪い側につくはずがない） which side 〜 is on：be on 〜's side（〜の味方だ）の on が文末に残った形。 Why shouldn't it be 〜?：「なぜ〜でないはずがあるのか」→「〜していてもおかしくない」という修辞疑問。 ※課題プリントでは the bird になっているが、本文は that bird。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "that",
+      "enHtml": "If it comes to <u>that</u>, which is the right side?",
+      "jp": "それを言うなら、どっちが正しい側なのさ？",
+      "note": "下線部の内容：that＝直前のピーターの「コマドリが悪い側（the wrong side）につくはずがない」という言い分。正しい側・悪い側があるという前提の話。 if it comes to that：「それを言うなら、そういう話なら」。 エドマンドは続けて、フォーンが正しくて女王が悪いとどうして分かるのか、と言う。エドマンド自身はすでに魔女に会ってお菓子をもらっているので、魔女の側に心が傾いている。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "underline": "said",
+      "task": "エドマンドがsaidを強調した理由は？",
+      "enHtml": "He <u>said</u> he did.",
+      "jp": "「本人がそう言っただけさ」（直訳：フォーンは自分がルーシーを助けたと言った）",
+      "note": "said を強調した理由：フォーンがルーシーを助けたというのは、フォーン本人がそう言っただけで、本当かどうかは分からない、と疑いを示すため。直後に \"But how do we know?\"（でも、どうして分かる？）と続けている。 did は代動詞で saved Lucy の代わり。直前のピーターの \"The Faun saved Lucy.\" を受けている。",
+      "chapter": 6,
+      "round": "第8回"
     }
   ],
   "quiz": [
@@ -2494,6 +2835,90 @@
       "jp": "「つまり、ここはあまり安全そうじゃないし、それに、あんまり楽しくもなさそうだわ。",
       "chapter": 6,
       "round": "第7回"
+    },
+    {
+      "en": "And it's getting colder every minute, and we've brought nothing to eat.",
+      "jp": "それに、どんどん寒くなってくるし、食べるものも何も持ってきていないし。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "It is all on my account that the poor Faun has got into this trouble.",
+      "jp": "かわいそうなフォーンがこんな目にあったのは、全部私のせいなの。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "\"Shut up - you!\" said Peter, who was still very angry with Edmund.",
+      "jp": "「黙れ――お前は！」とピーターは言った。まだエドマンドにひどく腹を立てていたのだ。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "\"I don't want to go a step further and I wish we'd never come.",
+      "jp": "「これ以上一歩も進みたくないし、来なければよかったと思ってる。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "\"I'm worried about having no food with us.",
+      "jp": "「食べ物を持っていないのは心配だ。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "\"If only we knew where the poor chap was imprisoned!\" said Peter.",
+      "jp": "「かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ！」とピーターは言った。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "Then she turned to the Robin and said, \"Please, can you tell us where Tumnus the Faun has been taken to?\"",
+      "jp": "それからルーシーはコマドリのほうを向いて言った。「お願い、フォーンのタムナスさんがどこへ連れて行かれたか教えてくれない？」",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "There it perched and looked at them very hard as if it understood all they had been saying.",
+      "jp": "そしてそこにとまると、みんなが話していたことを全部分かっているかのように、じっと四人を見つめた。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "(You couldn't have found a robin with a redder chest or a brighter eye.)",
+      "jp": "（これほど胸が赤く、目の輝いたコマドリは、どこを探しても見つからなかったでしょう。）",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "It kept going from tree to tree, always a few yards ahead of them, but always so near that they could easily follow it.",
+      "jp": "コマドリは木から木へと移っていき、いつも四人の数ヤード先にいたが、いつも簡単について行けるくらい近くにいた。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "Wherever the Robin alighted a little shower of snow would fall off the branch.",
+      "jp": "コマドリがとまるたびに、枝から雪がぱらぱらと少し落ちた。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "Presently the clouds parted overhead and the winter sun came out and the snow all around them grew dazzlingly bright.",
+      "jp": "やがて頭上の雲が切れて冬の太陽が顔を出し、あたり一面の雪がまぶしいほどに輝いた。",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "Why shouldn't it be leading us into a trap?\"",
+      "jp": "僕たちをわなに誘い込んでいないとは言い切れないだろう？」",
+      "chapter": 6,
+      "round": "第8回"
+    },
+    {
+      "en": "How do we know that the fauns are in the right and the Queen (yes, I know we've been told she's a witch) is in the wrong?",
+      "jp": "フォーンたちが正しくて、女王が（うん、魔女だって聞かされてるのは知ってるよ）間違ってるなんて、どうして分かる？",
+      "chapter": 6,
+      "round": "第8回"
     }
   ],
   "yellow_sentences": []
