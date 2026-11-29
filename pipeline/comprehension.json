@@ -830,5 +830,109 @@
     "explain": "\"Has anyone the least idea of the way home from here?\" ピーターは \"Great Scott! … I hadn't thought of that.\"",
     "chapter": 6,
     "round": "第8回"
+  },
+  {
+    "q": "女の子たちが急に「あっ！」と叫んで立ち止まったのはなぜ？",
+    "choices": [
+      "コマドリが飛んで行って見えなくなったから",
+      "ビーバーが目の前に現れたから",
+      "魔女のそりの音が聞こえたから",
+      "雪が急に降り出したから"
+    ],
+    "answer": "コマドリが飛んで行って見えなくなったから",
+    "explain": "\"The robin. It's flown away.\" And so it had - right out of sight.",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "コマドリがいなくなったとき、エドマンドはピーターをどんな目つきで見たか？",
+    "choices": [
+      "「だから言っただろう？」と言わんばかりの目つき",
+      "助けを求めるような目つき",
+      "申し訳なさそうな目つき",
+      "うれしそうな目つき"
+    ],
+    "answer": "「だから言っただろう？」と言わんばかりの目つき",
+    "explain": "giving Peter a look which was as much as to say, \"What did I tell you?\" 前の章で、知らない鳥について行くのはわなかもしれないと言っていた。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "子どもたちが口には出さずに、みんな急に気づいたことは？",
+    "choices": [
+      "自分たちが道に迷っていること",
+      "ビーバーが味方であること",
+      "タムナスさんが近くにいること",
+      "夕食の時間が過ぎていること"
+    ],
+    "answer": "自分たちが道に迷っていること",
+    "explain": "everyone suddenly realized the same fact that Edmund had whispered to Peter … They were lost.",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "木の後ろから顔を出した動物は、まずどんな合図をしたか？",
+    "choices": [
+      "前足を口に当てて「静かに」と合図した",
+      "しっぽを振って「ついて来い」と合図した",
+      "大声で「逃げろ」と叫んだ",
+      "前足で帰り道を指した"
+    ],
+    "answer": "前足を口に当てて「静かに」と合図した",
+    "explain": "the animal put its paw against its mouth just as humans put their finger on their lips when they are signalling to you to be quiet.",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "ピーターがその動物をビーバーだと分かった決め手は？",
+    "choices": [
+      "しっぽが見えたこと",
+      "鳴き声が聞こえたこと",
+      "ルーシーが教えてくれたこと",
+      "足あとを見つけたこと"
+    ],
+    "answer": "しっぽが見えたこと",
+    "explain": "\"I know what it is,\" said Peter; \"it's a beaver. I saw the tail.\"",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "スーザンがビーバーのところへ行こうと言った理由に入っていないものは？",
+    "choices": [
+      "ビーバーが味方だと確かめられたから",
+      "ここに突っ立っていてもしかたないから",
+      "夕食が食べたくなってきたから",
+      "思い切ってやってみるしかないから"
+    ],
+    "answer": "ビーバーが味方だと確かめられたから",
+    "explain": "\"Shan't we have to risk it? … it's no good just standing here and I feel I want some dinner.\" 味方かどうかはまだ分からない。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "ビーバーが話し始めたのはどんな場所に来てから？",
+    "choices": [
+      "四本の木の枝が重なり合い、雪が積もっていない暗い場所",
+      "開けた明るい雪原",
+      "ビーバーのダムの上",
+      "タムナスさんのほら穴の前"
+    ],
+    "answer": "四本の木の枝が重なり合い、雪が積もっていない暗い場所",
+    "explain": "Only when it had led them into a dark spot where four trees grew so close together that their boughs met … did it begin to talk to them.",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "q": "ビーバーが「ここでさえ安全じゃない」と言ったのはなぜ？",
+    "choices": [
+      "木がいつも聞き耳を立てていて、中には魔女に告げ口する木もいるから",
+      "魔女がすぐ近くに隠れているから",
+      "雪がまた降り出しそうだから",
+      "ほかの動物たちが見張っているから"
+    ],
+    "answer": "木がいつも聞き耳を立てていて、中には魔女に告げ口する木もいるから",
+    "explain": "\"There are the trees … They're always listening. Most of them are on our side, but there are trees that would betray us to her.\"",
+    "chapter": 7,
+    "round": "第9回"
   }
 ]

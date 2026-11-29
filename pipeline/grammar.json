@@ -1076,5 +1076,145 @@
     "explain": "had better＋動詞の原形「〜したほうがいい」。you'd better＝you had better。",
     "chapter": 6,
     "round": "第8回"
+  },
+  {
+    "point": "be to do（〜すべきだ）",
+    "en": "\"And now what are we ___ do?\" said Edmund.",
+    "choices": [
+      "to",
+      "for",
+      "going",
+      "will"
+    ],
+    "answer": "to",
+    "explain": "be to do「〜すべきだ、〜することになっている」。what are we to do?＝私たちはどうすればいいのか。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "as hard as S can（できるだけ〜）",
+    "en": "They all stared as hard as they ___, and no one felt very comfortable.",
+    "choices": [
+      "could",
+      "can",
+      "were",
+      "did"
+    ],
+    "answer": "could",
+    "explain": "as … as S can「できるだけ…」。過去の話なので can → could。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "try not to do（〜しないようにする）",
+    "en": "\"What is it?\" asked Lucy, trying very hard ___ sound nervous.",
+    "choices": [
+      "not to",
+      "to not be",
+      "not",
+      "no to"
+    ],
+    "answer": "not to",
+    "explain": "不定詞の否定は not を to の前に置く：not to do「〜しないように」。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "受動態の不定詞 to be＋過去分詞",
+    "en": "It's something that doesn't want to be ___.",
+    "choices": [
+      "seen",
+      "seeing",
+      "see",
+      "saw"
+    ],
+    "answer": "seen",
+    "explain": "want to be seen「見られたい」。be＋過去分詞で受け身。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "as if＋仮定法（まるで〜のように）",
+    "en": "The stranger glanced all round as if it ___ afraid someone was watching.",
+    "choices": [
+      "were",
+      "is",
+      "be",
+      "has been"
+    ],
+    "answer": "were",
+    "explain": "as if の後は仮定法過去。主語が it でも be 動詞は were を使える（口語では was も）。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "warn 人 not to do",
+    "en": "\"It wants us to go to it,\" said Susan, \"and it is warning us ___ make a noise.\"",
+    "choices": [
+      "not to",
+      "to not",
+      "don't",
+      "no"
+    ],
+    "answer": "not to",
+    "explain": "warn 人 not to do「人に〜しないよう注意する」。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "it's no good -ing（〜してもむだだ）",
+    "en": "\"I mean, it's no good just ___ here and I feel I want some dinner.\"",
+    "choices": [
+      "standing",
+      "stand",
+      "to stand",
+      "stood"
+    ],
+    "answer": "standing",
+    "explain": "It's no good -ing「〜してもむだだ」。good の後は動名詞。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "ought to（〜のはずだ）",
+    "en": "We ought ___ be a match for one beaver if it turns out to be an enemy.",
+    "choices": [
+      "to",
+      "for",
+      "be",
+      "that"
+    ],
+    "answer": "to",
+    "explain": "ought to＋動詞の原形。ここでは「〜のはずだ」（推量）。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "only＋副詞節が文頭 → 倒置",
+    "en": "Only when it had led them into a dark spot ___ it begin to talk to them.",
+    "choices": [
+      "did",
+      "it did",
+      "was",
+      "had"
+    ],
+    "answer": "did",
+    "explain": "Only when 〜 が文頭に来ると、主節は疑問文の語順（did＋主語＋原形）になる。「〜して初めて…した」。",
+    "chapter": 7,
+    "round": "第9回"
+  },
+  {
+    "point": "so … that 〜（とても…なので〜）",
+    "en": "Four trees grew ___ close together that their boughs met.",
+    "choices": [
+      "so",
+      "such",
+      "too",
+      "very"
+    ],
+    "answer": "so",
+    "explain": "so＋形容詞・副詞＋that 〜「とても…なので〜」。",
+    "chapter": 7,
+    "round": "第9回"
   }
 ]

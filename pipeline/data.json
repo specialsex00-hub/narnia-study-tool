@@ -1775,6 +1775,294 @@
       "chapter": 6,
       "gloss": "しまった！、なんてこった！（驚き）",
       "round": "第8回"
+    },
+    {
+      "term": "be to do",
+      "enHtml": "\"And now what <mark>are we to do</mark>?\" said Edmund, giving Peter a look which was as much as to say, \"What did I tell you?\"",
+      "jp": "「さあ、これからどうするんだい？」とエドマンドは言って、「だから言っただろう？」と言わんばかりの目つきでピーターを見た。",
+      "chapter": 7,
+      "gloss": "〜すべきだ、〜することになっている（what are we to do?＝私たちはどうすればいいのか）",
+      "round": "第9回"
+    },
+    {
+      "term": "dodge",
+      "enHtml": "\"Whatever it is,\" said Peter, \"it's <mark>dodging</mark> us.",
+      "jp": "「何にしても」とピーターは言った。「僕たちを避けているんだ。",
+      "chapter": 7,
+      "gloss": "（さっと）身をかわす、避ける",
+      "round": "第9回"
+    },
+    {
+      "term": "disappear",
+      "enHtml": "Then it <mark>disappeared</mark> again.",
+      "jp": "それから、また姿を消した。",
+      "chapter": 7,
+      "gloss": "姿を消す、見えなくなる",
+      "round": "第9回"
+    },
+    {
+      "term": "thick",
+      "enHtml": "A moment later the stranger came out from behind the tree, glanced all round as if it were afraid someone was watching, said, \"Hush\", made signs to them to join it in the <mark>thicker</mark> bit of wood where it was standing, and then once more disappeared.",
+      "jp": "少しすると、その見知らぬ動物は木の後ろから出てきて、誰かに見られていないか心配しているかのようにあたりをさっと見回し、「しっ」と言って、自分が立っている木の茂った所まで来るよう身ぶりで合図し、それからまた姿を消した。",
+      "chapter": 7,
+      "gloss": "（木などが）茂った、密集した（the thicker bit of wood＝木がもっと茂った所）",
+      "round": "第9回"
+    },
+    {
+      "term": "risk",
+      "enHtml": "\"Shan't we have to <mark>risk</mark> it?\" said Susan.",
+      "jp": "「思い切ってやってみるしかないんじゃない？」とスーザンは言った。",
+      "chapter": 7,
+      "gloss": "思い切ってやってみる、危険を冒す（risk it＝一か八かやってみる）",
+      "round": "第9回"
+    },
+    {
+      "term": "keep close together",
+      "enHtml": "All <mark>keep close together</mark>.",
+      "jp": "みんな、くっついて離れないように。",
+      "chapter": 7,
+      "gloss": "くっついて離れないでいる",
+      "round": "第9回"
+    },
+    {
+      "term": "be a match for 〜",
+      "enHtml": "We ought to be <mark>a match for</mark> one beaver if it turns out to be an enemy.\"",
+      "jp": "もし敵だと分かっても、ビーバー一匹くらいなら僕たちでかなうはずだ」",
+      "chapter": 7,
+      "gloss": "〜に匹敵する、〜に負けない（ought to be a match for one beaver＝ビーバー一匹くらいならかなうはずだ）",
+      "round": "第9回"
+    },
+    {
+      "term": "walk up to 〜",
+      "enHtml": "So the children all got close together and <mark>walked up to</mark> the tree and in behind it, and there, sure enough, they found the Beaver; but it still drew back, saying to them in a hoarse throaty whisper, \"Further in, come further in.",
+      "jp": "そこで子どもたちはみな身を寄せ合って木のところまで歩いて行き、その後ろに回り込んだ。すると思ったとおり、そこにビーバーがいた。でもビーバーはまだ後ずさりしながら、のどの奥からしわがれたささやき声で言った。「もっと奥へ、もっと奥へ来てください。",
+      "chapter": 7,
+      "gloss": "〜のところまで歩いて行く",
+      "round": "第9回"
+    },
+    {
+      "term": "in behind 〜",
+      "enHtml": "So the children all got close together and walked up to the tree and <mark>in behind it</mark>, and there, sure enough, they found the Beaver; but it still drew back, saying to them in a hoarse throaty whisper, \"Further in, come further in.",
+      "jp": "そこで子どもたちはみな身を寄せ合って木のところまで歩いて行き、その後ろに回り込んだ。すると思ったとおり、そこにビーバーがいた。でもビーバーはまだ後ずさりしながら、のどの奥からしわがれたささやき声で言った。「もっと奥へ、もっと奥へ来てください。",
+      "chapter": 7,
+      "gloss": "〜の後ろの奥へ（walked … in behind it＝木の後ろに回り込んだ）",
+      "round": "第9回"
+    },
+    {
+      "term": "further in",
+      "enHtml": "So the children all got close together and walked up to the tree and in behind it, and there, sure enough, they found the Beaver; but it still drew back, saying to them in a hoarse throaty whisper, \"<mark>Further in</mark>, come further in.",
+      "jp": "そこで子どもたちはみな身を寄せ合って木のところまで歩いて行き、その後ろに回り込んだ。すると思ったとおり、そこにビーバーがいた。でもビーバーはまだ後ずさりしながら、のどの奥からしわがれたささやき声で言った。「もっと奥へ、もっと奥へ来てください。",
+      "chapter": 7,
+      "gloss": "もっと奥へ",
+      "round": "第9回"
+    },
+    {
+      "term": "meet（枝などが）",
+      "enHtml": "Only when it had led them into a dark spot where four trees grew so close together that their boughs <mark>met</mark> and the brown earth and pine needles could be seen underfoot because no snow had been able to fall there, did it begin to talk to them.",
+      "jp": "四本の木がとても近くに生えていて枝が重なり合い、雪が降り込めなかったので足もとに茶色の土と松葉が見えている暗い場所まで子どもたちを連れて来て、ようやくビーバーは話し始めた。",
+      "chapter": 7,
+      "gloss": "触れ合う、重なり合う（their boughs met＝枝が重なり合っていた）",
+      "round": "第9回"
+    },
+    {
+      "term": "you know who I mean",
+      "enHtml": "Most of them are on our side, but there are trees that would betray us to her; <mark>you know who I mean</mark>,\" and it nodded its head several times.",
+      "jp": "ほとんどは私たちの味方ですが、私たちをあの女に売り渡しかねない木もあるんです。誰のことかお分かりでしょう」そう言って、ビーバーは何度かうなずいた。",
+      "chapter": 7,
+      "gloss": "誰のことか分かるでしょう（名前を口にせずにほのめかす言い方）",
+      "round": "第9回"
+    },
+    {
+      "term": "side",
+      "enHtml": "\"If it comes to talking about <mark>sides</mark>,\" said Edmund, \"how do we know you're a friend?\"",
+      "jp": "「味方がどうのという話になるなら」とエドマンドは言った。「あなたが味方だって、どうして分かるんですか？」",
+      "chapter": 7,
+      "gloss": "味方、（対立する）側（If it comes to talking about sides＝味方がどうのという話になるなら）",
+      "round": "第9回"
+    },
+    {
+      "term": "out of sight",
+      "enHtml": "And so it had - right <mark>out of sight</mark>.",
+      "jp": "確かにそのとおりで――すっかり見えなくなっていた。",
+      "chapter": 7,
+      "gloss": "見えない所へ（right out of sight＝すっかり見えなくなって）",
+      "round": "第9回"
+    },
+    {
+      "term": "give 人 a look",
+      "enHtml": "\"And now what are we to do?\" said Edmund, <mark>giving Peter a look</mark> which was as much as to say, \"What did I tell you?\"",
+      "jp": "「さあ、これからどうするんだい？」とエドマンドは言って、「だから言っただろう？」と言わんばかりの目つきでピーターを見た。",
+      "chapter": 7,
+      "gloss": "人を（ある目つきで）見る",
+      "round": "第9回"
+    },
+    {
+      "term": "as much as to say 〜",
+      "enHtml": "\"And now what are we to do?\" said Edmund, giving Peter a look which was <mark>as much as to say</mark>, \"What did I tell you?\"",
+      "jp": "「さあ、これからどうするんだい？」とエドマンドは言って、「だから言っただろう？」と言わんばかりの目つきでピーターを見た。",
+      "chapter": 7,
+      "gloss": "まるで〜と言わんばかりに",
+      "round": "第9回"
+    },
+    {
+      "term": "What did I tell you?",
+      "enHtml": "\"And now what are we to do?\" said Edmund, giving Peter a look which was as much as to say, \"<mark>What did I tell you?</mark>\"",
+      "jp": "「さあ、これからどうするんだい？」とエドマンドは言って、「だから言っただろう？」と言わんばかりの目つきでピーターを見た。",
+      "chapter": 7,
+      "gloss": "だから言ったじゃないか",
+      "round": "第9回"
+    },
+    {
+      "term": "as hard as one can",
+      "enHtml": "They all stared <mark>as hard as they could</mark>, and no one felt very comfortable.",
+      "jp": "みんなは精いっぱい目をこらして見つめたが、誰もあまりいい気持ちはしなかった。",
+      "chapter": 7,
+      "gloss": "精いっぱい、できるだけ一生懸命",
+      "round": "第9回"
+    },
+    {
+      "term": "sound nervous",
+      "enHtml": "\"What is it?\" asked Lucy, trying very hard not to <mark>sound nervous</mark>.",
+      "jp": "「何なの？」と、ルーシーはびくびくした声にならないよう一生懸命こらえながら尋ねた。",
+      "chapter": 7,
+      "gloss": "びくびくした声に聞こえる（sound＋形容詞＝〜に聞こえる）",
+      "round": "第9回"
+    },
+    {
+      "term": "out loud",
+      "enHtml": "And then, though nobody said it <mark>out loud</mark>, everyone suddenly realized the same fact that Edmund had whispered to Peter at the end of the last chapter.",
+      "jp": "そしてそのとき、誰も口には出さなかったが、みんなが急に、前の章の終わりでエドマンドがピーターにささやいたのと同じことに気づいた。",
+      "chapter": 7,
+      "gloss": "声に出して",
+      "round": "第9回"
+    },
+    {
+      "term": "be lost",
+      "enHtml": "They <mark>were lost</mark>.",
+      "jp": "自分たちは道に迷っていたのだ。",
+      "chapter": 7,
+      "gloss": "道に迷っている",
+      "round": "第9回"
+    },
+    {
+      "term": "draw back",
+      "enHtml": "But this time it didn't immediately <mark>draw back</mark>.",
+      "jp": "でも今度は、すぐには引っ込まなかった。",
+      "chapter": 7,
+      "gloss": "引っ込む、後ずさりする",
+      "round": "第9回"
+    },
+    {
+      "term": "signal to 人 to do",
+      "enHtml": "Instead, the animal put its paw against its mouth just as humans put their finger on their lips when they are <mark>signalling to you to be quiet</mark>.",
+      "jp": "その代わりに、その動物は、人間が静かにしてと合図するときに唇に指を当てるのとちょうど同じように、前足を口に当てた。",
+      "chapter": 7,
+      "gloss": "人に〜するよう合図する",
+      "round": "第9回"
+    },
+    {
+      "term": "hold one's breath",
+      "enHtml": "The children all stood <mark>holding their breath</mark>.",
+      "jp": "子どもたちはみな、息をひそめて立っていた。",
+      "chapter": 7,
+      "gloss": "息をひそめる、息を止める",
+      "round": "第9回"
+    },
+    {
+      "term": "glance",
+      "enHtml": "A moment later the stranger came out from behind the tree, <mark>glanced</mark> all round as if it were afraid someone was watching, said, \"Hush\", made signs to them to join it in the thicker bit of wood where it was standing, and then once more disappeared.",
+      "jp": "少しすると、その見知らぬ動物は木の後ろから出てきて、誰かに見られていないか心配しているかのようにあたりをさっと見回し、「しっ」と言って、自分が立っている木の茂った所まで来るよう身ぶりで合図し、それからまた姿を消した。",
+      "chapter": 7,
+      "gloss": "ちらっと見る（glanced all round＝あたりをさっと見回した）",
+      "round": "第9回"
+    },
+    {
+      "term": "make signs to 人 to do",
+      "enHtml": "A moment later the stranger came out from behind the tree, glanced all round as if it were afraid someone was watching, said, \"Hush\", <mark>made signs to them to join</mark> it in the thicker bit of wood where it was standing, and then once more disappeared.",
+      "jp": "少しすると、その見知らぬ動物は木の後ろから出てきて、誰かに見られていないか心配しているかのようにあたりをさっと見回し、「しっ」と言って、自分が立っている木の茂った所まで来るよう身ぶりで合図し、それからまた姿を消した。",
+      "chapter": 7,
+      "gloss": "人に〜するよう身ぶりで合図する",
+      "round": "第9回"
+    },
+    {
+      "term": "warn 人 not to do",
+      "enHtml": "\"It wants us to go to it,\" said Susan, \"and it is <mark>warning us not to make a noise</mark>.\"",
+      "jp": "「こっちに来てほしいのね」とスーザンは言った。「それに、音を立てないようにって注意してるわ」",
+      "chapter": 7,
+      "gloss": "人に〜しないよう注意する",
+      "round": "第9回"
+    },
+    {
+      "term": "it's no good -ing",
+      "enHtml": "\"I mean, <mark>it's no good just standing</mark> here and I feel I want some dinner.\"",
+      "jp": "「つまり、ここにただ突っ立っていてもしかたないし、私、夕食が食べたくなってきたもの」",
+      "chapter": 7,
+      "gloss": "〜してもむだだ、しかたない",
+      "round": "第9回"
+    },
+    {
+      "term": "beckon (to 人)",
+      "enHtml": "At this moment the Beaver again popped its head out from behind the tree and <mark>beckoned earnestly to them</mark>.",
+      "jp": "ちょうどそのとき、ビーバーがまた木の後ろからひょいと頭を出し、子どもたちに熱心に手招きした。",
+      "chapter": 7,
+      "gloss": "（人に）手招きする",
+      "round": "第9回"
+    },
+    {
+      "term": "give it a try",
+      "enHtml": "\"Come on,\" said Peter, \"let's <mark>give it a try</mark>.",
+      "jp": "「よし」とピーターは言った。「行ってみよう。",
+      "chapter": 7,
+      "gloss": "試しにやってみる",
+      "round": "第9回"
+    },
+    {
+      "term": "sure enough",
+      "enHtml": "So the children all got close together and walked up to the tree and in behind it, and there, <mark>sure enough</mark>, they found the Beaver; but it still drew back, saying to them in a hoarse throaty whisper, \"Further in, come further in.",
+      "jp": "そこで子どもたちはみな身を寄せ合って木のところまで歩いて行き、その後ろに回り込んだ。すると思ったとおり、そこにビーバーがいた。でもビーバーはまだ後ずさりしながら、のどの奥からしわがれたささやき声で言った。「もっと奥へ、もっと奥へ来てください。",
+      "chapter": 7,
+      "gloss": "思ったとおり、案の定",
+      "round": "第9回"
+    },
+    {
+      "term": "in the open",
+      "enHtml": "We're not safe <mark>in the open</mark>!\"",
+      "jp": "開けた所では安全じゃないんです！」",
+      "chapter": 7,
+      "gloss": "（さえぎるもののない）開けた所で、野外で",
+      "round": "第9回"
+    },
+    {
+      "term": "Only when 〜, did …",
+      "enHtml": "<mark>Only when</mark> it had led them into a dark spot where four trees grew so close together that their boughs met and the brown earth and pine needles could be seen underfoot because no snow had been able to fall there, <mark>did it begin</mark> to talk to them.",
+      "jp": "四本の木がとても近くに生えていて枝が重なり合い、雪が降り込めなかったので足もとに茶色の土と松葉が見えている暗い場所まで子どもたちを連れて来て、ようやくビーバーは話し始めた。",
+      "chapter": 7,
+      "gloss": "〜して初めて…した（only＋副詞節が文頭に来ると倒置）",
+      "round": "第9回"
+    },
+    {
+      "term": "bough",
+      "enHtml": "Only when it had led them into a dark spot where four trees grew so close together that their <mark>boughs</mark> met and the brown earth and pine needles could be seen underfoot because no snow had been able to fall there, did it begin to talk to them.",
+      "jp": "四本の木がとても近くに生えていて枝が重なり合い、雪が降り込めなかったので足もとに茶色の土と松葉が見えている暗い場所まで子どもたちを連れて来て、ようやくビーバーは話し始めた。",
+      "chapter": 7,
+      "gloss": "大枝",
+      "round": "第9回"
+    },
+    {
+      "term": "underfoot",
+      "enHtml": "Only when it had led them into a dark spot where four trees grew so close together that their boughs met and the brown earth and pine needles could be seen <mark>underfoot</mark> because no snow had been able to fall there, did it begin to talk to them.",
+      "jp": "四本の木がとても近くに生えていて枝が重なり合い、雪が降り込めなかったので足もとに茶色の土と松葉が見えている暗い場所まで子どもたちを連れて来て、ようやくビーバーは話し始めた。",
+      "chapter": 7,
+      "gloss": "足もとに",
+      "round": "第9回"
+    },
+    {
+      "term": "betray A to B",
+      "enHtml": "Most of them are on our side, but there are trees that would <mark>betray us to her</mark>; you know who I mean,\" and it nodded its head several times.",
+      "jp": "ほとんどは私たちの味方ですが、私たちをあの女に売り渡しかねない木もあるんです。誰のことかお分かりでしょう」そう言って、ビーバーは何度かうなずいた。",
+      "chapter": 7,
+      "gloss": "Aを裏切ってBに売り渡す",
+      "round": "第9回"
     }
   ],
   "underline": [
@@ -2287,6 +2575,115 @@
       "note": "said を強調した理由：フォーンがルーシーを助けたというのは、フォーン本人がそう言っただけで、本当かどうかは分からない、と疑いを示すため。直後に \"But how do we know?\"（でも、どうして分かる？）と続けている。 did は代動詞で saved Lucy の代わり。直前のピーターの \"The Faun saved Lucy.\" を受けている。",
       "chapter": 6,
       "round": "第8回"
+    },
+    {
+      "underline": "had",
+      "enHtml": "And so it <u>had</u>—right out of sight.",
+      "jp": "確かにそのとおりで、コマドリはすっかり見えなくなっていた。",
+      "note": "had は代動詞で had flown away の代わり。直前のルーシーの \"It's flown away.\"（飛んで行っちゃった）を受けている。 And so it had：「確かにそうだった」（so＋主語＋助動詞で、相手の言葉を認める形）。So had I（私もそうだ）は語順が違うので区別する。 right：「すっかり、まったく」と強める副詞。out of sight：「見えない所へ」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "'And now what are we to do?' said Edmund, giving Peter a look which was as much as to say 'What did I tell you?'",
+      "jp": "「さあ、これからどうするんだい？」とエドマンドは言って、「だから言っただろう？」と言わんばかりの目つきでピーターを見た。",
+      "note": "be to do：「〜すべきだ」。what are we to do?＝私たちはどうすればいいのか。 giving Peter a look は分詞構文（〜しながら）。give 人 a look：「人を（ある目つきで）見る」。 as much as to say 〜：「まるで〜と言わんばかりの」。 What did I tell you?：「だから言ったじゃないか」。前の章でエドマンドが「何も知らない鳥について行くのはわなかもしれない」と言っていたのに、そのコマドリがいなくなったから。 ※課題プリントでは giving Peter look になっているが、本文は giving Peter a look。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "Edmund had whispered to Peter at the end of the last chapter",
+      "task": "1. 訳しましょう　2. 下線部の内容を具体的に確認しましょう",
+      "enHtml": "And then, though nobody said it out loud, everyone suddenly realized the same fact that <u>Edmund had whispered to Peter at the end of the last chapter</u>.",
+      "jp": "そしてそのとき、誰も口には出さなかったが、みんなが急に、前の章の終わりでエドマンドがピーターにささやいたのと同じことに気づいた。",
+      "note": "2. 下線部の内容：前の章の終わりでエドマンドがピーターにささやいた \"Has anyone the least idea of the way home from here?\"（ここから家に帰る道を、誰か少しでも分かってるの？）。つまり「帰り道が分からない＝自分たちは道に迷っている」ということ。直後の They were lost. がそれ。 though 〜：「〜だけれども」。out loud：「声に出して」。 the same fact that 〜 の that は関係代名詞（whispered の目的語）。had whispered は過去完了で、気づいた時より前のこと。 ※課題プリントでは An then になっているが、本文は And then。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "task": "その陰に隠れていたものは子供達に向かって何をした？",
+      "enHtml": "'It's—it's a kind of animal.'",
+      "jp": "「それは――何かの動物よ」",
+      "note": "子どもたちに向かってしたこと：①木の後ろから子どもたちのほうをのぞいた（a whiskered furry face which had looked out at them from behind a tree）。②今度はすぐには引っ込まず、人間が「静かに」と合図するときに唇に指を当てるのと同じように、前足を口に当てた（＝静かにしてという合図）。③それからまた姿を消した。 just as 〜：「ちょうど〜するように」。signal to 人 to do：「人に〜するよう合図する」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "made signs to them to join it",
+      "task": "下線部と同じことを意味する別の表現をこのページから抜き出しなさい",
+      "enHtml": "[It] <u>made signs to them to join it</u> in the thicker bit of wood where it was standing, and then once more disappeared.",
+      "jp": "（ビーバーは）自分が立っている木の茂った所へ来るよう子どもたちに身ぶりで合図し、それからまた姿を消した。",
+      "note": "答え：beckoned (earnestly) to them（〔熱心に〕手招きした）。p.74 の At this moment the Beaver again popped its head out from behind the tree and beckoned earnestly to them. から。 make signs to 人 to do：「人に〜するよう身ぶりで合図する」。join：「〜のところへ行く、〜に加わる」。 beckon (to 人)：「（人に）手招きする」。 the thicker bit of wood：「木がもっと茂った所」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "know",
+      "task": "エドモンドはknowを強調してどう言うことを訴えているか？",
+      "enHtml": "Yes, but how do we <u>know</u>?",
+      "jp": "「そうかもしれないけど、（いいビーバーだって）どうして分かるのさ？」",
+      "note": "know を強調した理由：直前のルーシーは \"I think it's a nice beaver\"（いいビーバーだと思う）と言った。エドマンドは、それは「思う（think）」だけで、本当にいいビーバーだと「分かる（know）」わけではない、確かめようがないだろう、と訴えている。 think と know を対比して、ビーバーを信用するのは危ないと言っている（前の章の \"How do we know which side that bird is on?\" と同じ疑い方）。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "it",
+      "enHtml": "'Shan't we have to risk <u>it</u>?'",
+      "jp": "「思い切って（ビーバーのところへ）行ってみるしかないんじゃない？」",
+      "note": "下線部の内容：it＝信用できるかどうか分からないビーバーのところへ行ってみること。 risk it：「思い切ってやってみる、一か八かやってみる」。 Shan't we have to 〜?：「〜しなければならないのではないか」と同意を求める否定疑問。shan't＝shall not（イギリス英語）。 スーザンは続けて、ここに突っ立っていてもしかたないし、夕食も食べたいと言っている。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "'Let's give it a try. All keep close together. We ought to be a match for one beaver if it turns out to be an enemy.'",
+      "jp": "「行ってみよう。みんな、くっついて離れないように。もし敵だと分かっても、ビーバー一匹くらいなら僕たちでかなうはずだ」",
+      "note": "give it a try：「試しにやってみる」。keep close together：「くっついて離れないでいる」。 ought to：ここでは「〜のはずだ」（推量）。 be a match for 〜：「〜に匹敵する、〜に負けない」。turn out to be 〜：「〜だと分かる」。 ※課題プリントでは a much になっているが、本文は a match。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "in behind it",
+      "enHtml": "So the children all got close together and walked up to the tree and <u>in behind it</u>, and there, sure enough, they found the Beaver.",
+      "jp": "そこで子どもたちはみな身を寄せ合って木のところまで歩いて行き、その後ろへ回り込んだ。すると思ったとおり、そこにビーバーがいた。",
+      "note": "walked up to the tree and (walked) in behind it：walked を2つの句で共有している。 in behind it：「木の後ろの奥へ（入って）」。in（中へ）と behind it（木の後ろへ）が組み合わさっている。it＝the tree。 sure enough：「思ったとおり、案の定」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "We're not safe in the open!",
+      "jp": "開けた所では安全じゃないんです！",
+      "note": "the open：名詞で「（さえぎるもののない）開けた場所、野外」。in the open＝開けた所で。 開けた所だと魔女やその手下に見つかるおそれがある。ビーバーはこのあと、木でさえ聞き耳を立てていると言う。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "Only when it had led them into a dark spot where four trees grew so close together that their boughs met and the brown earth and pine needles could be seen underfoot because no snow had been able to fall there, did it begin to talk to them.",
+      "jp": "四本の木がとても近くに生えていて枝が重なり合い、雪が降り込めなかったので足もとに茶色の土と松葉が見えている暗い場所まで子どもたちを連れて来て、ようやくビーバーは話し始めた。",
+      "note": "Only when 〜, did it begin …：only＋副詞節が文の頭に来たので、主節が疑問文の語順（did it begin）になる倒置。「〜して初めて…した」。 where 〜 は a dark spot を説明する関係副詞。so close together that 〜：「とても近いので〜」。 bough：「大枝」。pine needles：「松葉」。underfoot：「足もとに」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "task": "1. herとは誰のことか？　2. それぞれ斜体になっている部分はどのようなことを強調しているのか？",
+      "enHtml": "Most of them are on our side, but there <i>are</i> trees that would betray us to <i>her</i>.",
+      "jp": "「ほとんどは私たちの味方ですが、私たちをあの女に売り渡しかねない木も、いるにはいるんです」",
+      "note": "1. her：白い魔女（ナルニアの女王を名乗るジェイディス）。ビーバーは名前を口にせず、直後に \"you know who I mean\"（誰のことかお分かりでしょう）と言ってうなずいている。 2. 斜体の部分：are＝「ほとんどは味方だが、裏切る木も確かにいる」と、そういう木が実際にいることを強調している（だから用心しなければならない）。her＝名前を出さずに「あの女に」と言い、誰のことかを強くほのめかしている。名前を口にするのもはばかられるほど恐ろしい相手だということ。 be on 〜's side：「〜の味方だ」。betray A to B：「Aを裏切ってBに売り渡す（知らせる）」。would は「〜しかねない」。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "underline": "（全文）",
+      "enHtml": "'If it comes to talking about sides,' said Edmund, 'how do we know you're a friend?'",
+      "jp": "「味方がどうのという話になるなら」とエドマンドは言った。「あなたが味方だって、どうして分かるんですか？」",
+      "note": "if it comes to 〜：「〜ということになれば、〜の話なら」（第8回の If it comes to that と同じ形）。 talking about sides は、ビーバーの \"Most of them are on our side\" を受けている。エドマンドは前の章からずっと「どうして分かるのか」と疑い続けている。 ※課題プリントでは you're friend になっているが、本文は you're a friend。",
+      "chapter": 7,
+      "round": "第9回"
     }
   ],
   "quiz": [
@@ -2919,6 +3316,96 @@
       "jp": "フォーンたちが正しくて、女王が（うん、魔女だって聞かされてるのは知ってるよ）間違ってるなんて、どうして分かる？",
       "chapter": 6,
       "round": "第8回"
+    },
+    {
+      "en": "\"There's something moving among the trees over there to the left.\"",
+      "jp": "「あそこの左のほうの木の間で、何かが動いてるの」",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "They all stared as hard as they could, and no one felt very comfortable.",
+      "jp": "みんなは精いっぱい目をこらして見つめたが、誰もあまりいい気持ちはしなかった。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"What is it?\" asked Lucy, trying very hard not to sound nervous.",
+      "jp": "「何なの？」と、ルーシーはびくびくした声にならないよう一生懸命こらえながら尋ねた。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "It's something that doesn't want to be seen.\"",
+      "jp": "見られたくない何かなんだよ」",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "They all saw it this time, a whiskered furry face which had looked out at them from behind a tree.",
+      "jp": "今度はみんなにも見えた。ひげの生えた毛むくじゃらの顔が、木の後ろから子どもたちをのぞいていたのだ。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "But this time it didn't immediately draw back.",
+      "jp": "でも今度は、すぐには引っ込まなかった。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "Instead, the animal put its paw against its mouth just as humans put their finger on their lips when they are signalling to you to be quiet.",
+      "jp": "その代わりに、その動物は、人間が静かにしてと合図するときに唇に指を当てるのとちょうど同じように、前足を口に当てた。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "The children all stood holding their breath.",
+      "jp": "子どもたちはみな、息をひそめて立っていた。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"It wants us to go to it,\" said Susan, \"and it is warning us not to make a noise.\"",
+      "jp": "「こっちに来てほしいのね」とスーザンは言った。「それに、音を立てないようにって注意してるわ」",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"The question is, are we to go to it or not?",
+      "jp": "「問題は、行くべきかどうかだ。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"I mean, it's no good just standing here and I feel I want some dinner.\"",
+      "jp": "「つまり、ここにただ突っ立っていてもしかたないし、私、夕食が食べたくなってきたもの」",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "At this moment the Beaver again popped its head out from behind the tree and beckoned earnestly to them.",
+      "jp": "ちょうどそのとき、ビーバーがまた木の後ろからひょいと頭を出し、子どもたちに熱心に手招きした。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"Are you the Sons of Adam and the Daughters of Eve?\" it said.",
+      "jp": "「あなたがたは、アダムの息子たちとイブの娘たちですか？」とビーバーは言った。",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"There's no one here but ourselves.\"",
+      "jp": "「ここには僕たちしかいませんよ」",
+      "chapter": 7,
+      "round": "第9回"
+    },
+    {
+      "en": "\"They're always listening.",
+      "jp": "「木はいつも聞き耳を立てているんです。",
+      "chapter": 7,
+      "round": "第9回"
     }
   ],
   "yellow_sentences": []
