@@ -196,7 +196,7 @@ def cmd_kadai_add(spec_path):
      "copy_items_from": ["p. 53 l. 2", "Writing Practice"]  (任意: 既存の課題から、この見出し〜この見出しの直前までを書式ごと複製),
      "items": [{"loc": "p. 56 l. 2", "en": "…__下線__…", "instr": "…"(任意),
                 "sections": [["訳", ["…"]], ["注意点", ["…", "…"]]], "drawing_box": false}],
-     "writing": {"jp": "和文", "en": ["英訳例", "別解"], "points": ["…"]}  (任意)}
+     "writing": {"jp": "和文", "en": ["英訳例", "別解"], "points": ["…"]}  (任意。2問以上なら [{…}, {…}] のリスト)}
     「訳」「1. 訳」「2. 訳」のラベルは本文の段落、それ以外は「・」付きの箇条書きになる。"""
     spec = json.load(open(spec_path, encoding='utf-8'))
     ensure_closed(KADAI)
@@ -222,10 +222,13 @@ def cmd_kadai_add(spec_path):
                 out.append(k_drawing_box())
     w = spec.get('writing')
     if w:
-        out += [heading1('Writing Practice'), k_loc('和文英訳'), k_en(w['jp']), k_label('英訳例')]
-        out += [k_body(e, False) for e in w['en']]
-        out.append(k_label('注意点'))
-        out += [k_body(p, True) for p in w['points']]
+        ws = w if isinstance(w, list) else [w]   # 和文英訳が2問以上ある回はリストで渡す
+        out.append(heading1('Writing Practice'))
+        for n, x in enumerate(ws, 1):
+            out += [k_loc(f'和文英訳 {n}' if len(ws) > 1 else '和文英訳'), k_en(x['jp']), k_label('英訳例')]
+            out += [k_body(e, False) for e in x['en']]
+            out.append(k_label('注意点'))
+            out += [k_body(p, True) for p in x['points']]
     k = d.index('<w:sectPr')
     write_xml(KADAI, d[:k] + ''.join(out) + d[k:])
 
