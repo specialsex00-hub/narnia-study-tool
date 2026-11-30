@@ -934,5 +934,109 @@
     "explain": "\"There are the trees … They're always listening. Most of them are on our side, but there are trees that would betray us to her.\"",
     "chapter": 7,
     "round": "第9回"
+  },
+  {
+    "q": "ビーバーが「証拠の品（token）」として見せたものは？",
+    "choices": [
+      "ルーシーがタムナスさんにあげたハンカチ",
+      "タムナスさんの笛",
+      "白い魔女の手紙",
+      "コマドリの羽"
+    ],
+    "answer": "ルーシーがタムナスさんにあげたハンカチ",
+    "explain": "\"It's my handkerchief - the one I gave to poor Mr Tumnus.\"",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "タムナスさんがハンカチをビーバーに預けたのはいつ？",
+    "choices": [
+      "逮捕される前に、そのことをかぎつけたとき",
+      "逮捕されたあと、牢屋から",
+      "ルーシーが帰った直後",
+      "魔女に会う前の日"
+    ],
+    "answer": "逮捕される前に、そのことをかぎつけたとき",
+    "explain": "\"he got wind of the arrest before it actually happened and handed this over to me.\"",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "ビーバーが子どもたちを近くに寄せて、低い声でささやいたことは？",
+    "choices": [
+      "アスランが動き出した、もう上陸しているかもしれない",
+      "タムナスさんはもう助からない",
+      "魔女がすぐ近くにいる",
+      "家までの帰り道"
+    ],
+    "answer": "アスランが動き出した、もう上陸しているかもしれない",
+    "explain": "\"They say Aslan is on the move - perhaps has already landed.\"",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "アスランという名前を聞いて、エドマンドが感じたものは？",
+    "choices": [
+      "得体の知れない恐ろしさ",
+      "急にわいてきた勇気",
+      "休みが始まる朝のようなうれしさ",
+      "おいしそうなにおい"
+    ],
+    "answer": "得体の知れない恐ろしさ",
+    "explain": "Edmund felt a sensation of mysterious horror. 勇気はピーター、休みの朝はルーシー、においや音楽はスーザン。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "「夕食」という言葉を聞いて喜んだのは誰？",
+    "choices": [
+      "エドマンドも含めてみんな",
+      "エドマンド以外のみんな",
+      "ルーシーだけ",
+      "ピーターとスーザンだけ"
+    ],
+    "answer": "エドマンドも含めてみんな",
+    "explain": "everyone, including Edmund, was very glad to hear the word \"dinner\". ただしビーバーを信用していないのはエドマンドだけ。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "ビーバーは子どもたちをどのように案内したか？",
+    "choices": [
+      "驚くほど速い足どりで、いつも森のいちばん茂った所を通って一時間以上",
+      "ゆっくりと、開けた道を通って",
+      "空を飛ぶコマドリの後について",
+      "凍った川の上をすべって"
+    ],
+    "answer": "驚くほど速い足どりで、いつも森のいちばん茂った所を通って一時間以上",
+    "explain": "who led them at a surprisingly quick pace, and always in the thickest parts of the forest, for over an hour.",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "スーザンが「なんてすてきなダムでしょう！」と言ったのはなぜ？",
+    "choices": [
+      "ビーバーさんが自分で造ったダムなので、ほめるのが当たり前の礼儀だったから",
+      "本当に世界一大きなダムだったから",
+      "ビーバーさんに頼まれたから",
+      "早く夕食を食べたかったから"
+    ],
+    "answer": "ビーバーさんが自分で造ったダムなので、ほめるのが当たり前の礼儀だったから",
+    "explain": "So it was only common politeness when Susan said, \"What a lovely dam!\" ビーバーさんは謙遜したような顔つきをしていた。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "q": "ビーバーの家はどんな形で、どこにあったか？",
+    "choices": [
+      "大きなミツバチの巣箱のような形で、川の真ん中あたり、一部がダムの上",
+      "四角い小屋の形で、谷のふちの上",
+      "ほら穴の中で、二つの丘の間",
+      "木の上で、森のいちばん茂った所"
+    ],
+    "answer": "大きなミツバチの巣箱のような形で、川の真ん中あたり、一部がダムの上",
+    "explain": "out in the middle, and partly on top of the dam was a funny little house shaped rather like an enormous beehive.",
+    "chapter": 7,
+    "round": "第10回"
   }
 ]

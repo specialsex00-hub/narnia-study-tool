@@ -1216,5 +1216,145 @@
     "explain": "so＋形容詞・副詞＋that 〜「とても…なので〜」。",
     "chapter": 7,
     "round": "第9回"
+  },
+  {
+    "point": "if＋過去形 ＋ must（もし〜したら）",
+    "en": "He said that if anything ___ to him I must meet you here.",
+    "choices": [
+      "happened",
+      "happens",
+      "will happen",
+      "happening"
+    ],
+    "answer": "happened",
+    "explain": "He said that 〜 の中なので時制の一致で過去形。「もし自分の身に何かあったら」。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "as … as S possibly can（できるかぎり…）",
+    "en": "Signalling to the children to stand as close around it as they possibly ___, …",
+    "choices": [
+      "could",
+      "can",
+      "did",
+      "were"
+    ],
+    "answer": "could",
+    "explain": "as … as S can「できるだけ…」。過去の話なので could。possibly が意味を強めている。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "not … any more than 〜",
+    "en": "None of the children knew who Aslan was any more than you ___.",
+    "choices": [
+      "do",
+      "did",
+      "are",
+      "know it"
+    ],
+    "answer": "do",
+    "explain": "not … any more than 〜「〜と同じく…ない」。you do＝you know（読者は今も知らないので現在形）。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "too 〜 to do",
+    "en": "… or else a lovely meaning too lovely ___ put into words.",
+    "choices": [
+      "to",
+      "for",
+      "that",
+      "so"
+    ],
+    "answer": "to",
+    "explain": "too 〜 to do「…するには〜すぎる」→「言葉にできないほどすてきな」。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "知覚動詞 feel＋O＋原形",
+    "en": "Each one of the children felt something ___ in its inside.",
+    "choices": [
+      "jump",
+      "to jump",
+      "jumped",
+      "jumps"
+    ],
+    "answer": "jump",
+    "explain": "feel＋O＋動詞の原形「Oが〜するのを感じる」。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "as if＋過去完了",
+    "en": "Susan felt as if some delicious smell had just ___ by her.",
+    "choices": [
+      "floated",
+      "float",
+      "floating",
+      "to float"
+    ],
+    "answer": "floated",
+    "explain": "as if＋had＋過去分詞「（すでに）〜したかのように」。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "共通する動詞の省略",
+    "en": "The trees began to get thinner in front of them and the ground ___ to fall steeply downhill.",
+    "choices": [
+      "(began)",
+      "(was)",
+      "(had)",
+      "(did)"
+    ],
+    "answer": "(began)",
+    "explain": "the ground (began) to fall …。前と同じ動詞 began が省略されている（第10回課題）。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "find oneself -ing（気がつくと〜している）",
+    "en": "They came out under the open sky and found themselves ___ down on a fine sight.",
+    "choices": [
+      "looking",
+      "look",
+      "to look",
+      "looked"
+    ],
+    "answer": "looking",
+    "explain": "find oneself -ing「気がつくと〜している」。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "仮定法過去完了",
+    "en": "At least it would have been running if it ___ been frozen.",
+    "choices": [
+      "hadn't",
+      "wasn't",
+      "didn't",
+      "hasn't"
+    ],
+    "answer": "hadn't",
+    "explain": "if S had not＋過去分詞, S would have＋過去分詞「〜でなかったら…だっただろう」（実際は凍っていた）。",
+    "chapter": 7,
+    "round": "第10回"
+  },
+  {
+    "point": "ought to have＋過去分詞",
+    "en": "Above the dam there was what ought to have ___ a deep pool.",
+    "choices": [
+      "been",
+      "be",
+      "being",
+      "was"
+    ],
+    "answer": "been",
+    "explain": "ought to have been 〜「本来なら〜であるはずだった（のに実際は違う）」。",
+    "chapter": 7,
+    "round": "第10回"
   }
 ]
