@@ -72,7 +72,7 @@ TESTS = [
   ]),
   ('Q2. 空所に入る最も適切な単語を入れなさい', [
     ('fill', f"Now you {B} it that way, I see.", '述べる、表現する', 'put'),
-    ('fill', f"I {B} for not believing you.", '信じなくてごめんね', 'apologize'),
+    ('fill', f"I {blank('a')} for not believing you.", '信じなくてごめんね', 'apologize'),
     ('fill', f"Will you {B} hands?", '握手してくれる？', 'shake'),
     ('fill', f"They immediately {blank('c')}{B} Susan's very sensible plan.", '実行した', 'carried ／ out'),
   ])]),
