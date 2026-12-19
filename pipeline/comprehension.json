@@ -1038,5 +1038,109 @@
     "explain": "out in the middle, and partly on top of the dam was a funny little house shaped rather like an enormous beehive.",
     "chapter": 7,
     "round": "第10回"
+  },
+  {
+    "q": "エドマンドが見つけた二つの丘について、エドマンドが考えたことは？",
+    "choices": [
+      "白い魔女が教えてくれた丘で、その間に魔女の宮殿があるはずだ",
+      "ビーバーの家がその間にある",
+      "タムナスさんがそこに捕まっている",
+      "そこから家に帰る道がある"
+    ],
+    "answer": "白い魔女が教えてくれた丘で、その間に魔女の宮殿があるはずだ",
+    "explain": "the two hills which the White Witch had pointed out to him … between them, he thought, must be her palace, only a mile off or less.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "ダムのてっぺんが人間にとって歩きにくかったのはなぜ？",
+    "choices": [
+      "氷に覆われていて、片側は下の川まで急に落ち込んでいたから",
+      "幅がとても狭くて、足が乗らなかったから",
+      "ビーバーがいつも工事をしていたから",
+      "水が上を流れていたから"
+    ],
+    "answer": "氷に覆われていて、片側は下の川まで急に落ち込んでいたから",
+    "explain": "it was covered with ice, and though the frozen pool was level with it on one side, there was a nasty drop to the lower river on the other.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "家に入ったルーシーが最初に聞いた音は何から出ていた？",
+    "choices": [
+      "ビーバー夫人のミシン",
+      "やかん",
+      "フライパン",
+      "暖炉の火"
+    ],
+    "answer": "ビーバー夫人のミシン",
+    "explain": "a burring sound … working busily at her sewing machine, and it was from it that the sound came.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "ビーバーさんはどうやって魚をとったか？",
+    "choices": [
+      "氷の穴のふちに座り、前足をさっと突っ込んでマスをすくい上げた",
+      "網を川に投げ入れた",
+      "釣りざおで一匹ずつ釣った",
+      "ピーターに全部とらせた"
+    ],
+    "answer": "氷の穴のふちに座り、前足をさっと突っ込んでマスをすくい上げた",
+    "explain": "sat down quietly at the edge of the hole … suddenly shot in his paw, and before you could say Jack Robinson had whisked out a beautiful trout.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "ビーバーの家について、本文に書かれていないものは？",
+    "choices": [
+      "たくさんの本と絵が飾ってあった",
+      "壁に作りつけの寝棚があった",
+      "天井からハムとタマネギがぶら下がっていた",
+      "テーブルクロスは清潔だがごわごわしていた"
+    ],
+    "answer": "たくさんの本と絵が飾ってあった",
+    "explain": "There were no books or pictures, and instead of beds there were bunks … built into the wall.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "ルーシーはビーバーの家をどう思ったか？",
+    "choices": [
+      "タムナスさんのほら穴とは全然違うが、とても居心地のいい家",
+      "タムナスさんのほら穴とそっくりな家",
+      "寒くて居心地の悪い家",
+      "魔女の宮殿のように立派な家"
+    ],
+    "answer": "タムナスさんのほら穴とは全然違うが、とても居心地のいい家",
+    "explain": "Lucy thought the Beavers had a very snug little home though it was not at all like Mr Tumnus's cave.",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "夕食のとき、子どもたちとビーバーさんは何を飲んだか？",
+    "choices": [
+      "子どもたちは濃いミルク、ビーバーさんはビール",
+      "全員がお茶だけ",
+      "子どもたちはビール、ビーバーさんはミルク",
+      "全員が水"
+    ],
+    "answer": "子どもたちは濃いミルク、ビーバーさんはビール",
+    "explain": "There was a jug of creamy milk for the children (Mr Beaver stuck to beer). 食後にはお茶も出た。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "q": "魚のあとに、ビーバー夫人が思いがけなくオーブンから出したものは？",
+    "choices": [
+      "熱々のマーマレード・ロール",
+      "ターキッシュ・ディライト",
+      "焼きたてのパン",
+      "じゃがいものパイ"
+    ],
+    "answer": "熱々のマーマレード・ロール",
+    "explain": "Mrs Beaver brought unexpectedly out of the oven a great and gloriously sticky marmalade roll, steaming hot.",
+    "chapter": 7,
+    "round": "第11回"
   }
 ]

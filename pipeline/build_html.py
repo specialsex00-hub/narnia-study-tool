@@ -9,6 +9,11 @@ import sys
 # アップデート履歴。新しい版を公開するときは先頭に1件足す（APP_VERSION も自動で変わる）。
 # ツールを開いたとき、前回から増えた分が「アップデートしました」として表示される。
 CHANGELOG = [
+    ("2026.12.19", [
+        "単語に「今までの小テスト」セットを追加しました：第1〜9回の小テストで出た80語（本文のページ順に番号を付け直し、回ごとに絞り込めます）",
+        "第11回（Chapter 7・p.79 l.11〜83）のセットを追加しました：単語43語",
+        "練習問題も追加：下線部訳15問（第10回課題の残り3問＋第11回課題12問）・訳の4択16問・内容理解8問・文法10問",
+    ]),
     ("2026.11.30", [
         "第10回（Chapter 7・p.76〜79 l.10）のセットを追加しました：単語34語（授業で赤字の重要語句7件をすべて含む）",
         "練習問題も追加：下線部訳12問（第10回の課題）・訳の4択16問・内容理解8問・文法10問",
@@ -104,6 +109,7 @@ ROUND_INFO = {
     "第8回": {"title": "Chapter 6, part 3", "pages": "p.68〜71"},
     "第9回": {"title": "Chapter 7, part 1", "pages": "p.72〜75"},
     "第10回": {"title": "Chapter 7, part 3", "pages": "p.76〜79 l.10"},
+    "第11回": {"title": "Chapter 7, part 4", "pages": "p.79 l.11〜83"},
 }
 
 
@@ -880,11 +886,11 @@ TEMPLATE = r"""<!DOCTYPE html>
     </div>
     <div class="filterrow">
       <div style="display:none"><select id="vocabRound"></select><select id="vocabChapter"></select></div>
+      <select id="ktNo" style="display:none"></select>
       <select id="vocabFilter">
         <option value="all">すべて表示</option>
         <option value="star">⭐️ だけ</option>
         <option value="due">復習が必要な語のみ</option>
-        <option value="exam">小テストの語のみ</option>
       </select>
       <div class="seg small" id="cardDir">
         <button data-d="en">英語 ▶︎ 日本語</button>
@@ -1267,6 +1273,14 @@ let vocabRound = 'all';
 let vocabFilterMode = 'all';
 // 授業の回（"第1回" など）。語彙に round が付いているものだけ回で絞り込める。
 const VOCAB_ROUNDS = [...new Set(VOCAB.map(v=>v.round).filter(Boolean))];
+// 「今までの小テスト」セット：round が KT_ROUND の語。kt は本文のページ順に付け直した小テストの番号。
+// 「すべての単語」には入れず（授業の回の単語だけ）、⭐️ のセットには入る。
+const KT_ROUND = '小テスト';
+const KT_NOS = [...new Set(VOCAB.filter(v=>v.round===KT_ROUND).map(v=>v.kt))].sort((a,b)=>a-b);
+let ktNo = 'all';
+function isKt(i){ return VOCAB[i].round === KT_ROUND; }
+function roundLabel(item){ return item.round===KT_ROUND ? `小テスト${item.kt}` : item.round; }
+function ktSubtitle(){ return KT_NOS.length ? `第${KT_NOS[0]}〜${KT_NOS[KT_NOS.length-1]}回・本文のページ順` : ''; }
 
 // ⭐️ marks (kept per item id like the rest of the progress)
 // Colors are written into the SVG itself, so the icon never depends on outside CSS.
@@ -1295,7 +1309,10 @@ document.addEventListener('click', (e)=>{
 // The ⭐️ set gathers starred words from every class; the filter can also narrow any set to ⭐️ only.
 function starOnly(){ return vocabSet === 'star' || vocabFilterMode === 'star'; }
 // Which word filter is active ('all' when none), so match bests / test history don't mix with filtered runs.
-function vocabFilterKey(){ return vocabSet === 'star' ? 'star' : vocabFilterMode; }
+function vocabFilterKey(){
+  const f = vocabSet === 'star' ? 'star' : vocabFilterMode;
+  return (vocabRound === KT_ROUND && ktNo !== 'all') ? `${f}|kt${ktNo}` : f;
+}
 function emptyPoolMsg(fallback){
   return starOnly() ? '⭐️をつけた単語はまだありません。カードや一覧などで単語の☆をタップすると、ここで復習できます。' : fallback;
 }
@@ -1307,7 +1324,10 @@ function vocabPool(){
   }
   if(vocabRound !== 'all'){
     idxs = idxs.filter(i => VOCAB[i].round === vocabRound);
+  } else if(!starOnly()){
+    idxs = idxs.filter(i => !isKt(i));   // 「すべての単語」は授業の回の単語だけ
   }
+  if(vocabRound === KT_ROUND && ktNo !== 'all') idxs = idxs.filter(i => VOCAB[i].kt === Number(ktNo));
   if(starOnly()) idxs = idxs.filter(isStarred);
   if(vocabFilterMode === 'due'){
     idxs = idxs.filter(i => isDue(vocabState(i)));
@@ -1389,12 +1409,12 @@ function renderVocabCard(){
         <div class="flip-face front">
           <div class="term${jpFirst ? ' jpTerm' : ''}">${frontText}</div>
           <div class="flipHint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>${jpFirst ? 'タップして英語を確認' : 'タップして意味を確認'}</div>
-          <div class="srsbadge">${item.round ? item.round+'・' : ''}第${item.chapter}章・${boxLabel}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</div>
+          <div class="srsbadge">${item.round ? roundLabel(item)+'・' : ''}第${item.chapter}章・${boxLabel}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</div>
         </div>
         <div class="flip-face back">
           <div class="backTerm">${backSmall}</div>
           <div class="gloss-big">${backBig}</div>
-          <div class="srsbadge">${item.round ? item.round+'・' : ''}第${item.chapter}章・${boxLabel}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</div>
+          <div class="srsbadge">${item.round ? roundLabel(item)+'・' : ''}第${item.chapter}章・${boxLabel}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</div>
           <div class="context-toggle"><button id="toggleContext">例文を見る</button></div>
           <div class="context-box hidden" id="ctxBox">
             <div class="en">${item.enHtml}</div>
@@ -1440,7 +1460,7 @@ function vlistRowHtml(i, hide, right){
   const item = VOCAB[i];
   const hidT = hide==='en' ? ' hid' : '', hidG = hide==='jp' ? ' hid' : '';
   return `<div class="vlistRow">${starBtn(i)}<div class="vlistBody">
-      <div class="vlistTop"><span class="vlistTerm${hidT}">${item.term}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</span>${right === undefined ? `<span class="vlistChap">${item.round ? item.round+'・' : ''}第${item.chapter}章</span>` : right}</div>
+      <div class="vlistTop"><span class="vlistTerm${hidT}">${item.term}${item.exam ? ' <span class="badge">小テスト</span>' : ''}</span>${right === undefined ? `<span class="vlistChap">${item.round ? roundLabel(item)+'・' : ''}第${item.chapter}章</span>` : right}</div>
       <div class="vlistGloss${hidG}">${item.gloss||''}</div>
     </div></div>`;
 }
@@ -2647,6 +2667,16 @@ document.querySelectorAll('#cardDir button').forEach(b => b.onclick = ()=>{
   store.data.cardDir = b.dataset.d; store.save(true);
   renderVocabCard();   // 同じカードのまま、向きだけ変える
 });
+document.getElementById('ktNo').innerHTML =
+  `<option value="all">すべての回</option>` + KT_NOS.map(n=>`<option value="${n}">第${n}回の小テスト</option>`).join('');
+document.getElementById('ktNo').onchange = (e)=>{
+  ktNo = e.target.value; vocabFlipped=false; vocabShowContext=false;
+  buildVocabOrder();
+  resetLearnSession();
+  resetTestSession();
+  if(vocabMode==='match') buildMatchGame();
+  renderVocabRoot();
+};
 document.getElementById('vocabFilter').onchange = (e)=>{
   vocabFilterMode = e.target.value; vocabFlipped=false; vocabShowContext=false;
   buildVocabOrder();
@@ -2682,7 +2712,7 @@ function renderUnderline(){
   const gi = underlineOrder[underlineIdx];
   const item = UNDERLINE[gi];
   area.innerHTML = `
-    <div class="progress">${underlineIdx+1} / ${underlineOrder.length}（${item.round ? item.round+'・' : ''}第${item.chapter}章）：${item.enHtml.includes('<u>') ? '下線部' : '全文'}を日本語に訳してみましょう。</div>
+    <div class="progress">${underlineIdx+1} / ${underlineOrder.length}（${item.round ? roundLabel(item)+'・' : ''}第${item.chapter}章）：${item.enHtml.includes('<u>') ? '下線部' : '全文'}を日本語に訳してみましょう。</div>
     <div class="card">
       ${item.task ? `<div class="point-badge">課題：${item.task}</div>` : ''}
       <div class="en">${item.enHtml}</div>
@@ -3489,7 +3519,7 @@ function setVocabRound(r){
 }
 
 function roundStats(r){
-  const idxs = VOCAB.map((_,i)=>i).filter(i => r==='all' || VOCAB[i].round===r);
+  const idxs = VOCAB.map((_,i)=>i).filter(i => r==='all' ? !isKt(i) : VOCAB[i].round===r);
   const mastered = idxs.filter(i => (store.data.learn[i]||0) >= 2).length;
   const learning = idxs.filter(i => (store.data.learn[i]||0) === 1).length;
   const tests = store.data.testHistory.filter(h => h.round===r && !h.retake);
@@ -3516,7 +3546,7 @@ function renderHome(){
   for(let k=6;k>=0;k--){ const d = new Date(); d.setDate(d.getDate()-k); week.push(d); }
   const wd = ['日','月','火','水','木','金','土'];
   const wrongTotal = Object.keys(store.data.quizWrong).length + Object.keys(store.data.underlineWrong).length + Object.keys(store.data.grammarWrong).length + Object.keys(store.data.comprehensionWrong).length + Object.keys(store.data.kotestWrong).length;
-  const rounds = VOCAB_ROUNDS.slice().reverse();   // newest class first
+  const rounds = VOCAB_ROUNDS.filter(r => r !== KT_ROUND).reverse();   // newest class first
   const practice = [
     {p:'underline', icon:'✍️', name:'下線部訳', n: UNDERLINE.length},
     {p:'quiz', icon:'📖', name:'読解クイズ', n: QUIZ.length + COMPREHENSION.length},
@@ -3661,7 +3691,7 @@ function roundsOf(...lists){
   lists.forEach(list => list.forEach(it => { if(it.round && !seen.includes(it.round)) seen.push(it.round); }));
   return seen;
 }
-function vocabRounds(){ return roundsOf(VOCAB); }
+function vocabRounds(){ return roundsOf(VOCAB).filter(r => r !== KT_ROUND); }
 function practiceRounds(){ return roundsOf(UNDERLINE, QUIZ, COMPREHENSION, GRAMMAR, KOTEST); }
 function newestRound(rounds){ return rounds.length ? rounds[rounds.length-1] : 'all'; }
 
@@ -3678,7 +3708,7 @@ function saveSets(){
 function restoreSets(){
   try{
     const s = JSON.parse(localStorage.getItem(SETS_KEY) || '{}');
-    if(s.vocab && (s.vocab==='all' || s.vocab==='star' || vocabRounds().includes(s.vocab))) vocabSet = s.vocab;
+    if(s.vocab && (s.vocab==='all' || s.vocab==='star' || (s.vocab===KT_ROUND && KT_NOS.length) || vocabRounds().includes(s.vocab))) vocabSet = s.vocab;
     if(s.practice && (s.practice==='all' || practiceRounds().includes(s.practice))) practiceSet = s.practice;
   }catch(e){}
 }
@@ -3706,7 +3736,7 @@ function renderVocabSetList(){
   if(VOCAB.length===0){ area.innerHTML = `<div class="card empty">まだ単語が登録されていません。</div>`; return; }
   const rounds = vocabRounds().slice().reverse();   // newest class first
   const cardFor = (key)=>{
-    const idxs = VOCAB.map((_,i)=>i).filter(i => key==='all' || VOCAB[i].round===key);
+    const idxs = VOCAB.map((_,i)=>i).filter(i => key==='all' ? !isKt(i) : VOCAB[i].round===key);
     const mastered = idxs.filter(i => (store.data.learn[i]||0) >= 2).length;
     const learning = idxs.filter(i => (store.data.learn[i]||0) === 1).length;
     const tests = store.data.testHistory.filter(h => h.round===key && !h.retake && (h.filter||'all')==='all');
@@ -3714,9 +3744,9 @@ function renderVocabSetList(){
     const pm = idxs.length ? mastered/idxs.length*100 : 0, pl = idxs.length ? learning/idxs.length*100 : 0;
     return setCardHtml({
       key, all: key==='all',
-      badge: key==='all' ? '📚' : key.replace(/^第|回$/g,''),
-      name: key==='all' ? 'すべての単語' : key,
-      sub: key==='all' ? '全部の回をまとめて総復習' : roundSubtitle(key, VOCAB),
+      badge: key==='all' ? '📚' : key===KT_ROUND ? '📝' : key.replace(/^第|回$/g,''),
+      name: key==='all' ? 'すべての単語' : key===KT_ROUND ? '今までの小テスト' : key,
+      sub: key==='all' ? '全部の回をまとめて総復習' : key===KT_ROUND ? ktSubtitle() : roundSubtitle(key, VOCAB),
       extra: `<span class="setStats"><span>単語 ${idxs.length}語</span><span>習得 ${Math.round(pm)}%</span>${best!==null ? `<span>テスト最高 ${best}%</span>` : ''}</span>
         <span class="learnBar mini"><span class="lbMastered" style="width:${pm}%"></span><span class="lbLearning" style="width:${pl}%"></span></span>`,
     });
@@ -3730,6 +3760,7 @@ function renderVocabSetList(){
   area.innerHTML = `
     <div class="setListHead"><div class="setListTitle">学習するセットを選んでください</div><div class="progress" style="margin:0">選んだセットの単語だけで、カード・学習・テスト・マッチができます</div></div>
     ${starCard}
+    ${KT_NOS.length ? cardFor(KT_ROUND) : ''}
     ${rounds.map(cardFor).join('')}
     ${rounds.length ? `<div class="setDivider">まとめて復習</div>` : ''}
     ${cardFor('all')}`;
@@ -3740,19 +3771,26 @@ function showVocabSetView(){
   const inSet = !!vocabSet;
   document.getElementById('vocabSetList').style.display = inSet ? 'none' : '';
   document.getElementById('vocabSetView').style.display = inSet ? '' : 'none';
+  document.getElementById('ktNo').style.display = vocabSet===KT_ROUND ? '' : 'none';
   if(!inSet){ renderVocabSetList(); return; }
+  if(vocabSet===KT_ROUND){
+    document.getElementById('vocabSetName').textContent = '今までの小テスト';
+    document.getElementById('vocabSetSub').textContent = `${ktSubtitle()}・${VOCAB.filter(v=>v.round===KT_ROUND).length}語`;
+    return;
+  }
   if(vocabSet==='star'){
     document.getElementById('vocabSetName').textContent = '⭐️をつけた単語';
     document.getElementById('vocabSetSub').textContent = `全部の回・${starCount()}語`;
     return;
   }
   document.getElementById('vocabSetName').textContent = vocabSet==='all' ? 'すべての単語' : vocabSet;
-  const n = VOCAB.filter(v => vocabSet==='all' || v.round===vocabSet).length;
+  const n = VOCAB.filter(v => vocabSet==='all' ? v.round!==KT_ROUND : v.round===vocabSet).length;
   document.getElementById('vocabSetSub').textContent = (vocabSet==='all' ? '全部の回' : roundSubtitle(vocabSet, VOCAB)) + `・${n}語`;
 }
 
 function enterVocabSet(key, mode){
   vocabSet = key; saveSets();
+  ktNo = 'all'; document.getElementById('ktNo').value = 'all';   // 小テストの回の絞り込みは入るたびに戻す
   hideSheet();
   const sel = document.getElementById('vocabRound');
   sel.value = key==='star' ? 'all' : key;   // the ⭐️ set spans every class
@@ -3910,7 +3948,7 @@ function currentTheme(){ return document.documentElement.getAttribute('data-them
   applyTheme(currentTheme());
 })();
 
-[['vocabFilter','✨']]
+[['ktNo','📝'], ['vocabFilter','✨']]
   .forEach(([id, icon]) => prettySelect(document.getElementById(id), icon));
 
 (async function init(){

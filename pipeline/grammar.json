@@ -1356,5 +1356,145 @@
     "explain": "ought to have been 〜「本来なら〜であるはずだった（のに実際は違う）」。",
     "chapter": 7,
     "round": "第10回"
+  },
+  {
+    "point": "助動詞 must＋be（〜にちがいない）",
+    "en": "And then between them, he thought, ___ be her palace, only a mile off or less.",
+    "choices": [
+      "must",
+      "should",
+      "would",
+      "can"
+    ],
+    "answer": "must",
+    "explain": "must be 〜「〜にちがいない」。主語は her palace（倒置：her palace must be between them）。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "形容詞＋enough to do",
+    "en": "The top of the dam was wide ___ to walk on.",
+    "choices": [
+      "enough",
+      "so",
+      "too",
+      "very"
+    ],
+    "answer": "enough",
+    "explain": "形容詞＋enough to do「〜できるほど…」。enough は形容詞の後ろに置く。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "It was … that 〜（強調構文）",
+    "en": "It was from it ___ the sound came.",
+    "choices": [
+      "that",
+      "which",
+      "what",
+      "where"
+    ],
+    "answer": "that",
+    "explain": "It was A that 〜「〜したのはAだった」。A＝from it（ミシンから）を強調している。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "To think that 〜 should …（感嘆）",
+    "en": "To think that ever I ___ live to see this day!",
+    "choices": [
+      "should",
+      "will",
+      "must",
+      "can"
+    ],
+    "answer": "should",
+    "explain": "驚きや感激を表す that 節の中では should を使う。「生きているうちにこんな日が来るなんて」。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "mind＋（意味上の主語）＋-ing",
+    "en": "He didn't seem to mind it ___ so chilly.",
+    "choices": [
+      "being",
+      "be",
+      "to be",
+      "been"
+    ],
+    "answer": "being",
+    "explain": "mind の後は動名詞。it は being の意味上の主語「（天気が）寒いこと」。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "help 人 to do",
+    "en": "The girls were helping Mrs Beaver ___ fill the kettle and lay the table.",
+    "choices": [
+      "to",
+      "for",
+      "with",
+      "in"
+    ],
+    "answer": "to",
+    "explain": "help 人 (to) do「人が〜するのを手伝う」。to は省略することもある。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "倒置（場所の句＋be動詞＋主語）",
+    "en": "Against the walls ___ gumboots and oilskins and hatchets.",
+    "choices": [
+      "were",
+      "was",
+      "is",
+      "being"
+    ],
+    "answer": "were",
+    "explain": "場所の句が文頭に出て、be 動詞が主語（gumboots and …：複数）の前に来ている。複数なので were。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "long for A to do",
+    "en": "How the hungry children longed for them ___ be done!",
+    "choices": [
+      "to",
+      "that",
+      "for",
+      "will"
+    ],
+    "answer": "to",
+    "explain": "long for A to do「Aが〜するのを待ちこがれる」。them（魚）が to be done の意味上の主語。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "so that 〜（結果：それで〜）",
+    "en": "Lucy was helping Mrs Beaver to dish up the trout, ___ that in a very few minutes everyone was drawing up their stools.",
+    "choices": [
+      "so",
+      "such",
+      "as",
+      "in order"
+    ],
+    "answer": "so",
+    "explain": ", so that 〜「それで〜、その結果〜」（結果）。",
+    "chapter": 7,
+    "round": "第11回"
+  },
+  {
+    "point": "so as to do（〜するために）",
+    "en": "Each person shoved back his stool so as ___ be able to lean against the wall.",
+    "choices": [
+      "to",
+      "for",
+      "that",
+      "of"
+    ],
+    "answer": "to",
+    "explain": "so as to do「〜するために、〜できるように」（in order to do と同じ目的の表現）。",
+    "chapter": 7,
+    "round": "第11回"
   }
 ]
