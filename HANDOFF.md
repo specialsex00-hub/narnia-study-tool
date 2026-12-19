@@ -59,6 +59,10 @@
 - 学習記録は問題内容から作る固定ID（`id`）で保存しているので、既存の問題の term・英文を書き換えると別問題扱いになる（記録が切れる）。追加は自由。
 - ヘッドレスChromeで動作確認 → commit（末尾に `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`）→ `git push` → Pages の反映を `gh api repos/specialsex00-hub/narnia-study-tool/pages/builds/latest` で確認。push はユーザーから了承済みの流れ（ツールの更新を頼まれたら公開まで行う）。
 
+## 「まとめ」タブ
+
+- データは `pipeline/summary_data.json`（章ごとの summary・grammar_points・keywords と登場人物）。2026-12-19 に `pipeline/summary_ch5_7.py` で第7章 p.83 まで進めた（第7章のあらすじ末尾に「（p.83まで）」）。続きを読んだら同じスクリプトの CH7 を書き足して再実行する（何度実行しても同じ結果）。章の挿絵は build_html.py の BANNER_SVG、人物アイコンは CHAR_ICON。
+
 ## 小テストの単語（「今までの小テスト」セット）
 
 - `pipeline/kotest_vocab_data.py`：小テストで出た語を `round: "小テスト"`、`kt`（本文のページ順に付け直した番号 1〜9）、`ktPrinted`（プリントの表記）付きで vocab に追加。プリントの回の表記はずれているので（「第2回」が2枚など）、**出題範囲のページ順で番号を付ける**（2026-12-19 にユーザーが決定）。

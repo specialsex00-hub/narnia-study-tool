@@ -9,6 +9,10 @@ import sys
 # アップデート履歴。新しい版を公開するときは先頭に1件足す（APP_VERSION も自動で変わる）。
 # ツールを開いたとき、前回から増えた分が「アップデートしました」として表示される。
 CHANGELOG = [
+    ("2026.12.19-2", [
+        "「まとめ」を第7章（p.83）まで進めました：第5章を最後まで書き足し、第6章・第7章を追加（あらすじ・文法ポイント・キーワード）",
+        "登場人物にビーバーさん・ビーバー夫人・コマドリ・アスラン・モーグリムを追加しました",
+    ]),
     ("2026.12.19", [
         "単語に「今までの小テスト」セットを追加しました：第1〜9回の小テストで出た80語（本文のページ順に番号を付け直し、回ごとに絞り込めます）",
         "第11回（Chapter 7・p.79 l.11〜83）のセットを追加しました：単語43語",
@@ -3099,6 +3103,11 @@ const CHAR_ICON = {
   macready:  {bg:'#8a6d5a', mark:`<circle cx="64" cy="14" r="5" fill="none" stroke="#f3e6d8" stroke-width="2.5"/><rect x="68" y="12" width="7" height="3.5" fill="#f3e6d8"/>`},
   dwarf_icon: {bg:'#5f6b5a', mark:`<polygon points="63,3 74,22 52,22" fill="#f3e6d8"/><circle cx="63" cy="3" r="2.5" fill="#c9793f"/>`},
   servants:  {bg:'#a89a8a', mark:`<circle cx="52" cy="14" r="4" fill="#f3e6d8"/><circle cx="64" cy="10" r="4" fill="#f3e6d8"/><circle cx="76" cy="14" r="4" fill="#f3e6d8"/>`},
+  beaver:    {bg:'#7a5233', mark:`<ellipse cx="64" cy="15" rx="10" ry="5.5" fill="#f3e6d8"/><line x1="56" y1="15" x2="72" y2="15" stroke="#7a5233" stroke-width="1.2"/><line x1="60" y1="12" x2="60" y2="18" stroke="#7a5233" stroke-width="1"/><line x1="68" y1="12" x2="68" y2="18" stroke="#7a5233" stroke-width="1"/>`},
+  beaver_mrs:{bg:'#9a6b48', mark:`<line x1="54" y1="8" x2="72" y2="22" stroke="#f3e6d8" stroke-width="2" stroke-linecap="round"/><ellipse cx="54" cy="8" rx="2.5" ry="3.5" fill="none" stroke="#f3e6d8" stroke-width="1.6"/><path d="M70 10 q6 4 2 10" stroke="#f3e6d8" stroke-width="1.6" fill="none"/>`},
+  robin:     {bg:'#6f6a5a', mark:`<circle cx="64" cy="15" r="8" fill="#d9572b"/><circle cx="67" cy="12" r="1.6" fill="#2b2b2b"/><polygon points="71,13 76,14 71,16" fill="#e0b040"/>`},
+  aslan:     {bg:'#c8952f', mark:`<circle cx="64" cy="15" r="9" fill="none" stroke="#fff3cf" stroke-width="3" stroke-dasharray="3 2"/><circle cx="64" cy="15" r="4" fill="#fff3cf"/>`},
+  maugrim:   {bg:'#4f5560', mark:`<rect x="55" y="7" width="18" height="14" rx="2" fill="#f3e6d8"/><line x1="58" y1="11" x2="70" y2="11" stroke="#4f5560" stroke-width="1.4"/><line x1="58" y1="15" x2="68" y2="15" stroke="#4f5560" stroke-width="1.4"/><line x1="58" y1="18.5" x2="65" y2="18.5" stroke="#4f5560" stroke-width="1.4"/>`},
 };
 
 function avatarSvg(key, initial){
@@ -3170,6 +3179,30 @@ const BANNER_SVG = {
     <circle cx="150" cy="95" r="10" fill="#c9793f"/><circle cx="180" cy="100" r="8" fill="#a9776a"/>
     <text x="140" y="45" font-size="26" fill="#8a5a3b" font-family="sans-serif" font-weight="700">?</text>
     <text x="185" y="60" font-size="18" fill="#c9793f" font-family="sans-serif" font-weight="700">?</text>
+  </svg>`,
+  robin: `<svg viewBox="0 0 320 130" xmlns="http://www.w3.org/2000/svg">
+    <rect width="320" height="130" fill="#eaf1f6"/>
+    <path d="M0 112 Q90 98 170 110 T320 104 V130 H0 Z" fill="#ffffff"/>
+    <polygon points="40,108 60,58 80,108" fill="#5f7a63"/><polygon points="46,82 60,40 74,82" fill="#6d8a70"/>
+    <polygon points="250,108 272,52 294,108" fill="#5f7a63"/><polygon points="257,80 272,34 287,80" fill="#6d8a70"/>
+    <line x1="130" y1="62" x2="215" y2="62" stroke="#7a5c3e" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="175" cy="48" rx="15" ry="12" fill="#8a6a4a"/><circle cx="175" cy="51" r="8" fill="#d9572b"/>
+    <circle cx="186" cy="40" r="7" fill="#8a6a4a"/><circle cx="188" cy="38" r="1.6" fill="#2b2b2b"/>
+    <polygon points="193,39 200,40 193,42" fill="#e0b040"/><path d="M160 46 l-10 4 l10 3 Z" fill="#6f5238"/>
+    <circle cx="112" cy="104" r="4" fill="#c9793f"/><circle cx="124" cy="106" r="4" fill="#a9776a"/><circle cx="136" cy="104" r="4" fill="#8a5a3b"/><circle cx="148" cy="106" r="4" fill="#6b6b64"/>
+    <circle cx="30" cy="25" r="2" fill="#c9d9e4"/><circle cx="230" cy="20" r="2" fill="#c9d9e4"/><circle cx="300" cy="40" r="1.5" fill="#c9d9e4"/>
+  </svg>`,
+  dam: `<svg viewBox="0 0 320 130" xmlns="http://www.w3.org/2000/svg">
+    <rect width="320" height="130" fill="#e6eef3"/>
+    <path d="M0 40 L70 40 L120 130 L0 130 Z" fill="#d7e3d9"/><path d="M320 40 L250 40 L200 130 L320 130 Z" fill="#d7e3d9"/>
+    <rect x="70" y="52" width="180" height="26" fill="#5f8a7a" opacity="0.55"/>
+    <rect x="70" y="78" width="180" height="10" rx="2" fill="#8a5a3b"/>
+    <path d="M78 88 v10 M90 88 v14 M102 88 v9 M114 88 v13 M126 88 v10 M138 88 v15 M150 88 v9 M162 88 v13 M174 88 v10 M186 88 v14 M198 88 v9 M210 88 v12 M222 88 v10 M234 88 v13" stroke="#cfe3ef" stroke-width="3" stroke-linecap="round"/>
+    <path d="M95 118 q12 -8 24 0 t24 0 t24 0 t24 0 t24 0" stroke="#b9d3e0" stroke-width="4" fill="none"/>
+    <path d="M140 78 Q140 44 160 44 Q180 44 180 78 Z" fill="#a8794f"/>
+    <path d="M142 66 H178 M144 57 H176 M149 50 H171" stroke="#7a5233" stroke-width="1.5"/>
+    <rect x="154" y="66" width="12" height="12" rx="5" fill="#5f3d27"/>
+    <path d="M160 44 q-6 -8 0 -14 q6 -6 0 -14" stroke="#b8b8b8" stroke-width="3" fill="none" stroke-linecap="round"/>
   </svg>`,
 };
 
