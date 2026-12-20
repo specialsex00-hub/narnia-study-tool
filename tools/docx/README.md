@@ -4,7 +4,7 @@
 
 | ファイル | 中身 |
 |---|---|
-| `ナルニア国物語_対訳.docx` | 予習プリント。ページ見出し（52, 53, …）の下に「英文の段落（字下げなし）」と「和訳の段落（字下げあり）」が交互に並ぶ |
+| `ナルニア国物語_対訳_全章.docx` | 予習プリント（全章を1つに。章ごとに改ページ＋「Chapter N」見出し）。ページ見出し（52, 53, …）の下に「英文の段落（字下げなし）」と「和訳の段落（字下げあり）」が交互に並ぶ |
 | `ナルニア国物語_課題.docx` | 授業ワークの解答。「授業ワーク（第N回・…）」見出しの下に、場所（茶色太字）→英文（下線部は下線）→【指示】（赤）→【訳】【注意点】など |
 
 ## 使い方
@@ -13,7 +13,8 @@
 cd tools/docx
 python3 narnia_docx.py dump ~/英語/第3回課題.docx          # 課題を下線つきで読む（[U]下線 [R]赤太字 [M]マーカー）
 python3 narnia_docx.py yaku-add pages.json                 # 対訳にページを追記
-python3 narnia_docx.py yaku-new pages.json                 # 章ごとの新しい対訳ファイルを作る（"file" 必須）
+python3 narnia_docx.py yaku-merge merge.json               # 章ごとの対訳ファイルを1つにまとめる（例：examples/merge_yaku_ch5-7.json）
+python3 narnia_docx.py yaku-new pages.json                 # （以前の方式）章ごとの新しい対訳ファイルを作る
 python3 narnia_docx.py kadai-add section.json              # 課題ファイルに解答を追記
 python3 narnia_docx.py mark marks.json                     # 対訳の課題の文にマーカー
 ```
@@ -33,8 +34,8 @@ python3 narnia_docx.py mark marks.json                     # 対訳の課題の�
 ```
 - 1文ごとに英文と和訳のペア。ページをまたぐ文は前ページに「……（p.60へ続く）」、次ページに「（p.59から続く）」と注記する。
 - `replace` は任意（前ページの「続く」の訳を完成させるときなど）。
-- **Chapter 6 からは章ごとに別ファイル**：`"file": "ナルニア国物語_対訳_Chapter6.docx"` を付ける（`yaku-add`・`mark` 共通。`mark` は `{"file": …, "marks": [...]}` の形）。`file` を省くと Chapter 5 の `ナルニア国物語_対訳.docx`。
-- 新しい章のファイルは `yaku-new`（既存の対訳をひな形に、同じ書式で作る。例：`examples/yaku_ch6_pages_62-64.json`）。
+- **2026-12-20 から対訳は全章で1ファイル**（`ナルニア国物語_対訳_全章.docx`）。`yaku-add`・`mark` は `"file"` を省けばこのファイルに書く。新しい章に入るときは `yaku-add` に `"chapter": "Chapter 8"` を付ける（改ページして章の見出し）。それ以前の examples にある `"file": "…Chapter6/7.docx"` は、章ごとのファイルだったころの記録。
+- `yaku-new`（章ごとの新しいファイルを作る）は、全章ファイルにしてからは使わない。
 
 ### section.json（kadai-add）
 ```json

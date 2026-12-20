@@ -2,8 +2,9 @@
 """ナルニア国物語の Word 教材（~/英語/）を編集するための道具。
 
   python3 narnia_docx.py dump  FILE.docx            本文を表示（下線=[U]…[/U]、赤太字=[R]…[/R]、マーカー=[M]…[/M]）
-  python3 narnia_docx.py yaku-add  PAGES.json       対訳に新しいページを追記（"file" で章ごとの別ファイルも指定可）
-  python3 narnia_docx.py yaku-new  PAGES.json       章ごとの新しい対訳ファイルを作る（書式は既存の対訳と同じ）
+  python3 narnia_docx.py yaku-add  PAGES.json       対訳（全章ファイル）に新しいページを追記（"chapter" で新しい章の見出しを付ける）
+  python3 narnia_docx.py yaku-new  PAGES.json       章ごとの新しい対訳ファイルを作る（2026-12-20 以降は使わない。新しい章は yaku-add の "chapter"）
+  python3 narnia_docx.py yaku-merge MERGE.json      章ごとの対訳ファイルを1つにまとめた新しいファイルを作る
   python3 narnia_docx.py kadai-add SECTION.json     課題ファイルに授業ワーク（解答）を追記
   python3 narnia_docx.py mark  MARKS.json           対訳の課題の文に黄色マーカー（＋下線）を引く
 
@@ -26,7 +27,7 @@ from xml.sax.saxutils import escape, unescape
 import xml.dom.minidom
 
 EIGO = os.environ.get('NARNIA_EIGO_DIR') or os.path.expanduser('~/英語')   # テスト時は別フォルダを指定できる
-YAKU = os.path.join(EIGO, 'ナルニア国物語_対訳.docx')
+YAKU = os.path.join(EIGO, 'ナルニア国物語_対訳_全章.docx')   # 2026-12-20 に Chapter 5〜7 を1つにまとめた（yaku-merge）。以後はここに足す
 KADAI = os.path.join(EIGO, 'ナルニア国物語_課題.docx')
 BACKUP_DIR = os.path.join(EIGO, '.narnia_backup')
 MARK_FILL = 'FFF176'   # 黄色マーカー（Word の蛍光ペンは Mac のプレビューで見えないので網かけを使う）
@@ -88,6 +89,10 @@ def heading1(text, page_break=False):
     return para([run(text)], f'<w:pStyle w:val="1"/>{pb}<w:pBdr><w:bottom w:val="single" w:sz="6" w:space="4" w:color="999999"/></w:pBdr><w:spacing w:before="400" w:after="200"/>')
 
 
+def chapter_heading(text, page_break=True):
+    """全章ファイルの章の見出し（表題スタイルを少し小さく、章ごとに改ページ）。"""
+    pb = '<w:pageBreakBefore/>' if page_break else ''
+    return para([run(text, size=44)], f'<w:pStyle w:val="a3"/>{pb}<w:spacing w:before="240" w:after="120"/>')
 def yaku_en(text):  return para([run(text)], '<w:spacing w:before="200" w:after="40"/>')
 def yaku_jp(text):  return para([run(text)], '<w:spacing w:after="120"/><w:ind w:left="340"/>')
 def k_loc(text):    return para([run(text, bold=True, color='8A5A3B')], '<w:keepNext/><w:spacing w:before="360" w:after="40"/>')
@@ -138,7 +143,7 @@ def cmd_dump(path):
 
 
 def yaku_path(spec):
-    """spec の "file"（~/英語/ の中のファイル名）。省略時は Chapter 5 の対訳。"""
+    """spec の "file"（~/英語/ の中のファイル名）。省略時は全章の対訳。"""
     return os.path.join(EIGO, spec['file']) if isinstance(spec, dict) and spec.get('file') else YAKU
 
 
@@ -170,7 +175,8 @@ def cmd_yaku_new(spec_path):
 
 
 def cmd_yaku_add(spec_path):
-    """PAGES.json: {"file": "…docx"(任意: 省略時は Chapter 5 の対訳), "title": "ナルニア国物語 対訳 (52〜61)"(任意),
+    """PAGES.json: {"file": "…docx"(任意: 省略時は全章の対訳), "title": "ナルニア国物語 対訳 (52〜87)"(任意),
+                    "chapter": "Chapter 8"(任意: 新しい章に入るときだけ。改ページして章の見出しを付ける),
                     "replace": [["旧訳の文字列", "新訳の文字列"], ...](任意: 前ページの「続く」の訳を直すなど),
                     "pages": {"59": [["英文", "和訳"], ...], ...}}"""
     spec = json.load(open(spec_path, encoding='utf-8'))
@@ -186,7 +192,49 @@ def cmd_yaku_add(spec_path):
     if spec.get('title'):
         d = re.sub(r'(<w:t[^>]*>)ナルニア国物語 対訳 [^<]*\([^<]*\)(</w:t>)', lambda m: m.group(1) + escape(spec['title']) + m.group(2), d, count=1)
     k = d.index('<w:sectPr')
-    write_xml(YAKU_, d[:k] + pages_xml(spec['pages']) + d[k:])
+    head = chapter_heading(spec['chapter']) if spec.get('chapter') else ''
+    if spec.get('chapter') and f'>{escape(spec["chapter"])}</w:t>' in d: sys.exit(f'{spec["chapter"]} の見出しはすでにあります')
+    write_xml(YAKU_, d[:k] + head + pages_xml(spec['pages']) + d[k:])
+
+
+def cmd_yaku_merge(spec_path):
+    """MERGE.json: {"out": "ナルニア国物語_対訳_全章.docx", "title": "ナルニア国物語 対訳 (52〜83)",
+                    "parts": [["Chapter 5", "ナルニア国物語_対訳.docx"], ["Chapter 6", "…Chapter6.docx"], ...]}
+    元のファイルはそのまま残し、表題＋章ごとの見出し（改ページ）＋各ファイルの本文（表題以外すべて：
+    赤太字・下線・マーカー・書き込みもそのまま）を順につないだ新しいファイルを作る。書式は最初のファイルのもの
+    （どのファイルも同じひな形から作ったので styles.xml は同一。違えば止める）。"""
+    spec = json.load(open(spec_path, encoding='utf-8'))
+    out = os.path.join(EIGO, spec['out'])
+    if os.path.exists(out): sys.exit(f'すでにあります: {spec["out"]}')
+    paths = [os.path.join(EIGO, f) for _, f in spec['parts']]
+    styles = set()
+    for pth in paths:
+        ensure_closed(pth)
+        with zipfile.ZipFile(pth) as z: styles.add(z.read('word/styles.xml'))
+    if len(styles) != 1: sys.exit('書式（styles.xml）がファイルごとに違うので、そのままはつなげません')
+    bodies, texts = [], []
+    for n, pth in enumerate(paths):
+        d = read_xml(pth)
+        body = d[d.index('<w:body>') + len('<w:body>'):d.index('<w:sectPr')]
+        first = PARA_RE.search(body)
+        assert first and '<w:pStyle w:val="a3"/>' in first.group(0), f'表題が先頭にない: {pth}'
+        body = body[:first.start()] + body[first.end():]
+        texts.append([para_text(p) for p in PARA_RE.findall(body)])
+        bodies.append(chapter_heading(spec['parts'][n][0], page_break=(n > 0)) + body)
+    base = read_xml(paths[0])
+    b = base.index('<w:body>') + len('<w:body>'); k = base.index('<w:sectPr')
+    title = para([run(spec['title'])], '<w:pStyle w:val="a3"/>')
+    merged = base[:b] + title + ''.join(bodies) + base[k:]
+    # 確認：各ファイルの本文の段落が、順番どおり欠けずに入っているか
+    got = [para_text(p) for p in PARA_RE.findall(merged)]
+    want = [spec['title']] + sum(([name] + t for (name, _), t in zip(spec['parts'], texts)), [])
+    assert got == want, '段落の数や順番が合いません'
+    shutil.copy2(paths[0], out)
+    try:
+        write_xml(out, merged, backup=False)
+    except BaseException:
+        os.remove(out); raise
+    print(f'段落 {len(got)} 個（' + '、'.join(f'{name} {len(t)}' for (name, _), t in zip(spec['parts'], texts)) + '）')
 
 
 def cmd_kadai_add(spec_path):
@@ -306,4 +354,4 @@ if __name__ == '__main__':
     if len(sys.argv) < 3:
         print(__doc__); sys.exit(1)
     cmd, arg = sys.argv[1], sys.argv[2]
-    {'dump': cmd_dump, 'yaku-add': cmd_yaku_add, 'yaku-new': cmd_yaku_new, 'kadai-add': cmd_kadai_add, 'mark': cmd_mark}[cmd](arg)
+    {'dump': cmd_dump, 'yaku-add': cmd_yaku_add, 'yaku-new': cmd_yaku_new, 'yaku-merge': cmd_yaku_merge, 'kadai-add': cmd_kadai_add, 'mark': cmd_mark}[cmd](arg)
