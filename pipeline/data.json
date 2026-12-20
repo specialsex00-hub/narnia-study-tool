@@ -2991,13 +2991,113 @@
       "ktPrinted": "第4回"
     },
     {
+      "term": "fling open",
+      "enHtml": "Peter <mark>flung</mark> open the wardrobe.",
+      "jp": "ピーターは洋服だんすの扉をさっと開けた。",
+      "chapter": 5,
+      "gloss": "勢いよく開ける（flung は fling の過去形、＝opened forcefully and suddenly）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "fumble",
+      "enHtml": "Someone was <mark>fumbling</mark> at the door.",
+      "jp": "誰かがドアを手探りしていた。",
+      "chapter": 5,
+      "gloss": "手探りする、もたもたいじる（＝moving hands clumsily or searching awkwardly）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "take 〜 to bits",
+      "enHtml": "They wondered if they could <mark>take the armour to bits</mark>.",
+      "jp": "彼らは、その甲冑をばらばらに分解できないだろうかと考えた。",
+      "chapter": 5,
+      "gloss": "〜をばらばらに分解する（＝break or dismantle into separate pieces）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "pant",
+      "enHtml": "They bundled inside the wardrobe and sat there, <mark>panting</mark>, in the dark.",
+      "jp": "彼らは洋服だんすの中にどやどやと入り込み、暗闇の中で息を切らしながら座っていた。",
+      "chapter": 5,
+      "gloss": "あえぐ、息を切らす（＝breathing with short, quick breaths）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "sensible",
+      "enHtml": "Every <mark>sensible</mark> person knows that you should not shut yourself up.",
+      "jp": "分別のある人なら誰でも、自分を閉じ込めてはいけないと知っている。",
+      "chapter": 5,
+      "gloss": "分別のある、賢明な（＝having or showing good sense or judgment）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "make off",
+      "enHtml": "They <mark>made off</mark> through the door.",
+      "jp": "彼らはドアから急いで逃げ出した。",
+      "chapter": 5,
+      "gloss": "急いで立ち去る、逃げ出す（＝ran away or escaped quickly）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "show 人 around",
+      "enHtml": "Mrs Macready showed them <mark>around</mark>.",
+      "jp": "マクレディ夫人は彼らを案内して回った。",
+      "chapter": 5,
+      "gloss": "人を案内して回る（本文では showed them round）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "bother 〜!",
+      "enHtml": "Oh, <mark>bother</mark> those trippers!",
+      "jp": "もう、いまいましい旅行客ね！",
+      "chapter": 5,
+      "gloss": "〜ったら、もう（いらだちを表す。Oh, bother those trippers!＝いまいましい旅行客ね！）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "along with 〜",
+      "enHtml": "She told them <mark>along</mark> with other instructions that they should be quiet.",
+      "jp": "彼女は、ほかの言いつけと合わせて、静かにしているようにと彼らに言った。",
+      "chapter": 5,
+      "gloss": "〜と一緒に、〜に合わせて",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
+      "term": "interrupt",
+      "enHtml": "She didn't like to be <mark>interrupted</mark> when she was telling a story.",
+      "jp": "彼女は話をしているときに邪魔されるのを嫌った。",
+      "chapter": 5,
+      "gloss": "（話を）さえぎる、邪魔する（be interrupted＝邪魔される）",
+      "round": "小テスト",
+      "kt": 5,
+      "ktPrinted": "第5回"
+    },
+    {
       "term": "struggle to one's feet",
       "enHtml": "He <mark>struggled to his feet</mark>.",
       "jp": "彼はやっとのことで立ち上がった。",
       "chapter": 6,
       "gloss": "やっとのことで立ち上がる（＝stood up with great difficulty or effort）",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3007,7 +3107,7 @@
       "chapter": 6,
       "gloss": "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3017,7 +3117,7 @@
       "chapter": 6,
       "gloss": "うっかり本心（秘密）を明かす、ぼろを出す（＝revealed his own secret, fault, or identity）",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3027,7 +3127,7 @@
       "chapter": 6,
       "gloss": "〜だと言う、〜のように見せかける（＝pretended, claimed, or made it appear）",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3037,7 +3137,7 @@
       "chapter": 6,
       "gloss": "（先に）取る、自分のものにする（＝secured, grabbed, or claimed for oneself）",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3047,7 +3147,7 @@
       "chapter": 6,
       "gloss": "そういうふうに言う、表現する",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3057,7 +3157,7 @@
       "chapter": 6,
       "gloss": "謝る",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3067,7 +3167,7 @@
       "chapter": 6,
       "gloss": "握手する",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3077,7 +3177,7 @@
       "chapter": 6,
       "gloss": "実行する",
       "round": "小テスト",
-      "kt": 5,
+      "kt": 6,
       "ktPrinted": "第6回"
     },
     {
@@ -3087,7 +3187,7 @@
       "chapter": 6,
       "gloss": "踏みつける、踏み消す（＝stepped down heavily or pressed with the foot）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3097,7 +3197,7 @@
       "chapter": 6,
       "gloss": "建物、家屋敷（＝building or property）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3107,7 +3207,7 @@
       "chapter": 6,
       "gloss": "意味、目的（＝purpose or use）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3117,7 +3217,7 @@
       "chapter": 6,
       "gloss": "ちょうつがい（＝movable joints on which a door turns）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3127,7 +3227,7 @@
       "chapter": 6,
       "gloss": "でこぼこの（＝not flat or level）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3137,7 +3237,7 @@
       "chapter": 6,
       "gloss": "1つ目＝徹底的な（a pretty good washout＝まったくの大失敗）、2つ目＝利益、役に立つこと（not much good＝あまり意味がない）",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3147,7 +3247,7 @@
       "chapter": 6,
       "gloss": "逮捕されている",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3157,7 +3257,7 @@
       "chapter": 6,
       "gloss": "〜だと分かる、判明する",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3167,7 +3267,7 @@
       "chapter": 6,
       "gloss": "〜の罪で、〜の容疑で",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3177,7 +3277,7 @@
       "chapter": 6,
       "gloss": "〜に値する、〜にふさわしい",
       "round": "小テスト",
-      "kt": 6,
+      "kt": 7,
       "ktPrinted": "第3回"
     },
     {
@@ -3187,7 +3287,7 @@
       "chapter": 6,
       "gloss": "（鳥が）とまる、舞い降りる（＝landed）",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3197,7 +3297,7 @@
       "chapter": 6,
       "gloss": "閉じ込める、投獄する（＝was locked up）",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3207,7 +3307,7 @@
       "chapter": 6,
       "gloss": "ひどい、いやな（＝terrible）",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3217,7 +3317,7 @@
       "chapter": 6,
       "gloss": "ただし〜なのだが",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3227,7 +3327,7 @@
       "chapter": 6,
       "gloss": "〜の味方だ（which side 〜 is on＝どっちの側、立場か）",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3237,7 +3337,7 @@
       "chapter": 6,
       "gloss": "〜のために、〜のせいで",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3247,7 +3347,7 @@
       "chapter": 6,
       "gloss": "人に〜させるつもりだ",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3257,7 +3357,7 @@
       "chapter": 6,
       "gloss": "それを言うなら、そのことについて言えば",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3267,7 +3367,7 @@
       "chapter": 6,
       "gloss": "〜してもいいだろう、〜したほうがましだ",
       "round": "小テスト",
-      "kt": 7,
+      "kt": 8,
       "ktPrinted": "第8回"
     },
     {
@@ -3277,7 +3377,7 @@
       "chapter": 7,
       "gloss": "しわがれた、かすれた（＝rough and raspy in sound）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3287,7 +3387,7 @@
       "chapter": 7,
       "gloss": "裏切る、（居場所などを）敵に知らせる（＝reveal the presence of）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3297,7 +3397,7 @@
       "chapter": 7,
       "gloss": "身をかわす、避ける（＝it is avoiding being caught or seen by us）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3307,7 +3407,7 @@
       "chapter": 7,
       "gloss": "（動物の）足、前足（＝soft padded foot）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3317,7 +3417,7 @@
       "chapter": 7,
       "gloss": "手招きする（＝signaled to come closer）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3327,7 +3427,7 @@
       "chapter": 7,
       "gloss": "〜の味方だ（which side 〜 is on＝どっちの側、立場か）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3337,7 +3437,7 @@
       "chapter": 7,
       "gloss": "息を止める、息をひそめる",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3347,7 +3447,7 @@
       "chapter": 7,
       "gloss": "見えなくなって（right out of sight＝すっかり見えなくなって）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3357,7 +3457,7 @@
       "chapter": 7,
       "gloss": "危険を覚悟でやってみる、思い切ってやってみる",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3367,7 +3467,7 @@
       "chapter": 7,
       "gloss": "〜以外（no one but ourselves＝我々以外誰も…ない）",
       "round": "小テスト",
-      "kt": 8,
+      "kt": 9,
       "ktPrinted": "第9回"
     },
     {
@@ -3377,7 +3477,7 @@
       "chapter": 7,
       "gloss": "謙虚な、控えめな（＝humble）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3387,7 +3487,7 @@
       "chapter": 7,
       "gloss": "平らな、水平な（＝flat）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3397,7 +3497,7 @@
       "chapter": 7,
       "gloss": "つらら（＝frozen drops of water hanging down）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3407,7 +3507,7 @@
       "chapter": 7,
       "gloss": "ふわりと漂う（＝drifted）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3417,7 +3517,7 @@
       "chapter": 7,
       "gloss": "ミツバチの巣箱（＝place where bees live）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3427,7 +3527,7 @@
       "chapter": 7,
       "gloss": "一列縦隊で、一人ずつ縦に並んで（＝one line, one behind another）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3437,7 +3537,7 @@
       "chapter": 7,
       "gloss": "しるし、証拠の品（＝proof）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3447,7 +3547,7 @@
       "chapter": 7,
       "gloss": "〜をかぎつける（＝heard a rumor or hint）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3457,7 +3557,7 @@
       "chapter": 7,
       "gloss": "くすぐる（＝were lightly touched, causing a funny feeling）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3467,7 +3567,7 @@
       "chapter": 7,
       "gloss": "（岸から）離れて（＝away from the shore）",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     },
     {
@@ -3477,7 +3577,7 @@
       "chapter": 7,
       "gloss": "ごく普通の礼儀、お世辞",
       "round": "小テスト",
-      "kt": 9,
+      "kt": 10,
       "ktPrinted": "第10回"
     }
   ],

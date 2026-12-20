@@ -4,18 +4,20 @@
 
 ユーザーが撮った小テストの写真（2026-12-19、IMG_4274〜4281）と 第10回小テスト.docx から作った。
 プリントの回の表記がずれていた（「第2回」が2枚あるなど）ので、出題範囲の本文のページ順に並べ直して
-kt＝1〜9 と付け直した。printed はプリントに印刷されていた回。
-  kt1 第1回 p.52〜53 / kt2 第2回 p.54〜55 / kt3 第2回(2枚目) p.56〜57 / kt4 第4回 p.57〜58
-  kt5 第6回 p.62〜64 / kt6 第3回 p.65〜67 / kt7 第8回 p.68〜71 / kt8 第9回 p.72〜75 / kt9 第10回 p.76〜80
+kt＝1〜10 と付け直した。printed はプリントに印刷されていた回。
+  kt1 第1回 p.52〜53 / kt2 第2回 p.54〜55 / kt3 第2回(2枚目) p.56〜57 / kt4 第4回 p.57〜58 / kt5 第5回 p.59〜61
+  kt6 第6回 p.62〜64 / kt7 第3回 p.65〜67 / kt8 第8回 p.68〜71 / kt9 第9回 p.72〜75 / kt10 第10回 p.76〜80
+（kt5 は 2026-12-20 に届いた写真から追加し、それ以降を 1 つずつずらした）
 答えは先生の赤字の正解（第10回は未採点なので本文から）。enHtml は小テストの文（答えを入れた形）。
 gloss の（＝…）は、選択問題の正しい選択肢。
-一度きりのマージ用。二重追加は拒否する。
+二重追加は拒否する。小テストが増えたら ITEMS を直して --replace で作り直す（stable_id は term|chapter|round なので記録は残る）。
 """
 import json
+import sys
 
 ROUND = '小テスト'
-KT = {1: ('第1回', 5), 2: ('第2回', 5), 3: ('第2回', 5), 4: ('第4回', 5),
-      5: ('第6回', 6), 6: ('第3回', 6), 7: ('第8回', 6), 8: ('第9回', 7), 9: ('第10回', 7)}
+KT = {1: ('第1回', 5), 2: ('第2回', 5), 3: ('第2回', 5), 4: ('第4回', 5), 5: ('第5回', 5),
+      6: ('第6回', 6), 7: ('第3回', 6), 8: ('第8回', 6), 9: ('第9回', 7), 10: ('第10回', 7)}
 
 ITEMS = [
     # kt, term, gloss, 文（[ ] の所に印）, 文の訳
@@ -54,59 +56,70 @@ ITEMS = [
     (4, "mind one's own business", "他人に構わず自分のことだけ考える", "We try minding our own [business].", "私たちは、よけいな口出しをしないようにしている。"),
     (4, "see to it that 〜", "〜するように取り計らう、責任を持つ", "Peter [saw] to it that Edmund stopped talking.", "ピーターは、エドマンドが話すのをやめるように取り計らった。"),
 
-    (5, "struggle to one's feet", "やっとのことで立ち上がる（＝stood up with great difficulty or effort）", "He [struggled to his feet].", "彼はやっとのことで立ち上がった。"),
-    (5, "doubtfully", "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）", "'What about putting on some of these coats?' 'They're not ours,' said Peter [doubtfully].", "「このコートを何着か着たらどう？」「僕たちのじゃないよ」とピーターはためらいがちに言った。"),
-    (5, "give oneself away", "うっかり本心（秘密）を明かす、ぼろを出す（＝revealed his own secret, fault, or identity）", "He realized that he had [given himself away].", "彼は、自分がぼろを出してしまったことに気づいた。"),
-    (5, "make out (that) 〜", "〜だと言う、〜のように見せかける（＝pretended, claimed, or made it appear）", "You [made out] she was telling lies.", "あなたは、彼女が嘘をついているように言った。"),
-    (5, "bag", "（先に）取る、自分のものにする（＝secured, grabbed, or claimed for oneself）", "No one had [bagged] a coat.", "誰もコートを自分のものにしてはいなかった。"),
-    (5, "put it that way", "そういうふうに言う、表現する", "Now you [put] it that way, I see.", "そう言われてみると、分かるよ。"),
-    (5, "apologize", "謝る", "I [apologize] for not believing you.", "信じなくてごめんね。"),
-    (5, "shake hands", "握手する", "Will you [shake] hands?", "握手してくれる？"),
-    (5, "carry out", "実行する", "They immediately [carried out] Susan's very sensible plan.", "みんなはすぐに、スーザンのとても賢明な案を実行した。"),
+    (5, "fling open", "勢いよく開ける（flung は fling の過去形、＝opened forcefully and suddenly）", "Peter [flung] open the wardrobe.", "ピーターは洋服だんすの扉をさっと開けた。"),
+    (5, "fumble", "手探りする、もたもたいじる（＝moving hands clumsily or searching awkwardly）", "Someone was [fumbling] at the door.", "誰かがドアを手探りしていた。"),
+    (5, "take 〜 to bits", "〜をばらばらに分解する（＝break or dismantle into separate pieces）", "They wondered if they could [take the armour to bits].", "彼らは、その甲冑をばらばらに分解できないだろうかと考えた。"),
+    (5, "pant", "あえぐ、息を切らす（＝breathing with short, quick breaths）", "They bundled inside the wardrobe and sat there, [panting], in the dark.", "彼らは洋服だんすの中にどやどやと入り込み、暗闇の中で息を切らしながら座っていた。"),
+    (5, "sensible", "分別のある、賢明な（＝having or showing good sense or judgment）", "Every [sensible] person knows that you should not shut yourself up.", "分別のある人なら誰でも、自分を閉じ込めてはいけないと知っている。"),
+    (5, "make off", "急いで立ち去る、逃げ出す（＝ran away or escaped quickly）", "They [made off] through the door.", "彼らはドアから急いで逃げ出した。"),
+    (5, "show 人 around", "人を案内して回る（本文では showed them round）", "Mrs Macready showed them [around].", "マクレディ夫人は彼らを案内して回った。"),
+    (5, "bother 〜!", "〜ったら、もう（いらだちを表す。Oh, bother those trippers!＝いまいましい旅行客ね！）", "Oh, [bother] those trippers!", "もう、いまいましい旅行客ね！"),
+    (5, "along with 〜", "〜と一緒に、〜に合わせて", "She told them [along] with other instructions that they should be quiet.", "彼女は、ほかの言いつけと合わせて、静かにしているようにと彼らに言った。"),
+    (5, "interrupt", "（話を）さえぎる、邪魔する（be interrupted＝邪魔される）", "She didn't like to be [interrupted] when she was telling a story.", "彼女は話をしているときに邪魔されるのを嫌った。"),
 
-    (6, "stamp (out)", "踏みつける、踏み消す（＝stepped down heavily or pressed with the foot）", "Someone had apparently flung it about the room and then [stamped] it out.", "誰かがそれを部屋じゅうにまき散らして、それから踏み消したらしかった。"),
-    (6, "premises", "建物、家屋敷（＝building or property）", "The former occupant of these [premises] is awaiting his trial.", "この家の以前の住人は裁判を待っている。"),
-    (6, "point（意味）", "意味、目的（＝purpose or use）", "I wonder if there's any [point] in going on.", "先に進んで何か意味があるのかしら。"),
-    (6, "hinge", "ちょうつがい（＝movable joints on which a door turns）", "The door was wrenched off its [hinges].", "ドアはちょうつがいからもぎ取られていた。"),
-    (6, "uneven", "でこぼこの（＝not flat or level）", "The ground was [uneven].", "地面はでこぼこしていた。"),
-    (6, "good（2つの意味）", "1つ目＝徹底的な（a pretty good washout＝まったくの大失敗）、2つ目＝利益、役に立つこと（not much good＝あまり意味がない）", "This is a pretty [good] washout. Not much [good] coming here.", "これはまったくの大失敗だ。ここに来てもあまり意味がなかったね。"),
-    (6, "under arrest", "逮捕されている", "He is [under] arrest.", "彼は逮捕されている。"),
-    (6, "turn out to be 〜", "〜だと分かる、判明する", "They [turned] out to be the charred sticks.", "それは焦げた薪だと分かった。"),
-    (6, "on the charge of 〜", "〜の罪で、〜の容疑で", "He was arrested on the [charge] of theft.", "彼は盗みの罪で逮捕された。"),
-    (6, "deserve", "〜に値する、〜にふさわしい", "Lucy [deserves] to be a leader.", "ルーシーはリーダーにふさわしい。"),
+    (6, "struggle to one's feet", "やっとのことで立ち上がる（＝stood up with great difficulty or effort）", "He [struggled to his feet].", "彼はやっとのことで立ち上がった。"),
+    (6, "doubtfully", "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）", "'What about putting on some of these coats?' 'They're not ours,' said Peter [doubtfully].", "「このコートを何着か着たらどう？」「僕たちのじゃないよ」とピーターはためらいがちに言った。"),
+    (6, "give oneself away", "うっかり本心（秘密）を明かす、ぼろを出す（＝revealed his own secret, fault, or identity）", "He realized that he had [given himself away].", "彼は、自分がぼろを出してしまったことに気づいた。"),
+    (6, "make out (that) 〜", "〜だと言う、〜のように見せかける（＝pretended, claimed, or made it appear）", "You [made out] she was telling lies.", "あなたは、彼女が嘘をついているように言った。"),
+    (6, "bag", "（先に）取る、自分のものにする（＝secured, grabbed, or claimed for oneself）", "No one had [bagged] a coat.", "誰もコートを自分のものにしてはいなかった。"),
+    (6, "put it that way", "そういうふうに言う、表現する", "Now you [put] it that way, I see.", "そう言われてみると、分かるよ。"),
+    (6, "apologize", "謝る", "I [apologize] for not believing you.", "信じなくてごめんね。"),
+    (6, "shake hands", "握手する", "Will you [shake] hands?", "握手してくれる？"),
+    (6, "carry out", "実行する", "They immediately [carried out] Susan's very sensible plan.", "みんなはすぐに、スーザンのとても賢明な案を実行した。"),
 
-    (7, "alight", "（鳥が）とまる、舞い降りる（＝landed）", "When the Robin [alighted], a little shower of snow would fall off the branch.", "コマドリがとまるたびに、枝から雪がぱらぱらと少し落ちた。"),
-    (7, "imprison", "閉じ込める、投獄する（＝was locked up）", "If only we knew where the poor chap [was imprisoned].", "かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ。"),
-    (7, "horrid", "ひどい、いやな（＝terrible）", "I have a [horrid] feeling that Lu is right.", "いやな予感がするけど、ルーの言うとおりだと思う。"),
-    (7, "only（接続詞）", "ただし〜なのだが", "He is a good man, [only] that he sometimes drinks too much.", "彼はいい人だ。ただ、ときどき飲みすぎるけれど。"),
-    (7, "be on 〜's side", "〜の味方だ（which side 〜 is on＝どっちの側、立場か）", "How do you know which side that bird is [on]?", "あの鳥がどっちの味方かなんて、どうして分かる？"),
-    (7, "on one's account", "〜のために、〜のせいで", "It is [on] my [account] that he got into this trouble.", "彼がこんな目にあったのは、私のせいだ。"),
-    (7, "mean 人 to do", "人に〜させるつもりだ", "I believe he [means] us to follow him.", "あの鳥は、私たちについて来てほしいんだと思う。"),
-    (7, "if it comes to that", "それを言うなら、そのことについて言えば", "If it [comes] to that, which is trustworthy?", "それを言うなら、どっちが信用できるのさ？"),
-    (7, "might as well do", "〜してもいいだろう、〜したほうがましだ", "We might as [well] try it.", "試してみてもいいんじゃないかな。"),
+    (7, "stamp (out)", "踏みつける、踏み消す（＝stepped down heavily or pressed with the foot）", "Someone had apparently flung it about the room and then [stamped] it out.", "誰かがそれを部屋じゅうにまき散らして、それから踏み消したらしかった。"),
+    (7, "premises", "建物、家屋敷（＝building or property）", "The former occupant of these [premises] is awaiting his trial.", "この家の以前の住人は裁判を待っている。"),
+    (7, "point（意味）", "意味、目的（＝purpose or use）", "I wonder if there's any [point] in going on.", "先に進んで何か意味があるのかしら。"),
+    (7, "hinge", "ちょうつがい（＝movable joints on which a door turns）", "The door was wrenched off its [hinges].", "ドアはちょうつがいからもぎ取られていた。"),
+    (7, "uneven", "でこぼこの（＝not flat or level）", "The ground was [uneven].", "地面はでこぼこしていた。"),
+    (7, "good（2つの意味）", "1つ目＝徹底的な（a pretty good washout＝まったくの大失敗）、2つ目＝利益、役に立つこと（not much good＝あまり意味がない）", "This is a pretty [good] washout. Not much [good] coming here.", "これはまったくの大失敗だ。ここに来てもあまり意味がなかったね。"),
+    (7, "under arrest", "逮捕されている", "He is [under] arrest.", "彼は逮捕されている。"),
+    (7, "turn out to be 〜", "〜だと分かる、判明する", "They [turned] out to be the charred sticks.", "それは焦げた薪だと分かった。"),
+    (7, "on the charge of 〜", "〜の罪で、〜の容疑で", "He was arrested on the [charge] of theft.", "彼は盗みの罪で逮捕された。"),
+    (7, "deserve", "〜に値する、〜にふさわしい", "Lucy [deserves] to be a leader.", "ルーシーはリーダーにふさわしい。"),
 
-    (8, "hoarse", "しわがれた、かすれた（＝rough and raspy in sound）", "It spoke to them in a [hoarse] throaty whisper.", "それは、のどの奥からしわがれたささやき声で子どもたちに話しかけた。"),
-    (8, "betray", "裏切る、（居場所などを）敵に知らせる（＝reveal the presence of）", "There are trees that would [betray] us to her.", "私たちをあの女に売り渡しかねない木もある。"),
-    (8, "dodge", "身をかわす、避ける（＝it is avoiding being caught or seen by us）", "Whatever it is, [it's dodging us].", "何にしても、僕たちを避けているんだ。"),
-    (8, "paw", "（動物の）足、前足（＝soft padded foot）", "The animal put its [paw] against its mouth.", "その動物は前足を口に当てた。"),
-    (8, "beckon", "手招きする（＝signaled to come closer）", "It [beckoned] earnestly to them.", "それは子どもたちに熱心に手招きした。"),
+    (8, "alight", "（鳥が）とまる、舞い降りる（＝landed）", "When the Robin [alighted], a little shower of snow would fall off the branch.", "コマドリがとまるたびに、枝から雪がぱらぱらと少し落ちた。"),
+    (8, "imprison", "閉じ込める、投獄する（＝was locked up）", "If only we knew where the poor chap [was imprisoned].", "かわいそうなあいつがどこに閉じ込められているのか、分かりさえすればなあ。"),
+    (8, "horrid", "ひどい、いやな（＝terrible）", "I have a [horrid] feeling that Lu is right.", "いやな予感がするけど、ルーの言うとおりだと思う。"),
+    (8, "only（接続詞）", "ただし〜なのだが", "He is a good man, [only] that he sometimes drinks too much.", "彼はいい人だ。ただ、ときどき飲みすぎるけれど。"),
     (8, "be on 〜's side", "〜の味方だ（which side 〜 is on＝どっちの側、立場か）", "How do you know which side that bird is [on]?", "あの鳥がどっちの味方かなんて、どうして分かる？"),
-    (8, "hold one's breath", "息を止める、息をひそめる", "The children all stood holding their [breath].", "子どもたちはみな、息をひそめて立っていた。"),
-    (8, "out of sight", "見えなくなって（right out of sight＝すっかり見えなくなって）", "It flew away right [out] of sight.", "それは飛んで行って、すっかり見えなくなった。"),
-    (8, "risk it", "危険を覚悟でやってみる、思い切ってやってみる", "Shan't we [risk] it?", "思い切ってやってみるしかないんじゃない？"),
-    (8, "but（前置詞）", "〜以外（no one but ourselves＝我々以外誰も…ない）", "There is no one here [but] ourselves.", "ここには僕たちしかいない。"),
+    (8, "on one's account", "〜のために、〜のせいで", "It is [on] my [account] that he got into this trouble.", "彼がこんな目にあったのは、私のせいだ。"),
+    (8, "mean 人 to do", "人に〜させるつもりだ", "I believe he [means] us to follow him.", "あの鳥は、私たちについて来てほしいんだと思う。"),
+    (8, "if it comes to that", "それを言うなら、そのことについて言えば", "If it [comes] to that, which is trustworthy?", "それを言うなら、どっちが信用できるのさ？"),
+    (8, "might as well do", "〜してもいいだろう、〜したほうがましだ", "We might as [well] try it.", "試してみてもいいんじゃないかな。"),
 
-    (9, "modest", "謙虚な、控えめな（＝humble）", "He had a sort of [modest] expression on his face.", "彼は何だか謙遜したような顔つきをしていた。"),
-    (9, "level（形容詞）", "平らな、水平な（＝flat）", "There was a [level] floor of dark green ice.", "濃い緑色の氷の平らな床があった。"),
-    (9, "icicle", "つらら（＝frozen drops of water hanging down）", "There was a glittering wall of [icicles].", "きらきら光るつららの壁があった。"),
-    (9, "float", "ふわりと漂う（＝drifted）", "Susan felt as if some delicious smell had just [floated] by her.", "スーザンは、何かおいしそうなにおいがすぐそばを漂っていったような気がした。"),
-    (9, "beehive", "ミツバチの巣箱（＝place where bees live）", "The house was like an enormous [beehive].", "その家は巨大なミツバチの巣箱のようだった。"),
-    (9, "in single file", "一列縦隊で、一人ずつ縦に並んで（＝one line, one behind another）", "Mr Beaver led them [in single file].", "ビーバーさんは子どもたちを一列に並ばせて連れて行った。"),
-    (9, "token", "しるし、証拠の品（＝proof）", "'How do we know you are our friend?' 'Quite right. Here is my [token].'", "「あなたが味方だって、どうして分かるんですか？」「ごもっとも。これが私の証拠の品です」"),
-    (9, "get wind of 〜", "〜をかぎつける（＝heard a rumor or hint）", "The poor fellow [got wind of] the arrest before it actually happened.", "気の毒に、あの人は実際に逮捕される前にそのことをかぎつけた。"),
-    (9, "tickle", "くすぐる（＝were lightly touched, causing a funny feeling）", "Their faces [were tickled] by his whiskers.", "子どもたちの顔は、ビーバーのひげでくすぐられた。"),
-    (9, "out（in the middle）", "（岸から）離れて（＝away from the shore）", "And [out] in the middle, and part on top of the dam was a funny house.", "そして（岸から離れた）真ん中あたりに、一部はダムの上に乗るようにして、おかしな家が建っていた。"),
-    (9, "common politeness", "ごく普通の礼儀、お世辞", "It was only common [politeness] when she said, 'What a lovely dam!'", "彼女が「なんてすてきなダムでしょう！」と言ったのは、当たり前の礼儀だった。"),
+    (9, "hoarse", "しわがれた、かすれた（＝rough and raspy in sound）", "It spoke to them in a [hoarse] throaty whisper.", "それは、のどの奥からしわがれたささやき声で子どもたちに話しかけた。"),
+    (9, "betray", "裏切る、（居場所などを）敵に知らせる（＝reveal the presence of）", "There are trees that would [betray] us to her.", "私たちをあの女に売り渡しかねない木もある。"),
+    (9, "dodge", "身をかわす、避ける（＝it is avoiding being caught or seen by us）", "Whatever it is, [it's dodging us].", "何にしても、僕たちを避けているんだ。"),
+    (9, "paw", "（動物の）足、前足（＝soft padded foot）", "The animal put its [paw] against its mouth.", "その動物は前足を口に当てた。"),
+    (9, "beckon", "手招きする（＝signaled to come closer）", "It [beckoned] earnestly to them.", "それは子どもたちに熱心に手招きした。"),
+    (9, "be on 〜's side", "〜の味方だ（which side 〜 is on＝どっちの側、立場か）", "How do you know which side that bird is [on]?", "あの鳥がどっちの味方かなんて、どうして分かる？"),
+    (9, "hold one's breath", "息を止める、息をひそめる", "The children all stood holding their [breath].", "子どもたちはみな、息をひそめて立っていた。"),
+    (9, "out of sight", "見えなくなって（right out of sight＝すっかり見えなくなって）", "It flew away right [out] of sight.", "それは飛んで行って、すっかり見えなくなった。"),
+    (9, "risk it", "危険を覚悟でやってみる、思い切ってやってみる", "Shan't we [risk] it?", "思い切ってやってみるしかないんじゃない？"),
+    (9, "but（前置詞）", "〜以外（no one but ourselves＝我々以外誰も…ない）", "There is no one here [but] ourselves.", "ここには僕たちしかいない。"),
+
+    (10, "modest", "謙虚な、控えめな（＝humble）", "He had a sort of [modest] expression on his face.", "彼は何だか謙遜したような顔つきをしていた。"),
+    (10, "level（形容詞）", "平らな、水平な（＝flat）", "There was a [level] floor of dark green ice.", "濃い緑色の氷の平らな床があった。"),
+    (10, "icicle", "つらら（＝frozen drops of water hanging down）", "There was a glittering wall of [icicles].", "きらきら光るつららの壁があった。"),
+    (10, "float", "ふわりと漂う（＝drifted）", "Susan felt as if some delicious smell had just [floated] by her.", "スーザンは、何かおいしそうなにおいがすぐそばを漂っていったような気がした。"),
+    (10, "beehive", "ミツバチの巣箱（＝place where bees live）", "The house was like an enormous [beehive].", "その家は巨大なミツバチの巣箱のようだった。"),
+    (10, "in single file", "一列縦隊で、一人ずつ縦に並んで（＝one line, one behind another）", "Mr Beaver led them [in single file].", "ビーバーさんは子どもたちを一列に並ばせて連れて行った。"),
+    (10, "token", "しるし、証拠の品（＝proof）", "'How do we know you are our friend?' 'Quite right. Here is my [token].'", "「あなたが味方だって、どうして分かるんですか？」「ごもっとも。これが私の証拠の品です」"),
+    (10, "get wind of 〜", "〜をかぎつける（＝heard a rumor or hint）", "The poor fellow [got wind of] the arrest before it actually happened.", "気の毒に、あの人は実際に逮捕される前にそのことをかぎつけた。"),
+    (10, "tickle", "くすぐる（＝were lightly touched, causing a funny feeling）", "Their faces [were tickled] by his whiskers.", "子どもたちの顔は、ビーバーのひげでくすぐられた。"),
+    (10, "out（in the middle）", "（岸から）離れて（＝away from the shore）", "And [out] in the middle, and part on top of the dam was a funny house.", "そして（岸から離れた）真ん中あたりに、一部はダムの上に乗るようにして、おかしな家が建っていた。"),
+    (10, "common politeness", "ごく普通の礼儀、お世辞", "It was only common [politeness] when she said, 'What a lovely dam!'", "彼女が「なんてすてきなダムでしょう！」と言ったのは、当たり前の礼儀だった。"),
 ]
 
 
@@ -123,7 +136,9 @@ VOCAB = [entry(*it) for it in ITEMS]
 def main():
     data = json.load(open('data.json', encoding='utf-8'))
     if any(x.get('round') == ROUND for x in data['vocab']):
-        raise SystemExit(f'{ROUND} は既に追加済みです')
+        if '--replace' not in sys.argv:
+            raise SystemExit(f'{ROUND} は既に追加済みです（作り直すなら --replace）')
+        data['vocab'] = [x for x in data['vocab'] if x.get('round') != ROUND]
     data['vocab'] += VOCAB
     json.dump(data, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     from collections import Counter

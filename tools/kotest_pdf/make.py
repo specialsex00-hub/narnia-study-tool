@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""今までの小テスト（1〜9、本文のページ順）の問題と解答を1つの HTML にする → Chrome で PDF 化。"""
+"""今までの小テスト（1〜10、本文のページ順）の問題と解答を1つの HTML にする → Chrome で PDF 化。"""
 import html
 
 B = '（　　　　）'
@@ -62,7 +62,22 @@ TESTS = [
     ('fill', f"We try minding our own {B}.", '他人にかまけず自分のことだけ考える', 'business'),
     ('fill', f"Peter {B} to it that Edmund stopped talking.", '取り計らった、〜に責任を持った', 'saw'),
   ])]),
- dict(no=5, printed='第6回', pages='p.62〜64', parts=[
+ dict(no=5, printed='第5回', pages='p.59〜61', parts=[
+  ('Q1. 下線部を訳しなさい', [
+    ('choice', "Peter <u>flung</u> open the wardrobe.", ['pushed slowly and gently', 'locked tightly and carefully', 'opened forcefully and suddenly', 'painted in a bright color'], 'C'),
+    ('choice', "Someone was <u>fumbling</u> at the door.", ['knocking firmly and rhythmically', 'moving hands clumsily or searching awkwardly', 'locking with a key securely', 'painting the surface smoothly'], 'B'),
+    ('choice', "They wondered if they could <u>take the armour to bits</u>.", ['wear it for a long journey', 'break or dismantle into separate pieces', 'clean and polish with a cloth', 'hide it in a safe place'], 'B'),
+    ('choice', "They bundled inside the wardrobe and sat there, <u>panting</u>, in the dark.", ['laughing happily together', 'breathing with short, quick breaths', 'sleeping soundly', 'whispering very quietly'], 'B'),
+    ('choice', "Every <u>sensible</u> person knows that you should not shut yourself up.", ['having or showing good sense or judgment', 'extremely quiet and shy', 'being overly emotional and nervous', 'young and inexperienced'], 'A'),
+    ('choice', "They <u>made off</u> through the door.", ['turned around completely', 'walked in slowly', 'cleaned up thoroughly', 'ran away or escaped quickly'], 'D'),
+  ]),
+  ('Q2. 空所に入る最も適切な単語を入れなさい', [
+    ('fill', f"Mrs Macready showed them {B}.", '案内して回った', 'around'),
+    ('fill', f"Oh, {blank('b')} those trippers!", 'いまいましい旅行客ね！', 'bother'),
+    ('fill', f"She told them {blank('a')} with other instructions that they should be quiet.", '〜と一緒に、合わせて', 'along'),
+    ('fill', f"She didn't like to be {blank('i')} when she was telling a story.", '邪魔されたくない', 'interrupted'),
+  ])]),
+ dict(no=6, printed='第6回', pages='p.62〜64', parts=[
   ('Q1. 下線部の意味として最も適切なものを選びなさい。', [
     ('choice', "He <u>struggled to his feet</u>.", ['stood up with great difficulty or effort', 'jumped up quickly and happily', 'sat down on the chair slowly', 'fell down heavily on the floor'], 'A'),
     ('choice', "'What about putting on some of these coats?' 'They're not ours,' said Peter <u>doubtfully</u>.", ['with a loud and confident voice', 'with hesitation or a lack of certainty', 'in an angry and rude manner', 'with great excitement and joy'], 'B'),
@@ -76,7 +91,7 @@ TESTS = [
     ('fill', f"Will you {B} hands?", '握手してくれる？', 'shake'),
     ('fill', f"They immediately {blank('c')}{B} Susan's very sensible plan.", '実行した', 'carried ／ out'),
   ])]),
- dict(no=6, printed='第3回', pages='p.65〜67', parts=[
+ dict(no=7, printed='第3回', pages='p.65〜67', parts=[
   ('Q1. 下線部の意味として最も適当なものを選びなさい。', [
     ('choice', "Someone had apparently flung it about the room and then <u>stamped</u> it out.", ['stepped down heavily or pressed with the foot', 'marked with an official seal or ink', 'moved quickly in a circle', 'touched gently with the fingertips'], 'A'),
     ('choice', "The former occupant of these <u>premises</u> is awaiting his trial.", ['temporary shelters', 'building or property', 'written documents', 'legal contracts'], 'B'),
@@ -91,7 +106,7 @@ TESTS = [
     ('fill', f"He was arrested on the {blank('c')} of theft.", '盗みの廉で、罪で', 'charge'),
     ('fill', f"Lucy {blank('d')} a leader.", 'リーダーにふさわしい、値する', 'deserves（本文 p.65：goodness knows she deserves it）'),
   ])]),
- dict(no=7, printed='第8回', pages='p.68〜71', parts=[
+ dict(no=8, printed='第8回', pages='p.68〜71', parts=[
   ('Q1. 下線部の意味として最も適切なものを選びなさい。', [
     ('choice', "When the Robin <u>alighted</u>, a little shower of snow would fall off the branch.", ['landed', 'chirped', 'disappeared', 'trembled'], '1'),
     ('choice', "If only we knew where the poor chap <u>was imprisoned</u>.", ['was rescued', 'was locked up', 'was injured', 'was abandoned'], '2'),
@@ -105,7 +120,7 @@ TESTS = [
     ('fill', f"If it {B} to that, which is trustworthy?", 'そのこととなったら、そのことについて言えば', 'comes'),
     ('fill', f"We might as {B} try it.", '試しても良いだろう', 'well'),
   ])]),
- dict(no=8, printed='第9回', pages='p.72〜75', parts=[
+ dict(no=9, printed='第9回', pages='p.72〜75', parts=[
   ('Q1. 下線部の意味として最も適切なものを選びなさい。', [
     ('choice', "It spoke to them in a <u>hoarse</u> throaty whisper.", ['rough and raspy in sound', 'clear and high-pitched', 'loud and echoing', 'gentle and melodic'], 'A'),
     ('choice', "There are trees that would <u>betray</u> us to her.", ['shelter and protect', 'reveal the presence of', 'guide safely home', 'ignore completely'], 'B'),
@@ -120,7 +135,7 @@ TESTS = [
     ('fill', f"Shan't we {blank('r')} it?", '危険を覚悟でそれをやってみる', 'risk'),
     ('fill', f"There is no one here {blank('b')} ourselves.", '我々以外誰もいない', 'but'),
   ])]),
- dict(no=9, dense=True, printed='第10回', pages='p.76〜80', note='未採点のため、解答は本文から付けました。', parts=[
+ dict(no=10, dense=True, printed='第10回', pages='p.76〜80', note='未採点のため、解答は本文から付けました。', parts=[
   ('Q1. 下線部の意味として最も適切なものを選びなさい。', [
     ('choice', "He had a sort of <u>modest</u> expression on his face.", ['angry', 'humble', 'proud', 'frightened'], 'B'),
     ('choice', "There was a <u>level</u> floor of dark green ice.", ['flat', 'rough', 'steep', 'slippery'], 'A'),
