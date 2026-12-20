@@ -12,6 +12,8 @@ CHANGELOG = [
     ("2026.12.20", [
         "「今までの小テスト」に第5回（p.59〜61）の10語を追加しました。本文のページ順に並べているので、これまでの第5〜9回は第6〜10回になります",
         "小テスト2と5の interrupt の意味を同じ書き方にそろえました",
+        "⭐️が授業の回の単語と小テストの同じ語でそろうようにしました（どちらでつけても外しても両方に反映）",
+        "「すべての単語」に、授業の回にない小テストの語（for fun・spectacles・hoarse など9語）も入るようにしました",
     ]),
     ("2026.12.19-2", [
         "「まとめ」を第7章（p.83）まで進めました：第5章を最後まで書き足し、第6章・第7章を追加（あらすじ・文法ポイント・キーワード）",
@@ -150,6 +152,11 @@ def main():
     kotest = json.load(open('kotest.json', encoding='utf-8'))
 
     add_ids(data['vocab'], 'v', lambda v: f"{v['term']}|{v['chapter']}|{v.get('round','')}")
+    # 小テストの語 → 授業の回の同じ語の id（⭐️をそろえる・「すべての単語」で重ねない）
+    vid = {(v.get('round'), v['term']): v['id'] for v in data['vocab'] if v.get('round') != '小テスト'}
+    for v in data['vocab']:
+        if 'same' in v:
+            v['link'] = [vid[tuple(x)] for x in v.pop('same')]
     add_ids(data['underline'], 'u', lambda u: f"{strip_tags(u['enHtml'])}|{u.get('underline','')}|{u['chapter']}")
     add_ids(data['quiz'], 'q', lambda q: q['en'])
     add_ids(grammar, 'g', lambda g: f"{g['en']}|{g['answer']}")
@@ -1185,6 +1192,7 @@ function restoreBackupFromFile(file, onDone){
       // Keep the current state aside so a wrong file can be undone by hand.
       try{ localStorage.setItem(STORAGE_KEY + '-before-restore', store.serialize()); }catch(e){}
       store.data = parseSaved(JSON.stringify(progress));
+      syncStarGroups();
       store.save(true);
       onDone(true);
     }catch(e){ onDone(false); }
@@ -1287,6 +1295,31 @@ const KT_ROUND = '小テスト';
 const KT_NOS = [...new Set(VOCAB.filter(v=>v.round===KT_ROUND).map(v=>v.kt))].sort((a,b)=>a-b);
 let ktNo = 'all';
 function isKt(i){ return VOCAB[i].round === KT_ROUND; }
+// 「すべての単語」に入るか：授業の回の単語と、授業の回に同じ語がない小テストの語
+function inAll(i){ return !isKt(i) || !(VOCAB[i].link||[]).length; }
+// 同じ語のグループ（授業の回の語＋それと結んだ小テストの語）。⭐️はグループでそろえる。
+const STAR_GROUP = (()=>{
+  const byId = {}; VOCAB.forEach((v,i)=>{ byId[v.id] = i; });
+  const parent = VOCAB.map((_,i)=>i);
+  const find = i => parent[i]===i ? i : (parent[i] = find(parent[i]));
+  VOCAB.forEach((v,i)=>(v.link||[]).forEach(id=>{ const j = byId[id]; if(j!==undefined) parent[find(i)] = find(j); }));
+  const groups = {};
+  VOCAB.forEach((_,i)=>{ (groups[find(i)] = groups[find(i)] || []).push(i); });
+  const g = {};
+  Object.values(groups).forEach(m=>{ if(m.length > 1) m.forEach(i=>{ g[i] = m; }); });
+  return g;
+})();
+function starGroup(i){ return STAR_GROUP[i] || [i]; }
+// どれか1つに⭐️があれば同じ語の全部に⭐️（前の版でつけた⭐️を引き継ぐ）。変わったら true。
+function syncStarGroups(){
+  let changed = false;
+  const seen = new Set();
+  Object.values(STAR_GROUP).forEach(m=>{
+    if(seen.has(m)) return; seen.add(m);
+    if(m.some(isStarred)) m.forEach(i=>{ if(!isStarred(i)){ store.data.starred[i] = true; changed = true; } });
+  });
+  return changed;
+}
 function roundLabel(item){ return item.round===KT_ROUND ? `小テスト${item.kt}` : item.round; }
 function ktSubtitle(){ return KT_NOS.length ? `第${KT_NOS[0]}〜${KT_NOS[KT_NOS.length-1]}回・本文のページ順` : ''; }
 
@@ -1296,7 +1329,7 @@ function starSvg(on){
   return `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.9l2.75 5.75 6.3.78-4.62 4.35 1.17 6.27L12 16.97l-5.6 3.08 1.17-6.27L2.95 9.43l6.3-.78z" fill="${on ? '#F5B400' : 'none'}" stroke="${on ? '#E0A000' : '#C9A227'}" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
 }
 function isStarred(i){ return !!store.data.starred[i]; }
-function starCount(){ return VOCAB.reduce((n,_,i)=> n + (isStarred(i) ? 1 : 0), 0); }
+function starCount(){ return VOCAB.reduce((n,_,i)=> n + (isStarred(i) && inAll(i) ? 1 : 0), 0); }   // 同じ語は1つと数える
 function starBtn(i, cls){
   const on = isStarred(i);
   return `<button type="button" class="starBtn ${cls||''} ${on?'on':''}" data-vi="${i}" aria-pressed="${on}" aria-label="⭐️マーク" title="⭐️マーク（もう一度タップで外す）">${starSvg(on)}</button>`;
@@ -1307,10 +1340,10 @@ document.addEventListener('click', (e)=>{
   if(!b) return;
   e.preventDefault(); e.stopPropagation();
   const i = Number(b.dataset.vi);
-  if(isStarred(i)) delete store.data.starred[i]; else store.data.starred[i] = true;
+  const on = !isStarred(i);
+  starGroup(i).forEach(j=>{ if(on) store.data.starred[j] = true; else delete store.data.starred[j]; });
   store.save(true);
-  const on = isStarred(i);
-  document.querySelectorAll(`.starBtn[data-vi="${i}"]`).forEach(x=>{ x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.innerHTML = starSvg(on); });
+  starGroup(i).forEach(j=>document.querySelectorAll(`.starBtn[data-vi="${j}"]`).forEach(x=>{ x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.innerHTML = starSvg(on); }));
   if(vocabSet === 'star') showVocabSetView();
 }, true);
 
@@ -1332,8 +1365,8 @@ function vocabPool(){
   }
   if(vocabRound !== 'all'){
     idxs = idxs.filter(i => VOCAB[i].round === vocabRound);
-  } else if(!starOnly()){
-    idxs = idxs.filter(i => !isKt(i));   // 「すべての単語」は授業の回の単語だけ
+  } else {
+    idxs = idxs.filter(inAll);   // 「すべての単語」と⭐️：同じ語を重ねて出さない
   }
   if(vocabRound === KT_ROUND && ktNo !== 'all') idxs = idxs.filter(i => VOCAB[i].kt === Number(ktNo));
   if(starOnly()) idxs = idxs.filter(isStarred);
@@ -3556,7 +3589,7 @@ function setVocabRound(r){
 }
 
 function roundStats(r){
-  const idxs = VOCAB.map((_,i)=>i).filter(i => r==='all' ? !isKt(i) : VOCAB[i].round===r);
+  const idxs = VOCAB.map((_,i)=>i).filter(i => r==='all' ? inAll(i) : VOCAB[i].round===r);
   const mastered = idxs.filter(i => (store.data.learn[i]||0) >= 2).length;
   const learning = idxs.filter(i => (store.data.learn[i]||0) === 1).length;
   const tests = store.data.testHistory.filter(h => h.round===r && !h.retake);
@@ -3773,7 +3806,7 @@ function renderVocabSetList(){
   if(VOCAB.length===0){ area.innerHTML = `<div class="card empty">まだ単語が登録されていません。</div>`; return; }
   const rounds = vocabRounds().slice().reverse();   // newest class first
   const cardFor = (key)=>{
-    const idxs = VOCAB.map((_,i)=>i).filter(i => key==='all' ? !isKt(i) : VOCAB[i].round===key);
+    const idxs = VOCAB.map((_,i)=>i).filter(i => key==='all' ? inAll(i) : VOCAB[i].round===key);
     const mastered = idxs.filter(i => (store.data.learn[i]||0) >= 2).length;
     const learning = idxs.filter(i => (store.data.learn[i]||0) === 1).length;
     const tests = store.data.testHistory.filter(h => h.round===key && !h.retake && (h.filter||'all')==='all');
@@ -3990,6 +4023,7 @@ function currentTheme(){ return document.documentElement.getAttribute('data-them
 
 (async function init(){
   await store.load();
+  if(syncStarGroups()) store.save(true);
   showUpdateNotice();
   try{
     if(sessionStorage.getItem('narnia-restored')){

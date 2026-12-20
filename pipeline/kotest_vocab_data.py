@@ -37,7 +37,7 @@ ITEMS = [
     (2, "pull oneself together", "気を取り直す、落ち着きを取り戻す（＝recovered her self-control）", "Susan [pulled herself together].", "スーザンは気を取り直した。"),
     (2, "charge", "非難、告発（＝accusation）", "A [charge] of lying against someone whom you always trust is a very serious thing.", "いつも信頼している人を嘘つきだと責めるのは、とても重大なことだ。"),
     (2, "good（名詞）", "役に立つこと、利益（＝benefit）", "What [good] do you think you will do by jeering her?", "彼女をからかって、何の役に立つと思っているんだ？"),
-    (2, "interrupt", "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）", "He never [interrupted] them.", "彼は一度も子どもたちの話をさえぎらなかった。"),
+    (2, "interrupt", "（話を）さえぎる、邪魔する", "He never [interrupted] them.", "彼は一度も子どもたちの話をさえぎらなかった。"),
 
     (3, "obvious", "明らかな", "It is [obvious] that she is not mad.", "彼女の頭がおかしくないのは明らかだ。"),
     (3, "warn", "警告する、前もって注意する", "I should [warn] you that this is a very strange house.", "言っておきますが、ここはとても不思議な家ですよ。"),
@@ -65,7 +65,7 @@ ITEMS = [
     (5, "show 人 around", "人を案内して回る（本文では showed them round）", "Mrs Macready showed them [around].", "マクレディ夫人は彼らを案内して回った。"),
     (5, "bother 〜!", "〜ったら、もう（いらだちを表す。Oh, bother those trippers!＝いまいましい旅行客ね！）", "Oh, [bother] those trippers!", "もう、いまいましい旅行客ね！"),
     (5, "along with 〜", "〜と一緒に、〜に合わせて", "She told them [along] with other instructions that they should be quiet.", "彼女は、ほかの言いつけと合わせて、静かにしているようにと彼らに言った。"),
-    (5, "interrupt", "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）", "She didn't like to be [interrupted] when she was telling a story.", "彼女は話をしているときに邪魔されるのを嫌った。"),
+    (5, "interrupt", "（話を）さえぎる、邪魔する", "She didn't like to be [interrupted] when she was telling a story.", "彼女は話をしているときに邪魔されるのを嫌った。"),
 
     (6, "struggle to one's feet", "やっとのことで立ち上がる（＝stood up with great difficulty or effort）", "He [struggled to his feet].", "彼はやっとのことで立ち上がった。"),
     (6, "doubtfully", "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）", "'What about putting on some of these coats?' 'They're not ours,' said Peter [doubtfully].", "「このコートを何着か着たらどう？」「僕たちのじゃないよ」とピーターはためらいがちに言った。"),
@@ -132,6 +132,61 @@ def entry(kt, term, gloss, sent, jp):
 
 VOCAB = [entry(*it) for it in ITEMS]
 
+# 授業の回の単語（round≠小テスト）のどれと同じ語か。⭐️は同じ語どうしでそろい、
+# 同じ語がある小テストの語は「すべての単語」に重ねて出さない（ない語だけ「すべての単語」に入る）。
+# ここに無い語は、授業の回に同じ term の語が1つだけあればそれと結ぶ。[] は「同じ語なし」。
+SAME = {
+    (1, 'for fun'): [],
+    (1, 'the point'): [('第1回', "that's just the point")],
+    (1, 'be taken aback'): [('第1回', 'take aback')],
+    (2, "at 人's disposal"): [('第2回', "at one's disposal")],
+    (2, 'the last thing 〜'): [('第2回', 'the last thing')],
+    (2, 'good（名詞）'): [('第2回', 'do good')],
+    (3, 'warn'): [('第3回', 'warn 人 that 〜')],
+    (3, 'assume'): [('第3回', 'assume that 〜')],
+    (3, 'What has A to do with B?'): [('第3回', 'have A to do with B')],
+    (4, 'spectacles'): [],
+    (4, 'be well worth -ing'): [('第4回', 'be worth -ing')],
+    (5, 'fling open'): [('第5回', 'fling open 〜')],
+    (5, 'fumble'): [('第5回', 'fumble at 〜')],
+    (5, 'sensible'): [('第6回', 'sensible')],
+    (5, 'show 人 around'): [('第5回', 'show 人 round')],
+    (6, 'apologize'): [('第6回', 'apologize for 〜')],
+    (7, 'stamp (out)'): [('第7回', 'stamp 〜 out')],
+    (7, 'point（意味）'): [('第7回', 'there is no point in -ing')],
+    (7, 'uneven'): [],
+    (7, 'good（2つの意味）'): [('第7回', 'a pretty good 〜')],
+    (7, 'on the charge of 〜'): [('第7回', 'on a charge of 〜')],
+    (7, 'deserve'): [],
+    (8, 'horrid'): [],
+    (9, 'hoarse'): [],
+    (9, 'paw'): [],
+    (9, 'betray'): [('第9回', 'betray A to B')],
+    (9, 'beckon'): [('第9回', 'beckon (to 人)')],
+    (9, "be on 〜's side"): [('第8回', "be on 〜's side")],
+    (9, 'risk it'): [('第9回', 'risk')],
+    (9, 'but（前置詞）'): [],
+    (10, 'float'): [],
+    (10, 'in single file'): [('第11回', 'in single file')],
+    (10, 'out（in the middle）'): [('第10回', 'out in the middle')],
+}
+
+
+def add_same(vocab, regular):
+    """各小テスト語に same＝[[round, term], …]（授業の回の同じ語）を付ける。"""
+    keys = {(r['round'], r['term']) for r in regular}
+    for v in vocab:
+        k = (v['kt'], v['term'])
+        if k in SAME:
+            same = SAME[k]
+        else:
+            hits = [r for r in regular if r['term'] == v['term']]
+            assert len(hits) == 1, f'同じ語が決まらない: {k} {[(h["round"], h["term"]) for h in hits]}（SAME に書く）'
+            same = [(hits[0]['round'], hits[0]['term'])]
+        for x in same:
+            assert x in keys, f'{k} の結び先 {x} が無い'
+        v['same'] = [list(x) for x in same]
+
 
 def main():
     data = json.load(open('data.json', encoding='utf-8'))
@@ -139,9 +194,11 @@ def main():
         if '--replace' not in sys.argv:
             raise SystemExit(f'{ROUND} は既に追加済みです（作り直すなら --replace）')
         data['vocab'] = [x for x in data['vocab'] if x.get('round') != ROUND]
+    add_same(VOCAB, data['vocab'])
     data['vocab'] += VOCAB
     json.dump(data, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     from collections import Counter
+    print('同じ語なし:', [v['term'] for v in VOCAB if not v['same']])
     print(f'vocab+{len(VOCAB)}', dict(sorted(Counter(v["kt"] for v in VOCAB).items())))
 
 

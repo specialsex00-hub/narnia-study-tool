@@ -2688,7 +2688,13 @@
       "gloss": "続けて〜する（went on to say＝続けて言った）",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": [
+        [
+          "第1回",
+          "go on to do"
+        ]
+      ]
     },
     {
       "term": "for fun",
@@ -2698,7 +2704,8 @@
       "gloss": "冗談で、面白半分で",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": []
     },
     {
       "term": "out of spite",
@@ -2708,7 +2715,13 @@
       "gloss": "意地悪で",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": [
+        [
+          "第1回",
+          "out of spite"
+        ]
+      ]
     },
     {
       "term": "the point",
@@ -2718,7 +2731,13 @@
       "gloss": "要点、肝心な点（＝the main idea）",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": [
+        [
+          "第1回",
+          "that's just the point"
+        ]
+      ]
     },
     {
       "term": "beastly",
@@ -2728,7 +2747,13 @@
       "gloss": "ひどく意地悪な（＝unkind）",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": [
+        [
+          "第1回",
+          "beastly"
+        ]
+      ]
     },
     {
       "term": "be taken aback",
@@ -2738,7 +2763,13 @@
       "gloss": "驚く、面くらう（＝was surprised）",
       "round": "小テスト",
       "kt": 1,
-      "ktPrinted": "第1回"
+      "ktPrinted": "第1回",
+      "same": [
+        [
+          "第1回",
+          "take aback"
+        ]
+      ]
     },
     {
       "term": "get beyond 人",
@@ -2748,7 +2779,13 @@
       "gloss": "人の手に負えなくなる",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "get beyond 人"
+        ]
+      ]
     },
     {
       "term": "at 人's disposal",
@@ -2758,7 +2795,13 @@
       "gloss": "人の思いどおりになる、自由に使ってよい",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "at one's disposal"
+        ]
+      ]
     },
     {
       "term": "the last thing 〜",
@@ -2768,7 +2811,13 @@
       "gloss": "思いもよらないこと（the last thing they expected＝まったく予想しなかったこと）",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "the last thing"
+        ]
+      ]
     },
     {
       "term": "deserve consideration",
@@ -2778,7 +2827,13 @@
       "gloss": "考える価値がある",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "deserve consideration"
+        ]
+      ]
     },
     {
       "term": "regard A as B",
@@ -2788,7 +2843,13 @@
       "gloss": "AをBとみなす",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "regard A as B"
+        ]
+      ]
     },
     {
       "term": "in general",
@@ -2798,7 +2859,13 @@
       "gloss": "一般的に、基本的には",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "in general"
+        ]
+      ]
     },
     {
       "term": "pull oneself together",
@@ -2808,7 +2875,13 @@
       "gloss": "気を取り直す、落ち着きを取り戻す（＝recovered her self-control）",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "pull oneself together"
+        ]
+      ]
     },
     {
       "term": "charge",
@@ -2818,7 +2891,13 @@
       "gloss": "非難、告発（＝accusation）",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "charge"
+        ]
+      ]
     },
     {
       "term": "good（名詞）",
@@ -2828,17 +2907,29 @@
       "gloss": "役に立つこと、利益（＝benefit）",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "do good"
+        ]
+      ]
     },
     {
       "term": "interrupt",
       "enHtml": "He never <mark>interrupted</mark> them.",
       "jp": "彼は一度も子どもたちの話をさえぎらなかった。",
       "chapter": 5,
-      "gloss": "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）",
+      "gloss": "（話を）さえぎる、邪魔する",
       "round": "小テスト",
       "kt": 2,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第2回",
+          "interrupt"
+        ]
+      ]
     },
     {
       "term": "obvious",
@@ -2848,7 +2939,13 @@
       "gloss": "明らかな",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "obvious"
+        ]
+      ]
     },
     {
       "term": "warn",
@@ -2858,7 +2955,13 @@
       "gloss": "警告する、前もって注意する",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "warn 人 that 〜"
+        ]
+      ]
     },
     {
       "term": "unless",
@@ -2868,7 +2971,13 @@
       "gloss": "〜しない限り",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "unless"
+        ]
+      ]
     },
     {
       "term": "assume",
@@ -2878,7 +2987,13 @@
       "gloss": "（〜だと）考える、仮定する",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "assume that 〜"
+        ]
+      ]
     },
     {
       "term": "What has A to do with B?",
@@ -2888,7 +3003,13 @@
       "gloss": "AはBとどんな関係があるのか",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "have A to do with B"
+        ]
+      ]
     },
     {
       "term": "of one's own",
@@ -2898,7 +3019,13 @@
       "gloss": "それ自身の、それだけの",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "of one's own"
+        ]
+      ]
     },
     {
       "term": "make fun of 〜",
@@ -2908,7 +3035,13 @@
       "gloss": "〜をからかう",
       "round": "小テスト",
       "kt": 3,
-      "ktPrinted": "第2回"
+      "ktPrinted": "第2回",
+      "same": [
+        [
+          "第3回",
+          "make fun of 〜"
+        ]
+      ]
     },
     {
       "term": "jeer at 〜",
@@ -2918,7 +3051,13 @@
       "gloss": "〜をあざける、からかう（＝making fun of her）",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第2回",
+          "jeer at 〜"
+        ]
+      ]
     },
     {
       "term": "alarming",
@@ -2928,7 +3067,13 @@
       "gloss": "心配な、不安にさせる（＝worrying）",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "alarming"
+        ]
+      ]
     },
     {
       "term": "spectacles",
@@ -2938,7 +3083,8 @@
       "gloss": "めがね（＝the glasses）",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": []
     },
     {
       "term": "mutter to oneself",
@@ -2948,7 +3094,13 @@
       "gloss": "ぶつぶつひとり言を言う（＝spoke softly under his breath）",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "mutter to oneself"
+        ]
+      ]
     },
     {
       "term": "get off the point",
@@ -2958,7 +3110,13 @@
       "gloss": "要点を外れる、本題からそれる",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "get off the point"
+        ]
+      ]
     },
     {
       "term": "be well worth -ing",
@@ -2968,7 +3126,13 @@
       "gloss": "十分〜する価値がある",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "be worth -ing"
+        ]
+      ]
     },
     {
       "term": "mind one's own business",
@@ -2978,7 +3142,13 @@
       "gloss": "他人に構わず自分のことだけ考える",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "mind one's own business"
+        ]
+      ]
     },
     {
       "term": "see to it that 〜",
@@ -2988,7 +3158,13 @@
       "gloss": "〜するように取り計らう、責任を持つ",
       "round": "小テスト",
       "kt": 4,
-      "ktPrinted": "第4回"
+      "ktPrinted": "第4回",
+      "same": [
+        [
+          "第4回",
+          "see to it that 〜"
+        ]
+      ]
     },
     {
       "term": "fling open",
@@ -2998,7 +3174,13 @@
       "gloss": "勢いよく開ける（flung は fling の過去形、＝opened forcefully and suddenly）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "fling open 〜"
+        ]
+      ]
     },
     {
       "term": "fumble",
@@ -3008,7 +3190,13 @@
       "gloss": "手探りする、もたもたいじる（＝moving hands clumsily or searching awkwardly）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "fumble at 〜"
+        ]
+      ]
     },
     {
       "term": "take 〜 to bits",
@@ -3018,7 +3206,13 @@
       "gloss": "〜をばらばらに分解する（＝break or dismantle into separate pieces）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "take 〜 to bits"
+        ]
+      ]
     },
     {
       "term": "pant",
@@ -3028,7 +3222,13 @@
       "gloss": "あえぐ、息を切らす（＝breathing with short, quick breaths）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "pant"
+        ]
+      ]
     },
     {
       "term": "sensible",
@@ -3038,7 +3238,13 @@
       "gloss": "分別のある、賢明な（＝having or showing good sense or judgment）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第6回",
+          "sensible"
+        ]
+      ]
     },
     {
       "term": "make off",
@@ -3048,7 +3254,13 @@
       "gloss": "急いで立ち去る、逃げ出す（＝ran away or escaped quickly）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "make off"
+        ]
+      ]
     },
     {
       "term": "show 人 around",
@@ -3058,7 +3270,13 @@
       "gloss": "人を案内して回る（本文では showed them round）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "show 人 round"
+        ]
+      ]
     },
     {
       "term": "bother 〜!",
@@ -3068,7 +3286,13 @@
       "gloss": "〜ったら、もう（いらだちを表す。Oh, bother those trippers!＝いまいましい旅行客ね！）",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "bother 〜!"
+        ]
+      ]
     },
     {
       "term": "along with 〜",
@@ -3078,17 +3302,29 @@
       "gloss": "〜と一緒に、〜に合わせて",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第5回",
+          "along with 〜"
+        ]
+      ]
     },
     {
       "term": "interrupt",
       "enHtml": "She didn't like to be <mark>interrupted</mark> when she was telling a story.",
       "jp": "彼女は話をしているときに邪魔されるのを嫌った。",
       "chapter": 5,
-      "gloss": "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）",
+      "gloss": "（話を）さえぎる、邪魔する",
       "round": "小テスト",
       "kt": 5,
-      "ktPrinted": "第5回"
+      "ktPrinted": "第5回",
+      "same": [
+        [
+          "第2回",
+          "interrupt"
+        ]
+      ]
     },
     {
       "term": "struggle to one's feet",
@@ -3098,7 +3334,13 @@
       "gloss": "やっとのことで立ち上がる（＝stood up with great difficulty or effort）",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "struggle to one's feet"
+        ]
+      ]
     },
     {
       "term": "doubtfully",
@@ -3108,7 +3350,13 @@
       "gloss": "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "doubtfully"
+        ]
+      ]
     },
     {
       "term": "give oneself away",
@@ -3118,7 +3366,13 @@
       "gloss": "うっかり本心（秘密）を明かす、ぼろを出す（＝revealed his own secret, fault, or identity）",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "give oneself away"
+        ]
+      ]
     },
     {
       "term": "make out (that) 〜",
@@ -3128,7 +3382,13 @@
       "gloss": "〜だと言う、〜のように見せかける（＝pretended, claimed, or made it appear）",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "make out (that) 〜"
+        ]
+      ]
     },
     {
       "term": "bag",
@@ -3138,7 +3398,13 @@
       "gloss": "（先に）取る、自分のものにする（＝secured, grabbed, or claimed for oneself）",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "bag"
+        ]
+      ]
     },
     {
       "term": "put it that way",
@@ -3148,7 +3414,13 @@
       "gloss": "そういうふうに言う、表現する",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "put it that way"
+        ]
+      ]
     },
     {
       "term": "apologize",
@@ -3158,7 +3430,13 @@
       "gloss": "謝る",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "apologize for 〜"
+        ]
+      ]
     },
     {
       "term": "shake hands",
@@ -3168,7 +3446,13 @@
       "gloss": "握手する",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "shake hands"
+        ]
+      ]
     },
     {
       "term": "carry out",
@@ -3178,7 +3462,13 @@
       "gloss": "実行する",
       "round": "小テスト",
       "kt": 6,
-      "ktPrinted": "第6回"
+      "ktPrinted": "第6回",
+      "same": [
+        [
+          "第6回",
+          "carry out"
+        ]
+      ]
     },
     {
       "term": "stamp (out)",
@@ -3188,7 +3478,13 @@
       "gloss": "踏みつける、踏み消す（＝stepped down heavily or pressed with the foot）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "stamp 〜 out"
+        ]
+      ]
     },
     {
       "term": "premises",
@@ -3198,7 +3494,13 @@
       "gloss": "建物、家屋敷（＝building or property）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "premises"
+        ]
+      ]
     },
     {
       "term": "point（意味）",
@@ -3208,7 +3510,13 @@
       "gloss": "意味、目的（＝purpose or use）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "there is no point in -ing"
+        ]
+      ]
     },
     {
       "term": "hinge",
@@ -3218,7 +3526,13 @@
       "gloss": "ちょうつがい（＝movable joints on which a door turns）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "hinge"
+        ]
+      ]
     },
     {
       "term": "uneven",
@@ -3228,7 +3542,8 @@
       "gloss": "でこぼこの（＝not flat or level）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": []
     },
     {
       "term": "good（2つの意味）",
@@ -3238,7 +3553,13 @@
       "gloss": "1つ目＝徹底的な（a pretty good washout＝まったくの大失敗）、2つ目＝利益、役に立つこと（not much good＝あまり意味がない）",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "a pretty good 〜"
+        ]
+      ]
     },
     {
       "term": "under arrest",
@@ -3248,7 +3569,13 @@
       "gloss": "逮捕されている",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "under arrest"
+        ]
+      ]
     },
     {
       "term": "turn out to be 〜",
@@ -3258,7 +3585,13 @@
       "gloss": "〜だと分かる、判明する",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "turn out to be 〜"
+        ]
+      ]
     },
     {
       "term": "on the charge of 〜",
@@ -3268,7 +3601,13 @@
       "gloss": "〜の罪で、〜の容疑で",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": [
+        [
+          "第7回",
+          "on a charge of 〜"
+        ]
+      ]
     },
     {
       "term": "deserve",
@@ -3278,7 +3617,8 @@
       "gloss": "〜に値する、〜にふさわしい",
       "round": "小テスト",
       "kt": 7,
-      "ktPrinted": "第3回"
+      "ktPrinted": "第3回",
+      "same": []
     },
     {
       "term": "alight",
@@ -3288,7 +3628,13 @@
       "gloss": "（鳥が）とまる、舞い降りる（＝landed）",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "alight"
+        ]
+      ]
     },
     {
       "term": "imprison",
@@ -3298,7 +3644,13 @@
       "gloss": "閉じ込める、投獄する（＝was locked up）",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "imprison"
+        ]
+      ]
     },
     {
       "term": "horrid",
@@ -3308,7 +3660,8 @@
       "gloss": "ひどい、いやな（＝terrible）",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": []
     },
     {
       "term": "only（接続詞）",
@@ -3318,7 +3671,13 @@
       "gloss": "ただし〜なのだが",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "only（接続詞）"
+        ]
+      ]
     },
     {
       "term": "be on 〜's side",
@@ -3328,7 +3687,13 @@
       "gloss": "〜の味方だ（which side 〜 is on＝どっちの側、立場か）",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "be on 〜's side"
+        ]
+      ]
     },
     {
       "term": "on one's account",
@@ -3338,7 +3703,13 @@
       "gloss": "〜のために、〜のせいで",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "on one's account"
+        ]
+      ]
     },
     {
       "term": "mean 人 to do",
@@ -3348,7 +3719,13 @@
       "gloss": "人に〜させるつもりだ",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "mean 人 to do"
+        ]
+      ]
     },
     {
       "term": "if it comes to that",
@@ -3358,7 +3735,13 @@
       "gloss": "それを言うなら、そのことについて言えば",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "if it comes to that"
+        ]
+      ]
     },
     {
       "term": "might as well do",
@@ -3368,7 +3751,13 @@
       "gloss": "〜してもいいだろう、〜したほうがましだ",
       "round": "小テスト",
       "kt": 8,
-      "ktPrinted": "第8回"
+      "ktPrinted": "第8回",
+      "same": [
+        [
+          "第8回",
+          "might as well do"
+        ]
+      ]
     },
     {
       "term": "hoarse",
@@ -3378,7 +3767,8 @@
       "gloss": "しわがれた、かすれた（＝rough and raspy in sound）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": []
     },
     {
       "term": "betray",
@@ -3388,7 +3778,13 @@
       "gloss": "裏切る、（居場所などを）敵に知らせる（＝reveal the presence of）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "betray A to B"
+        ]
+      ]
     },
     {
       "term": "dodge",
@@ -3398,7 +3794,13 @@
       "gloss": "身をかわす、避ける（＝it is avoiding being caught or seen by us）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "dodge"
+        ]
+      ]
     },
     {
       "term": "paw",
@@ -3408,7 +3810,8 @@
       "gloss": "（動物の）足、前足（＝soft padded foot）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": []
     },
     {
       "term": "beckon",
@@ -3418,7 +3821,13 @@
       "gloss": "手招きする（＝signaled to come closer）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "beckon (to 人)"
+        ]
+      ]
     },
     {
       "term": "be on 〜's side",
@@ -3428,7 +3837,13 @@
       "gloss": "〜の味方だ（which side 〜 is on＝どっちの側、立場か）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第8回",
+          "be on 〜's side"
+        ]
+      ]
     },
     {
       "term": "hold one's breath",
@@ -3438,7 +3853,13 @@
       "gloss": "息を止める、息をひそめる",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "hold one's breath"
+        ]
+      ]
     },
     {
       "term": "out of sight",
@@ -3448,7 +3869,13 @@
       "gloss": "見えなくなって（right out of sight＝すっかり見えなくなって）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "out of sight"
+        ]
+      ]
     },
     {
       "term": "risk it",
@@ -3458,7 +3885,13 @@
       "gloss": "危険を覚悟でやってみる、思い切ってやってみる",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": [
+        [
+          "第9回",
+          "risk"
+        ]
+      ]
     },
     {
       "term": "but（前置詞）",
@@ -3468,7 +3901,8 @@
       "gloss": "〜以外（no one but ourselves＝我々以外誰も…ない）",
       "round": "小テスト",
       "kt": 9,
-      "ktPrinted": "第9回"
+      "ktPrinted": "第9回",
+      "same": []
     },
     {
       "term": "modest",
@@ -3478,7 +3912,13 @@
       "gloss": "謙虚な、控えめな（＝humble）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "modest"
+        ]
+      ]
     },
     {
       "term": "level（形容詞）",
@@ -3488,7 +3928,13 @@
       "gloss": "平らな、水平な（＝flat）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "level（形容詞）"
+        ]
+      ]
     },
     {
       "term": "icicle",
@@ -3498,7 +3944,13 @@
       "gloss": "つらら（＝frozen drops of water hanging down）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "icicle"
+        ]
+      ]
     },
     {
       "term": "float",
@@ -3508,7 +3960,8 @@
       "gloss": "ふわりと漂う（＝drifted）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": []
     },
     {
       "term": "beehive",
@@ -3518,7 +3971,13 @@
       "gloss": "ミツバチの巣箱（＝place where bees live）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "beehive"
+        ]
+      ]
     },
     {
       "term": "in single file",
@@ -3528,7 +3987,13 @@
       "gloss": "一列縦隊で、一人ずつ縦に並んで（＝one line, one behind another）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第11回",
+          "in single file"
+        ]
+      ]
     },
     {
       "term": "token",
@@ -3538,7 +4003,13 @@
       "gloss": "しるし、証拠の品（＝proof）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "token"
+        ]
+      ]
     },
     {
       "term": "get wind of 〜",
@@ -3548,7 +4019,13 @@
       "gloss": "〜をかぎつける（＝heard a rumor or hint）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "get wind of 〜"
+        ]
+      ]
     },
     {
       "term": "tickle",
@@ -3558,7 +4035,13 @@
       "gloss": "くすぐる（＝were lightly touched, causing a funny feeling）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "tickle"
+        ]
+      ]
     },
     {
       "term": "out（in the middle）",
@@ -3568,7 +4051,13 @@
       "gloss": "（岸から）離れて（＝away from the shore）",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "out in the middle"
+        ]
+      ]
     },
     {
       "term": "common politeness",
@@ -3578,7 +4067,13 @@
       "gloss": "ごく普通の礼儀、お世辞",
       "round": "小テスト",
       "kt": 10,
-      "ktPrinted": "第10回"
+      "ktPrinted": "第10回",
+      "same": [
+        [
+          "第10回",
+          "common politeness"
+        ]
+      ]
     }
   ],
   "underline": [
