@@ -37,7 +37,7 @@ ITEMS = [
     (2, "pull oneself together", "気を取り直す、落ち着きを取り戻す（＝recovered her self-control）", "Susan [pulled herself together].", "スーザンは気を取り直した。"),
     (2, "charge", "非難、告発（＝accusation）", "A [charge] of lying against someone whom you always trust is a very serious thing.", "いつも信頼している人を嘘つきだと責めるのは、とても重大なことだ。"),
     (2, "good（名詞）", "役に立つこと、利益（＝benefit）", "What [good] do you think you will do by jeering her?", "彼女をからかって、何の役に立つと思っているんだ？"),
-    (2, "interrupt", "（話を）さえぎる、じゃまする（＝broke in on）", "He never [interrupted] them.", "彼は一度も子どもたちの話をさえぎらなかった。"),
+    (2, "interrupt", "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）", "He never [interrupted] them.", "彼は一度も子どもたちの話をさえぎらなかった。"),
 
     (3, "obvious", "明らかな", "It is [obvious] that she is not mad.", "彼女の頭がおかしくないのは明らかだ。"),
     (3, "warn", "警告する、前もって注意する", "I should [warn] you that this is a very strange house.", "言っておきますが、ここはとても不思議な家ですよ。"),
@@ -65,7 +65,7 @@ ITEMS = [
     (5, "show 人 around", "人を案内して回る（本文では showed them round）", "Mrs Macready showed them [around].", "マクレディ夫人は彼らを案内して回った。"),
     (5, "bother 〜!", "〜ったら、もう（いらだちを表す。Oh, bother those trippers!＝いまいましい旅行客ね！）", "Oh, [bother] those trippers!", "もう、いまいましい旅行客ね！"),
     (5, "along with 〜", "〜と一緒に、〜に合わせて", "She told them [along] with other instructions that they should be quiet.", "彼女は、ほかの言いつけと合わせて、静かにしているようにと彼らに言った。"),
-    (5, "interrupt", "（話を）さえぎる、邪魔する（be interrupted＝邪魔される）", "She didn't like to be [interrupted] when she was telling a story.", "彼女は話をしているときに邪魔されるのを嫌った。"),
+    (5, "interrupt", "（話を）さえぎる、邪魔する（＝broke in on。be interrupted＝邪魔される）", "She didn't like to be [interrupted] when she was telling a story.", "彼女は話をしているときに邪魔されるのを嫌った。"),
 
     (6, "struggle to one's feet", "やっとのことで立ち上がる（＝stood up with great difficulty or effort）", "He [struggled to his feet].", "彼はやっとのことで立ち上がった。"),
     (6, "doubtfully", "ためらいながら、自信なさそうに（＝with hesitation or a lack of certainty）", "'What about putting on some of these coats?' 'They're not ours,' said Peter [doubtfully].", "「このコートを何着か着たらどう？」「僕たちのじゃないよ」とピーターはためらいがちに言った。"),
