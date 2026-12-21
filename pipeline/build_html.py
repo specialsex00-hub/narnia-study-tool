@@ -9,6 +9,10 @@ import sys
 # アップデート履歴。新しい版を公開するときは先頭に1件足す（APP_VERSION も自動で変わる）。
 # ツールを開いたとき、前回から増えた分が「アップデートしました」として表示される。
 CHANGELOG = [
+    ("2026.12.21", [
+        "単語の一覧で、日本語で検索すると入力中の文字が消えたりおかしくなったりしていたのを直しました",
+        "検索で、ひらがな・カタカナ、全角・半角の違いを気にせず見つかるようにしました",
+    ]),
     ("2026.12.20-2", [
         "小テスト2と5の interrupt の意味を同じ書き方にそろえました",
         "⭐️が授業の回の単語と小テストの同じ語でそろうようにしました（どちらでつけても外しても両方に反映）",
@@ -1508,39 +1512,52 @@ function vlistRowHtml(i, hide, right){
     </div></div>`;
 }
 
-function renderVocabList(fromSearch){
+// The search box is built once; typing only redraws the rows below it. Rebuilding
+// the box on every keystroke broke Japanese input (the IME's unconverted text was cut off).
+function renderVocabList(){
   const area = document.getElementById('vocabArea');
-  let idxs = vocabPoolWithDueFilter();
-  if(vocabListSearch.trim()){
-    const q = vocabListSearch.trim().toLowerCase();
-    idxs = idxs.filter(i => VOCAB[i].term.toLowerCase().includes(q) || (VOCAB[i].gloss||'').includes(q));
-  }
   const hide = store.data.listHide || 'none';
-  const rows = idxs.map(i => vlistRowHtml(i, hide)).join('');
   area.innerHTML = `
     <div class="card">
       <input type="text" id="vlistSearch" placeholder="検索（英語 or 日本語）" style="width:100%; margin-bottom:12px;" value="${escapeHtml(vocabListSearch)}">
       <div class="vlistTools">
-        <span class="progress" style="margin:0">${idxs.length} 件</span>
+        <span class="progress" style="margin:0" id="vlistCount"></span>
         <div class="seg small" id="vlHide">
           <button data-h="none" class="${hide==='none'?'on':''}">両方表示</button>
           <button data-h="en" class="${hide==='en'?'on':''}">英語を隠す</button>
           <button data-h="jp" class="${hide==='jp'?'on':''}">日本語を隠す</button>
         </div>
       </div>
-      ${rows || `<div class="empty">${starOnly() && !vocabListSearch.trim() ? emptyPoolMsg('') : '該当する語がありません'}</div>`}
+      <div id="vlistRows"></div>
     </div>
   `;
   const input = document.getElementById('vlistSearch');
-  input.oninput = (e)=>{ vocabListSearch = e.target.value; renderVocabList(true); };
-  if(fromSearch){   // keep typing; don't pop the phone keyboard just by opening the list
-    input.focus();
-    input.setSelectionRange(input.value.length, input.value.length);
-  }
+  const update = ()=>{ vocabListSearch = input.value; renderVocabListRows(); };
+  input.addEventListener('input', update);
+  input.addEventListener('compositionend', update);   // 変換を確定したときにも（ブラウザによって input が来ないことがある）
   area.querySelectorAll('#vlHide button').forEach(b => b.onclick = ()=>{
     store.data.listHide = b.dataset.h; store.save(true); renderVocabList();
   });
-  area.querySelectorAll('.hid').forEach(el => el.onclick = ()=> el.classList.toggle('shown'));
+  renderVocabListRows();
+}
+
+// 検索語で絞り込み（大文字小文字・全角半角・ひらがなカタカナの違いは無視）
+function normSearch(t){
+  return (t||'').replace(/<[^>]+>/g, '').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/g, c=>String.fromCharCode(c.charCodeAt(0) - 0x60));
+}
+function renderVocabListRows(){
+  const rowsEl = document.getElementById('vlistRows');
+  if(!rowsEl) return;
+  const hide = store.data.listHide || 'none';
+  let idxs = vocabPoolWithDueFilter();
+  const q = normSearch(vocabListSearch.trim());
+  if(q){
+    idxs = idxs.filter(i => normSearch(VOCAB[i].term).includes(q) || normSearch(VOCAB[i].gloss).includes(q));
+  }
+  document.getElementById('vlistCount').textContent = `${idxs.length} 件`;
+  const rows = idxs.map(i => vlistRowHtml(i, hide)).join('');
+  rowsEl.innerHTML = rows || `<div class="empty">${starOnly() && !q ? emptyPoolMsg('') : '該当する語がありません'}</div>`;
+  rowsEl.querySelectorAll('.hid').forEach(el => el.onclick = ()=> el.classList.toggle('shown'));
 }
 
 // ---- vocab match game (Quizlet Match: start screen, every tile visible,
